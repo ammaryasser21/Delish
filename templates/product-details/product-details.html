@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delish</title>
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../../base/reset.css" />
+  <link rel="stylesheet" href="../../base/tokens.css" />
+  <link rel="icon" href="../../assets/icon.png" />
+  <link rel="stylesheet" href="../../base/utilities.css" />
+  <link rel="stylesheet" href="../../base/typography.css" />
+  <link rel="stylesheet" href="../../components/header.css" />
+  <link rel="stylesheet" href="../../components/footer.css" />
+  <link rel="stylesheet" href="../../components/toggle.css" />
+  <link rel="stylesheet" href="../../components/buttons.css" />
+  <link rel="stylesheet" href="../layout/layout.css" />
+  <link rel="stylesheet" href="product-details.css" />
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <header class="y-u-flex y-u-justify-center y-u-items-center y-u-fixed header y-u-top-left">
+    <div class="container y-u-flex y-u-justify-between y-u-items-center y-u-w-full y-u-max-w-1200">
+      <div class="logo y-u-flex y-u-justify-end y-u-items-center">
+        <a href="../layout/index.html" class="y-u-text-3xl y-u-font-bold y-u-color-primary">
+          <img src="../../assets/navbar-icon.png" alt="navbar-icon">
+        </a>
+        <ul class="desktop-menu y-u-flex y-u-justify-end y-u-items-center">
+          <li><a href="../layout/index.html" class="active">الرئيسيه</a></li>
+          <li><a href="../store/store.html">تسوق</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <button class="mobile-menu-btn y-u-flex-col y-u-justify-between" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="user-nav y-u-flex y-u-justify-end y-u-items-center">
+        <a href="../search/search.html">
+          <img src="../../assets/search.svg" alt="" />
+        </a>
+        <a href="../cart/cart.html">
+          <img src="../../assets/cart.svg" alt="" />
+        </a>
+        <a href="../signup/signup.html">
+          <img src="../../assets/person.svg" alt="" />
+        </a>
+      </div>
+    </div>
+
+    <div class="mobile-menu-overlay">
+      <nav class="mobile-menu">
+        <ul class="y-u-flex y-u-flex-col y-u-gap-16">
+          <li><a href="../layout/index.html" class="active">الرئيسية</a></li>
+          <li><a href="../store/store.html">تسوق</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+          <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
+
+            <a href="../search/search.html">
+              <img src="../../assets/search.svg" alt="" />
+            </a>
+            <a href="../cart/cart.html">
+              <img src="../../assets/cart.svg" alt="" />
+            </a>
+            <a href="../signup/signup.html">
+              <img src="../../assets/person.svg" alt="" />
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="details-section">
+      <div class="container y-u-max-w-1200">
+
+        <div class="div">
+          <div class="img">
+            <img src="../../assets/product-1.png" alt="">
+          </div>
+          <div class="content">
+            <h1>قميص قطن صيفى</h1>
+            <p>100 <img src="../../assets/ryal.svg" alt=""></p>
+            <div class="details">
+
+              <p>الطاقة <span>300 كالوري</span></p>
+              <p>الدهون <span>100 غرام</span></p>
+              <p>البروتينات <span>100 غرام</span></p>
+              <p>الكربوهيدرات <span>100 غرام</span></p>
+              <p>الالياف <span>100 غرام</span></p>
+            </div>
+            <div class="buttons">
+              <div class="quantity">
+                <button>-</button>
+                <input type="number" value="1">
+                <button>+</button>
+              </div>
+              <button>أضف إلى السلة <img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section class="discount-section">
+      <div class="container y-u-max-w-1200">
+        <h2>منتجات ذات صلة</h2>
+        <ul class="grid">
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+
+  </main>
+
+
+
+  <footer class="footer">
+    <div class="container y-u-max-w-1200">
+      <div class="main y-u-flex y-u-flex-col ">
+        <div class="logo">
+          <a href="../layout/index.html">
+            <img src="../../assets/footer-icon.png" alt="footer-icon">
+          </a>
+        </div>
+        <p>هيلثى تشويس هي شركة متخصصة في بيع المنتجات الصحية والعضوية (Organic) اللي بتدعم أسلوب حياة متوازن
+          وصحي.
+          <br>
+          هدفنا إننا نساعد عملائنا يلاقوا بدائل صحية وآمنة تعزز صحتهم اليومية وتقلل من الاعتماد على المنتجات
+          الصناعية.
+        </p>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>الصفحات</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../layout/index.html">الرئيسيه</a></li>
+          <li><a href="../404/404.html">خدماتنا</a></li>
+          <li><a href="../404/404.html">سابقة اعمالنا</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>السياسات</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../404/404.html">السياسات</a></li>
+          <li><a href="../404/404.html">سياسة الخصوصية</a></li>
+          <li><a href="../404/404.html">سياسة الاسترجاع</a></li>
+          <li><a href="../404/404.html">سياسة الشحن</a></li>
+        </ul>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>تواصل معنا</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../layout/index.html"><img src="../../assets/map.svg" alt=""> الرياض , المملكة العربية
+              السعودية</a></li>
+          <li><a href="#"><img src="../../assets/email.svg" alt=""> Anaqa.store@gmail.com </a></li>
+          <li><a href="#"> <img src="../../assets/phone.svg" alt="">+966 12 345 6789</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="../../js/y-app-init.js"></script>
+</body>
+
+</html>

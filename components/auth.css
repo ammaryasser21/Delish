@@ -1,0 +1,153 @@
+.auth-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--y-space-30) 0;
+  margin-bottom: 0;
+}
+.auth-section .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--y-space-26);
+}
+.auth-section .container .right {
+  width: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--y-color-bg);
+  background-color: var(--y-color-primary);
+  padding-block: var(--y-space-30);
+  padding-inline: var(--y-space-20);
+  border-radius: var(--y-space-14);
+}
+
+.auth-section .container .right.secondary {
+  width: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--y-color-text);
+  border: 2px solid var(--y-color-primary);
+  background-color: transparent;
+  padding: var(--y-space-20);
+  border-radius: var(--y-space-20);
+}
+.auth-section .container .right h2 {
+  width: 100%;
+  padding-bottom: 0;
+  font-weight: 600;
+}
+.auth-section .container .left {
+  width: 50%;
+  display: grid;
+  place-items: center;
+}
+.auth-section .container .right p {
+  font-size: var(--y-space-32);
+  font-weight: 400;
+  text-align: justify;
+}
+.auth-section .container .left img {
+  height: 282px;
+  object-fit: cover;
+  border-radius: var(--y-space-30);
+}
+.auth-section form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-20);
+  width: 100%;
+}
+.auth-section form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-8);
+}
+.auth-section form .form-group label {
+  font-weight: 600;
+  font-size: var(--y-text-md);
+}
+.auth-section form .form-group input::placeholder {
+  font-size: var(--y-text-md);
+  color: var(--y-color-muted);
+}
+.auth-section form a {
+  font-size: var(--y-text-md);
+  color: var(--y-color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.auth-section form .form-group input {
+  width: 100%;
+  padding: var(--y-space-12) var(--y-space-12);
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-8);
+  background-color: var(--y-color-trans-bg);
+}
+.auth-section form .form-group input:focus {
+  border-color: var(--y-color-primary);
+  box-shadow: 0 0 0 3px
+    color-mix(in oklab, var(--y-color-primary) 20%, transparent);
+  outline: none;
+}
+.auth-section form .form-group input:disabled {
+  background-color: var(--y-color-border);
+  cursor: not-allowed;
+}
+.auth-section form .form-group input:read-only {
+  background-color: var(--y-color-border);
+  cursor: not-allowed;
+}
+.auth-section form button {
+  width: fit-content;
+  padding: var(--y-space-12) var(--y-space-20);
+  border-radius: var(--y-space-8);
+  background-color: var(--y-color-secondary);
+  color: var(--y-color-bg);
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+.auth-section .secondary form button {
+  background-color: var(--y-color-primary);
+  color: var(--y-color-bg);
+}
+.auth-section form button:hover {
+  transform: scale(1.05);
+  background-color: var(--y-color-primary-contrast);
+  color: var(--y-color-bg);
+  box-shadow: -6px 6px 13px 0px var(--y-color-primary-contrast);
+}
+.auth-section .secondary form button:hover {
+  background-color: var(--y-color-secondary);
+  color: var(--y-color-bg);
+  box-shadow: -6px 6px 9px 0px var(--y-color-bg);
+}
+
+@media (max-width: 768px) {
+  .auth-section .container {
+    flex-direction: column-reverse;
+    gap: var(--y-space-44);
+  }
+  .auth-section .container .right {
+    width: 100%;
+  }
+  .auth-section .container .right.secondary {
+    width: 100%;
+  }
+  .auth-section .container .left {
+    width: 100%;
+  }
+  .auth-section .container .right p {
+    font-size: var(--y-space-24);
+  }
+  .auth-section .container .left img {
+    height: 300px;
+  }
+  .auth-section form {
+    padding: 0;
+  }
+  .auth-section .container .right h2 {
+    padding-right: 0;
+    padding-bottom: var(--y-space-24);
+  }
+}

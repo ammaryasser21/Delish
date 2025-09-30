@@ -1,0 +1,230 @@
+.payment-section {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: var(--y-space-32);
+}
+
+.payment-section form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--y-space-16);
+  background: transparent;
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-24);
+}
+
+.payment-section h2 {
+  margin: 0;
+  font-weight: 700;
+  width: 100%;
+  font-size: var(--y-space-20);
+  padding: var(--y-space-10) 0;
+  color: var(--y-color-text);
+}
+
+.payment-section input,
+.payment-section select,
+.payment-section textarea {
+  width: auto;
+  padding: var(--y-space-12) var(--y-space-12);
+  border: 1px solid var(--y-color-primary);
+  border-radius: var(--y-space-14);
+  background: var(--y-color-bg);
+  color: var(--y-color-text);
+  transition: border-color var(--y-transition), box-shadow var(--y-transition);
+}
+
+.payment-section input:focus,
+.payment-section select:focus,
+.payment-section textarea:focus {
+  box-shadow: 0 0 0 3px
+    color-mix(in oklab, var(--y-color-primary) 20%, transparent);
+  outline: none;
+}
+
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: var(--y-space-10);
+  width: max-content;
+  padding-inline: var(--y-space-42);
+  background-color: var(--y-color-primary-light);
+  padding: var(--y-space-10);
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-48);
+  color: var(--y-color-text);
+  padding-inline: var(--y-space-6);
+  padding-left: var(--y-space-32);
+}
+
+.radio-group:has(input[type="radio"]:checked) {
+  background-color: #086e386c;
+  border-radius: var(--y-space-48);
+  color: var(--y-color-text);
+}
+
+input[type="radio" i]:checked {
+  outline: 5px solid var(--y-color-bg);
+}
+
+.payment-section button {
+  width: 100%;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  gap: var(--y-space-8);
+  padding: var(--y-space-12) var(--y-space-24);
+  border-radius: var(--y-space-12);
+  background-color: var(--y-color-primary);
+  color: var(--y-color-bg);
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.payment-section button:hover {
+  filter: brightness(var(--y-opacity-95));
+  transform: translateY(-2px);
+  color: var(--y-color-bg);
+  background-color: var(--y-color-secondary);
+}
+
+.payment-section .products {
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-24);
+}
+
+.payment-section .product-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--y-space-16);
+  margin-bottom: var(--y-space-16);
+}
+
+.payment-section .product-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--y-space-12);
+}
+
+.payment-section .product-item > img {
+  width: 100%;
+  height: 207px;
+  border-radius: var(--y-space-12);
+  object-fit: cover;
+  border: 1px solid var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-12);
+  background-color: var(--y-color-primary-light);
+}
+
+.payment-section .product-item p {
+  margin: 0;
+  color: var(--y-color-text);
+  display: flex;
+  align-items: center;
+  gap: var(--y-space-8);
+  font-size: var(--y-space-20);
+  font-weight: 600;
+}
+.payment-section .product-item .content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-8);
+  align-items: center;
+}
+
+.payment-section .product-item p img {
+  width: 24px;
+  height: 24px;
+}
+
+.payment-section .coupon {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--y-space-12);
+}
+
+.payment-section .coupon input {
+  margin: 0;
+}
+
+.payment-section .total {
+  margin-top: var(--y-space-16);
+  border: 1px solid var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-16) var(--y-space-24);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--y-color-text);
+}
+.payment-section .total img {
+  width: 24px;
+  height: 24px;
+}
+.payment-section .total p {
+  display: flex;
+  align-items: center;
+  gap: var(--y-space-8);
+  font-size: var(--y-space-20);
+  font-weight: 600;
+}
+
+input[placeholder*="الاسم الاول"] {
+  width: 48.5%;
+}
+input[placeholder*="الاسم الثاني"] {
+  width: 48.5%;
+}
+input[placeholder*="رقم الهاتف"] {
+  width: 100%;
+}
+input[placeholder*="العنوان"] {
+  width: 100%;
+}
+input[placeholder*="البريد الإلكتروني"] {
+  width: 100%;
+}
+input[placeholder*="المدينة"] {
+  width: 48.5%;
+}
+input[placeholder*="المحافظة"] {
+  width: 48.5%;
+}
+input[placeholder*="الرمز البريدي"] {
+  width: 48.5%;
+}
+input[placeholder*="رقم الجوال"] {
+  width: 48.5%;
+}
+
+@media (max-width: 992px) {
+  .payment-section {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: var(--y-space-24);
+  }
+  .payment-section button {
+    width: 100%;
+    justify-content: center;
+  }
+  input:not([type="radio"]) {
+    width: 100% !important;
+  }
+  .radio-group {
+
+    width: 100%;
+  }
+}
+@media (max-width: 300px) {
+  .payment-section .product-item {
+    grid-template-columns: 1fr;
+  }
+}

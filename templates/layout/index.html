@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delish</title>
+  <link rel="manifest" href="../manifest.json" />
+
+  <link rel="icon" href="../../assets/icon.png" />
+
+  <link rel="stylesheet" href="../../base/reset.css" />
+  <link rel="stylesheet" href="../../base/tokens.css" />
+
+  <link rel="stylesheet" href="../../base/utilities.css" />
+  <link rel="stylesheet" href="../../base/typography.css" />
+  <link rel="stylesheet" href="../../components/header.css" />
+  <link rel="stylesheet" href="../../components/footer.css" />
+  <link rel="stylesheet" href="../../components/toggle.css" />
+
+  <link rel="stylesheet" href="../../components/products.css" />
+  <link rel="stylesheet" href="../../components/buttons.css" />
+  <link rel="stylesheet" href="../../components/panner.css" />
+  <link rel="stylesheet" href="./layout.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <header class="y-u-flex y-u-justify-center y-u-items-center y-u-fixed header y-u-top-left">
+    <div class="container y-u-flex y-u-justify-between y-u-items-center y-u-w-full y-u-max-w-1200">
+      <div class="logo y-u-flex y-u-justify-end y-u-items-center">
+        <a href="../layout/index.html" class="y-u-text-3xl y-u-font-bold y-u-color-primary">
+          <img src="../../assets/navbar-icon.png" alt="navbar-icon">
+        </a>
+        <ul class="desktop-menu y-u-flex y-u-justify-end y-u-items-center">
+          <li><a href="../layout/index.html" class="active">الرئيسيه</a></li>
+          <li><a href="../store/store.html">تسوق</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <button class="mobile-menu-btn y-u-flex-col y-u-justify-between" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="user-nav y-u-flex y-u-justify-end y-u-items-center">
+        <a href="../404/404.html">
+          <img src="../../assets/search.svg" alt="" />
+        </a>
+        <a href="../cart/cart.html">
+          <img src="../../assets/cart.svg" alt="" />
+        </a>
+        <a href="../signup/signup.html">
+          <img src="../../assets/person.svg" alt="" />
+        </a>
+      </div>
+    </div>
+
+    <div class="mobile-menu-overlay">
+      <nav class="mobile-menu">
+        <ul class="y-u-flex y-u-flex-col y-u-gap-16">
+          <li><a href="../layout/index.html" class="active">الرئيسية</a></li>
+          <li><a href="../store/store.html">تسوق</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+          <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
+
+            <a href="../404/404.html">
+              <img src="../../assets/search.svg" alt="" />
+            </a>
+            <a href="../cart/cart.html">
+              <img src="../../assets/cart.svg" alt="" />
+            </a>
+            <a href="../signup/signup.html">
+              <img src="../../assets/person.svg" alt="" />
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero-section">
+      <div class="container y-u-max-w-1200">
+        <h2>ديليش</h2>
+        <div class="bottom"> <div class="right">
+<p>
+  تجربة طعام مميزة وقهوة فاخرة حيث يلتقي المذاق بالأجواء الراقية
+</p>
+<a href="../store/store.html" class="button">تصفح المنيو</a>
+</div>
+        <div class="left">
+          <img src="../../assets/hero1.png" alt="">
+          <img src="../../assets/hero2.png" alt="">
+          <img src="../../assets/hero3.png" alt="">
+          <img src="../../assets/hero4.png" alt="">
+        </div></div>
+       
+      </div>
+
+    </section>
+    <!-- <section class="category-section">
+      <div class="container y-u-max-w-1200">
+        <ul>
+          <li>
+            <img src="../../assets/cat1.jpg" alt="">
+            <p>أورجانيك 100%</p>
+          </li>
+        </ul>
+      </div>
+
+    </section> -->
+
+    <section class="about-us-section">
+      <div class="container y-u-max-w-1200 y-u-flex y-u-flex-col">
+        <div class="right"> <h2>من نحن</h2>
+        <p>
+          هيلثى تشويس هي شركة متخصصة في بيع المنتجات الصحية والعضوية (Organic) اللي بتدعم أسلوب حياة متوازن وصحي. بنوفر
+          مجموعة متنوعة من الأغذية الطبيعية، المنتجات الخالية من المواد الحافظة، والمكملات الغذائية المعتمدة من مصادر
+          موثوقة. هدفنا إننا نساعد عملائنا يلاقوا بدائل صحية وآمنة تعزز صحتهم اليومية وتقلل من الاعتماد على المنتجات
+          الصناعية. في هيلثى تشويس، مؤمنين إن الصحة تبدأ من اختيارنا للأكل والمنتجات الطبيعية، وعشان كده بنضمن إن كل
+          منتج نوفره يجمع بين الجودة والطعم والفائدة.
+        </p></div>
+        <div class="left">
+          <img src="../../assets/about-us.png" alt="">
+        </div>
+       
+      </div>
+    </section>
+    <!--
+    <section class="panner panner-image panner-image2">
+      <div class="div">
+        <p>منتجات صحية بطبيعة نقية</p>
+      </div>
+    </section>
+
+    <section class="discount-section bg-img-section trick">
+
+      <div class="container y-u-max-w-1200">
+        <div class="header y-u-flex y-u-justify-between y-u-items-center">
+          <h2>منتجاتنا</h2>
+          <a href="../store/store.html" class="y-u-text-primary"> عرض المزيد</a>
+        </div>
+        <ul class="grid">
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button class="button"><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+    </section>
+
+
+
+
+    <section class="panner panner-image panner-image2 panner-image3">
+      <div class="div">
+        <p>الأكل الصح مش رفاهية .. ده أسلوب حياة</p>
+        <img src="../../assets/panner-img.png" alt="">
+      </div>
+    </section>
+    <section class="discount-section bg-img-section trick">
+
+      <div class="container y-u-max-w-1200">
+        <div class="header y-u-flex y-u-justify-between y-u-items-center">
+          <h2>منتجاتنا</h2>
+          <a href="../store/store.html" class="y-u-text-primary"> عرض المزيد</a>
+        </div>
+        <ul class="grid">
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button class="button"><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="../product-details/product-details.html">
+              <div class="img">
+                <img src="../../assets/product-1.png" alt="">
+              </div>
+              <div class="content">
+                <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                  <p>قميص قطن صيفى</p>
+                  <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                      alt=""></p>
+                </div>
+                <div class="left">
+                  <button><img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                </div>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+    </section>
+    <section class="opinion-section">
+      <div class="container y-u-max-w-1200">
+        <h2>اراء العملاء</h2>
+        <div class="grid">
+          <div class="card">
+            <div class="img">
+              <img src="../../assets/opinion-img.png" alt="">
+            </div>
+            <div class="content">
+              <p>منذ أن بدأت أستخدم هذه المنتجات العضوية، لاحظت فرقاً واضحاً في صحتي وحيويتي. الطعم طبيعي وجودة المنتجات
+                عالية، والأهم أنني مطمئن لأنها خالية تماماً من المواد الكيميائية.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="../../assets/opinion-img.png" alt="">
+            </div>
+            <div class="content">
+              <p>منذ أن بدأت أستخدم هذه المنتجات العضوية، لاحظت فرقاً واضحاً في صحتي وحيويتي. الطعم طبيعي وجودة المنتجات
+                عالية، والأهم أنني مطمئن لأنها خالية تماماً من المواد الكيميائية.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img">
+              <img src="../../assets/opinion-img.png" alt="">
+            </div>
+            <div class="content">
+              <p>منذ أن بدأت أستخدم هذه المنتجات العضوية، لاحظت فرقاً واضحاً في صحتي وحيويتي. الطعم طبيعي وجودة المنتجات
+                عالية، والأهم أنني مطمئن لأنها خالية تماماً من المواد الكيميائية.</p>
+            </div>
+          </div>
+
+        </div>
+        <div class="pagination">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </section> -->
+
+  </main>
+
+
+
+  <footer class="footer">
+    <div class="container y-u-max-w-1200">
+      <div class="main y-u-flex y-u-flex-col ">
+        <div class="logo">
+          <a href="../layout/index.html">
+            <img src="../../assets/footer-icon.png" alt="footer-icon">
+          </a>
+        </div>
+        <p>مرحبًا بكم فلا ديليش ، المكان الذي يجمع بين المذاق الرائع والأجواء المريحة. نقدم مجموعة متنوعة من الأطباق الطازجة، والحلويات الشهية، والقهوة المختصة المحضّرة بعناية. سواء كنت تبحث عن وجبة سريعة، أو عشاء عائلي، أو وقت ممتع مع الأصدقاء، ستجد عندنا أجواء دافئة وخدمة مميزة تجعل تجربتك فريدة في كل مرة.</p>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>الصفحات</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../layout/index.html">الرئيسيه</a></li>
+          <li><a href="../404/404.html">خدماتنا</a></li>
+          <li><a href="../404/404.html">سابقة اعمالنا</a></li>
+          <li><a href="../about-us/about-us.html">من نحن</a></li>
+          <li><a href="../contact/contact.html">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>السياسات</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../404/404.html">السياسات</a></li>
+          <li><a href="../404/404.html">سياسة الخصوصية</a></li>
+          <li><a href="../404/404.html">سياسة الاسترجاع</a></li>
+          <li><a href="../404/404.html">سياسة الشحن</a></li>
+        </ul>
+      </div>
+      <div class="links y-u-flex y-u-flex-col ">
+        <h2>تواصل معنا</h2>
+        <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
+          <li><a href="../layout/index.html"><img src="../../assets/map.svg" alt=""> الرياض , المملكة العربية
+              السعودية</a></li>
+          <li><a href="#"><img src="../../assets/email.svg" alt=""> Anaqa.store@gmail.com </a></li>
+          <li><a href="#"> <img src="../../assets/phone.svg" alt="">+966 12 345 6789</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="../../js/y-app-init.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+:root {
+  --y-color-primary: #420A0B;
+  --y-color-primary-light: #4c08093d;/*#F3F1F1;*/
+  --y-color-secondary: #E2C092;
+  --y-color-bg: #ffffff;
+  --y-color-trans-bg: #fff0dba4;
+  --y-color-fg: #F1E3D0;
+  --y-color-text: #2c1c07;
+  --y-color-muted: #25221e;
+  --y-color-i: #a0927d;
+
+  --y-color-border: #afa79b;
+  --y-color-primary-contrast: #220505;
+
+  --y-color-danger: #ef4444;
+  --y-color-warning: #f59e0b;
+  --y-color-success: #22c55e;
+  --y-color-transparency: transparent;
+
+  --y-text-bold: 700;
+  --y-text-medium: 500;
+  --y-text-normal: 400;
+  --y-text-light: 300;
+
+  --y-space-0: 0;
+  --y-space-2: 2px;
+  --y-space-4: 4px;
+  --y-space-6: 6px;
+  --y-space-8: 8px;
+  --y-space-10: 10px;
+  --y-space-12: 12px;
+  --y-space-14: 14px;
+  --y-space-16: 16px;
+  --y-space-18: 18px;
+  --y-space-20: 20px;
+  --y-space-22: 22px;
+  --y-space-24: 24px;
+  --y-space-26: 26px;
+  --y-space-28: 28px;
+  --y-space-30: 30px;
+  --y-space-32: 32px;
+  --y-space-34: 34px;
+  --y-space-36: 36px;
+  --y-space-38: 38px;
+  --y-space-40: 40px;
+  --y-space-42: 42px;
+  --y-space-44: 44px;
+  --y-space-46: 46px;
+  --y-space-48: 48px;
+  --y-space-50: 50px;
+  --y-space-56: 56px;
+  --y-space-64: 64px;
+  --y-space-80: 80px;
+  --y-space-96: 96px;
+  --y-space-104: 104px;
+  --y-space-120: 120px;
+  --y-space-144: 144px;
+  --y-space-168: 168px;
+  --y-space-180: 180px;
+  --y-space-196: 196px;
+  --y-space-192: 192px;
+  --y-space-216: 216px;
+  --y-space-240: 240px;
+  --y-space-256: 256px;
+  --y-space-264: 264px;
+  --y-space-288: 288px;
+  --y-space-312: 312px;
+  --y-space-328: 328px;
+  --y-space-336: 336px;
+  --y-space-360: 360px;
+  --y-space-376: 376px;
+  --y-space-392: 392px;
+  --y-space-408: 408px;
+  --y-space-424: 424px;
+  --y-space-440: 440px;
+  --y-space-456: 456px;
+  --y-space-472: 472px;
+  --y-space-488: 488px;
+  --y-space-504: 504px;
+  --y-space-520: 520px;
+  --y-space-536: 536px;
+  --y-space-552: 552px;
+  --y-space-568: 568px;
+  --y-space-584: 584px;
+  --y-space-600: 600px;
+
+  --y-shadow-xs: 0 1px 2px var(--y-color-text);
+  --y-shadow-sm: 0 1px 3px var(--y-color-text), 0 1px 2px var(--y-color-text);
+  --y-shadow-md: 0px 4px 8px -2px var(--y-color-text),
+    0px 2px 4px -2px var(--y-color-text);
+  --y-shadow-lg: 0px 20px 24px -4px var(--y-color-text),
+    0px 8px 8px -4px var(--y-color-text);
+
+  --y-font-sans: "Cairo", ui-sans-serif, system-ui, -apple-system, Segoe UI,
+    Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  --y-font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --y-font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+    --y-font-vlax: "VLAX", ui-sans-serif, system-ui, -apple-system, Segoe UI;
+
+  --y-text-xs: 12px;
+  --y-text-sm: 14px;
+  --y-text-md: 16px;
+  --y-text-lg: 20px;
+  --y-text-xl: 24px;
+  --y-text-2xl: 32px;
+  --y-text-3xl: 40px;
+  --y-text-4xl: 56px;
+
+  --y-line-compact: 1.25;
+  --y-line-normal: 1.6;
+  --y-line-relaxed: 1.8;
+
+  --y-transition-fast: 120ms ease;
+  --y-transition: 200ms ease;
+  --y-transition-slow: 320ms ease;
+}
+
+/* body.dark-theme {
+  --y-color-secondary: #a67b8a;
+  --y-color-bg: #1a1416;
+  --y-color-s-bg: #241d20;
+  --y-color-fg: rgba(193, 149, 160, 0.08);
+  --y-color-text: rgba(255, 255, 255, 0.95);
+  --y-color-muted: rgba(255, 255, 255, 0.7);
+  --y-color-i: #6ca4a1;
+  --y-color-surface: #2a1f23;
+  --y-color-border: #3a2d32;
+  --y-color-primary-contrast: #f5f0f2;
+} */

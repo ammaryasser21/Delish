@@ -1,0 +1,87 @@
+.y-c-btn {
+  gap: var(--y-space-8);
+  padding: calc(var(--y-space-8) + 2px) var(--y-space-16);
+  border-radius: var(--y-radius-8);
+  border: 1px solid var(--y-color-transparency);
+  background: var(--y-color-surface);
+  color: var(--y-color-text);
+  box-shadow: var(--y-shadow-xs);
+  transition: background var(--y-transition), color var(--y-transition),
+    border-color var(--y-transition), box-shadow var(--y-transition);
+}
+
+.y-c-btn:disabled {
+  opacity: var(--y-opacity-60);
+  cursor: not-allowed;
+}
+
+.y-c-btn--primary {
+  background: var(--y-color-primary);
+  color: white;
+}
+.y-c-btn--primary:hover {
+  filter: brightness(var(--y-opacity-95));
+}
+
+.y-c-btn--secondary {
+  background: var(--y-color-secondary);
+  color: var(--y-color-primary-contrast);
+}
+.y-c-btn--secondary:hover {
+  filter: brightness(var(--y-opacity-95));
+}
+
+.y-c-btn--outline {
+  background: var(--y-color-transparency);
+  border-color: var(--y-color-border);
+}
+.y-c-btn--ghost {
+  background: var(--y-color-transparency);
+  box-shadow: var(--y-shadow-none);
+}
+.y-c-btn--ghost:hover {
+  background: var(--y-color-border);
+}
+
+.y-c-btn--danger {
+  background: var(--y-color-danger);
+  color: var(--y-color-primary-contrast);
+}
+.y-c-btn--success {
+  background: var(--y-color-success);
+  color: var(--y-color-primary-contrast);
+}
+.y-c-btn--warning {
+  background: var(--y-color-warning);
+  color: var(--y-color-primary-contrast);
+}
+
+.y-c-btn--sm {
+  padding: var(--y-space-6) var(--y-space-12);
+  font-size: var(--y-text-sm);
+}
+.y-c-btn--lg {
+  padding: var(--y-space-12) var(--y-space-24);
+  font-size: var(--y-text-lg);
+}
+
+.y-c-btn__icon {
+  width: var(--y-space-16);
+  height: var(--y-space-16);
+}
+
+.buttons-section .buttons {
+  display: flex;
+  gap: var(--y-space-16);
+  height: 146px;
+}
+.buttons-section .buttons a {
+  border-radius: var(--y-radius-8);
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: var(--y-space-32);
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Delish",
+  "short_name": "Delish",
+  "description": "متجر Delish يقدم منتجات صحية وعضوية بجودة عالية وسعر يناسبك.",
+  "dir": "rtl",
+  "lang": "ar",
+  "display": "standalone",
+  "start_url": "../layout/index.html",
+  "scope": "../",
+  "background_color": "#F3F1F1",
+  "theme_color": "#086E38",
+  "icons": [
+    {
+      "src": "../assets/icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "prefer_related_applications": false,
+  "categories": [
+    "shopping",
+    "health",
+    "lifestyle"
+  ]
+}
