@@ -1,91 +1,131 @@
 .panner {
-  background-color: transparent;
-  height: 209px;
-  display: flex;
+  background-color: var(--y-color-primary);
+  border-bottom-left-radius: var(--y-space-440);
+  border-top-left-radius: var(--y-space-488);
+  height: var(--y-space-216);
+  display: flex
+;
+  overflow: hidden;
   justify-content: center;
   align-items: center;
   text-align: center;
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
   position: relative;
   padding-top: var(--y-space-0) !important;
-  margin-top: 84px;
-}
-
-.panner-image {
-  background-image: url(../../assets/panner.jpg);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  margin-bottom: var(--y-space-56);
-}
-.panner-image2 {
-  background-image: url(../../assets/panner-hero.jpg);
+  margin-top: var(--y-space-144);
+  font-family: var(--y-font-vlax);
 }
 
 .panner::before {
   content: "";
+  font-family: var(--y-font-vlax);
+  color: var(--y-color-primary-light);
+  font-size: 228px;
+  font-weight: 300;
   position: absolute;
   z-index: 0;
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 0;
-  background: #f3f1f14d;
+  top: 35%;
+  line-height: 0;
+  right: 0;
 }
-.panner-image::before {
-  width: 100%;
-  height: 100%;
+.panner.about-us::before {
+  content: "من نحن";
 }
-.panner-image2::before {
-  background: #086e384d;
+.panner.contact-us::before {
+  content: "تواصل معنا";
+}
+.panner.login::before {
+  content: "تسجيل الدخول";
+}
+.panner.signup::before {
+  content: "إنشاء حساب";
+}
+.panner.forget-password::before {
+  content: "  كلمة المرور";
+}
+.panner.payment::before {
+  content: "الدفع";
+}
+.panner.store::before {
+  content: "المتجر";
+}
+.panner.cart::before {
+  content: "السلة";
 }
 
-.panner h1 {
-  font-size: var(--y-text-4xl);
-  font-weight: bold;
-  color: var(--y-color-text);
-  z-index: 1;
+.main-panner::before {
+  content: "ديليش";
+  font-size: 25vw;
+    top: 35%;
 }
-.panner-image h1 {
-  color: var(--y-color-text);
+
+.main-panner{
+  border-radius: 0;
+  height: auto;
 }
-.panner-image h1 span {
-  color: var(--y-color-primary);
-}
-.panner-image2 .div {
-  display: flex;
+
+.main-panner .div {
+  display: flex
+;
+font-family: var(--y-font-sans);
   flex-direction: row;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
   gap: var(--y-space-16);
-  z-index: 1;
-  width: 70%;
 }
-.panner-image2 .div p {
+.main-panner2 .div {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--y-space-14);
+    padding-block: var(--y-space-32);
+}
+.main-panner2::before {
+  content: "ديليش";
+  position: absolute;
+  z-index: 0;
+  top: 27%;
+  line-height: 0;
+  left: 0;
+  right: auto;
+}
+.main-panner2 .div p {
+  font-size: var(--y-space-48);
+  font-weight: 600;
+  color: var(--y-color-bg);
+}
+.main-panner2 .div p:nth-child(2) {
   font-size: var(--y-space-40);
-  font-weight: bold;
+  font-weight: 400;
+}
+.main-panner2 .div p:nth-child(3) {
+  font-size: var(--y-space-40);
+}
+.main-panner2 .div a {
+  font-size: var(--y-space-16);
+  font-weight: 600;
+  color: var(--y-color-text);
+  background-color: var(--y-color-secondary);
+  padding: var(--y-space-16);
+  border-radius: var(--y-space-8);
+  width: fit-content;
+  padding-inline: var(--y-space-48);
+}
+.main-panner .div img{
+  width: 416px;
+  object-fit: cover;
+}
+.main-panner .div p{
+  font-size: var(--y-space-40);
+  font-weight: 600;
+  color: var(--y-color-bg);
+}
+.panner h1 {
+  font-size: var(--y-text-4xl);
+  font-weight: 300;
   color: var(--y-color-bg);
   z-index: 1;
 }
 
-.panner-image2 .div img {
-  height: 180px;
-  z-index: 1;
-}
-
-.panner-image3 {
-  background-image: url(../../assets/panner-img-2.jpg);
-}
-.panner-image3::before {
-  background: #086e384d;
-}
-.panner-image3 .div {
-  justify-content: center;
-
-}
-.panner-image3 .div p {
-  color: var(--y-color-bg);
-}
 @media (max-width: 768px) {
   .panner h1 {
     font-size: 24px;

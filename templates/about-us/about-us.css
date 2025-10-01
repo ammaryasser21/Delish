@@ -5,14 +5,21 @@
   padding: var(--y-space-40) 0;
 }
 .about-us-section .container {
-  display: flex;
-  justify-content: center;
-  gap: var(--y-space-38);
+  display: grid
+  ;
+      grid-template-columns: 1fr 1fr;
+      justify-content: center;
+      align-items: center;
+      gap: var(--y-space-38);
 }
 .about-us-section .container p {
   font-size: var(--y-space-32);
-  text-align: justify;
-  line-height: var(--y-space-64);
+  text-align: right;
+  line-height: var(--y-space-50);
+}
+.about-us-section .container img {
+  width: 548.7260131835938px;
+  object-fit: cover;
 }
 @media (max-width: 768px) {
   .about-us-section .container p {

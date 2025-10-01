@@ -48,7 +48,6 @@
   text-align: justify;
 }
 .auth-section .container .left img {
-  height: 282px;
   object-fit: cover;
   border-radius: var(--y-space-30);
 }
@@ -82,7 +81,7 @@
   padding: var(--y-space-12) var(--y-space-12);
   border: 2px solid var(--y-color-primary);
   border-radius: var(--y-space-8);
-  background-color: var(--y-color-trans-bg);
+  background-color: var(--y-color-bg);
 }
 .auth-section form .form-group input:focus {
   border-color: var(--y-color-primary);
@@ -99,13 +98,15 @@
   cursor: not-allowed;
 }
 .auth-section form button {
-  width: fit-content;
+  width: 100%;
   padding: var(--y-space-12) var(--y-space-20);
   border-radius: var(--y-space-8);
   background-color: var(--y-color-secondary);
-  color: var(--y-color-bg);
+  color: var(--y-color-primary);
   cursor: pointer;
-  transition: all 0.5s ease;
+  font-weight: 700;
+  transition: all 0.5s 
+ease;
 }
 .auth-section .secondary form button {
   background-color: var(--y-color-primary);
@@ -113,14 +114,11 @@
 }
 .auth-section form button:hover {
   transform: scale(1.05);
-  background-color: var(--y-color-primary-contrast);
-  color: var(--y-color-bg);
-  box-shadow: -6px 6px 13px 0px var(--y-color-primary-contrast);
+  filter: brightness(1.2);
 }
 .auth-section .secondary form button:hover {
-  background-color: var(--y-color-secondary);
-  color: var(--y-color-bg);
-  box-shadow: -6px 6px 9px 0px var(--y-color-bg);
+  transform: scale(1.05);
+  filter: brightness(0.8);
 }
 
 @media (max-width: 768px) {

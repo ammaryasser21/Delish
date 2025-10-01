@@ -35,18 +35,15 @@
   gap: var(--y-space-20);
 }
 .cart-section .top .item {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  align-items: flex-start;
-  padding-bottom: var(--y-space-20);
-  border-bottom: 2px solid var(--y-color-primary);
+  display: grid
+  ;
+      grid-template-columns: 26px auto 1fr 1fr 1fr;
+      align-items: flex-start;
+      gap: var(--y-space-30);
+      padding-bottom: var(--y-space-20);
+      border-bottom: 2px solid var(--y-color-primary);
 }
-.cart-section .top .item .img img {
-  width: 180px;
-  height: 207px;
-  border-radius: 20px;
-  object-fit: cover;
-}
+
 .cart-section .top .item .img {
   display: flex;
   flex-direction: column;
@@ -90,14 +87,17 @@
   color: var(--y-color-danger);
 }
 .cart-section .top .item .quantity {
-  border: 2px solid var(--y-color-primary);
+  box-shadow: 0 0 4px 2px rgb(0 0 0 / 12%);
   color: var(--y-color-text);
-  border-radius: var(--y-space-8);
+  border-radius: var(--y-space-42);
   display: flex;
   justify-content: center;
   align-items: center;
   padding-block: var(--y-space-6);
-  background-color: var(--y-color-primary-light);
+  background-color: var(--y-color-bg);
+}
+.cart-section .top .item > button {
+  align-self: center;
 }
 .cart-section .top .item > button img {
   width: var(--y-space-38);
@@ -168,10 +168,13 @@
 }
 
 .cart-section .top .item .img img {
-  border: 1px solid var(--y-color-primary);
   padding: var(--y-space-20);
-  border-radius: var(--y-space-20);
-  background-color: var(--y-color-primary-light);
+  border-radius: var(--y-space-50);
+  background-color: var(--y-color-bg);
+  box-shadow: 0 0 4px 2px rgb(0 0 0 / 12%);
+  height: 180px;
+  width: 180px;
+  object-fit: cover;
 }
 
 @media (max-width: 768px) {

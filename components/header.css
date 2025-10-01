@@ -1,9 +1,10 @@
 header {
   width: -webkit-fill-available;
   padding: 0px 20px;
-  background-color: var(--y-color-bg);
+  background-color: var(--y-color-fg);
   z-index: 100;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-family: var(--y-font-vlax);
 }
 
 header .container {
@@ -13,13 +14,19 @@ header .logo {
   gap: 32px;
 }
 header .logo img {
-  width: 80px;
+  width:70px;
   cursor: pointer;
   object-fit: contain;
 }
-.logo a {
-  font-size: 24px;
-  font-weight: bolder;
+
+header a{
+  transition:all 0.3s ease;
+}
+header .logo > a{
+
+  border-radius: 50%;
+    background-color: var(--y-color-bg);
+    padding: var(--y-space-6);
 }
 
 header .logo ul.desktop-menu {
@@ -28,13 +35,10 @@ header .logo ul.desktop-menu {
   padding: var(--y-space-8) 0;
 }
 header .logo ul li a {
-  text-decoration: none;
   color: var(--y-color-muted);
-  font-size: 20px;
-  line-height: 28px;
-  padding: 16px 8px;
-  font-weight: 600;
-  transition: color 0.3s ease;
+  font-size: var(--y-space-24);
+  transition: color 0.3s 
+ease;
 }
 header .logo ul li a:hover {
   color: var(--y-color-primary);

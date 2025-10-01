@@ -13,7 +13,7 @@ body {
 body {
   margin: 0;
   line-height: var(--y-line-normal);
-  background: var(--y-color-bg);
+  background: var(--y-color-fg);
   color: var(--y-color-text);
   font-family: var(--y-font-sans);
   font-size: var(--y-text-md);

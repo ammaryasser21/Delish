@@ -60,7 +60,7 @@
 }
 
 .radio-group:has(input[type="radio"]:checked) {
-  background-color: #086e386c;
+  background-color: var(--y-color-i);
   border-radius: var(--y-space-48);
   color: var(--y-color-text);
 }

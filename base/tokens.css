@@ -1,7 +1,8 @@
 :root {
   --y-color-primary: #420A0B;
-  --y-color-primary-light: #4c08093d;/*#F3F1F1;*/
+  --y-color-primary-light: #F1E3D01A;/*#F3F1F1;*/
   --y-color-secondary: #E2C092;
+  --y-color-secondary-light:#420A0B1A;
   --y-color-bg: #ffffff;
   --y-color-trans-bg: #fff0dba4;
   --y-color-fg: #F1E3D0;
