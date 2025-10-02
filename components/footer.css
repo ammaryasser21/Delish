@@ -112,6 +112,10 @@ footer li {
 }
 
 @media (max-width: 768px) {
+  footer .bottom {
+    display: flex !important;
+    flex-wrap: wrap;
+  }
   .footer .container {
     padding-top: var(--y-space-32);
     padding-bottom: var(--y-space-32);

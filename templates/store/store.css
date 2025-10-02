@@ -1,164 +1,45 @@
-.store-section .sidebar {
-  background-color: var(--y-color-bg);
-  padding: var(--y-space-16);
-  border-radius: var(--y-space-16);
-}
-.sidebar,
-.filter-content,
-.filter-options {
-  display: flex;
-  flex-direction: column;
-  gap: var(--y-space-12);
-}
-.filter-header,
-.filter-section-header,
-.filter-option,
-.color-option {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-}
-
-.filter-header,
-.filter-section-header {
-  margin-bottom: var(--y-space-12);
-}
-
-.sidebar input[type="range" i] {
-  appearance: none;
-  cursor: default;
-  color: light-dark(var(--y-color-primary), var(--y-color-text));
-  padding: initial;
-  padding: 2px;
-  border: 2px solid light-dark(var(--y-color-primary), var(--y-color-text));
-}
-
-.sidebar input[type="range"] {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 100%;
-  height: 6px;
-  border-radius: 5px;
-  background: linear-gradient(
-    to right,
-    light-dark(var(--y-color-primary), var(--y-color-text)) 0%,
-    var(--y-color-primary) 50%,
-    #ddd 50%,
-    #ddd 100%
-  );
-  outline: none;
-  cursor: pointer;
-  transition: background 0.3s ease;
-}
-
-.sidebar input[type="range"]::-webkit-slider-thumb {
-  -webkit-appearance: none;
-  appearance: none;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background: white;
-  border: 2px solid light-dark(var(--y-color-primary), var(--y-color-text));
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-  cursor: pointer;
-  transition: transform 0.2s ease;
-}
-
-.sidebar input[type="range"]::-webkit-slider-thumb:hover {
-  transform: scale(1.2);
-}
-
-.range-container {
-  display: flex;
-  flex-direction: column;
-  gap: var(--y-space-8);
-  width: 100%;
-}
-
-.range-value-display {
+.filters .container .buttons{
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: var(--y-space-4);
-  padding: var(--y-space-8) var(--y-space-12);
-  background: linear-gradient(135deg, var(--y-color-primary));
-  color: white;
-  border-radius: var(--y-space-8);
-  font-weight: 600;
-  font-size: 1.1rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
+  gap: var(--y-space-16);
 }
-
-.range-value-display:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-#range-value {
-  font-size: 1.2rem;
-  font-weight: 700;
-}
-
-.currency {
-  font-size: 0.9rem;
-  opacity: 0.9;
-}
-
-.filter-content {
-  max-height: 1000px;
-  overflow: hidden;
-  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
-  opacity: 1;
-}
-
-.filter-content:not(.active) {
-  max-height: 0;
-  opacity: 0;
-}
-
-.filter-options {
-  max-height: 500px;
-  overflow: hidden;
-  transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
-  opacity: 1;
-}
-
-.filter-options:not(.active) {
-  max-height: 0;
-  opacity: 0;
-}
-
-.filter-toggle,
-.section-toggle {
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: var(--y-space-4);
-  border-radius: var(--y-space-4);
-  transition: background-color 0.2s ease, transform 0.2s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.filter-toggle:hover,
-.section-toggle:hover {
-  background-color: rgba(0, 0, 0, 0.05);
-  transform: scale(1.05);
-}
-
-.filter-toggle i,
-.section-toggle i {
-  transition: transform 0.3s ease;
-  font-size: 0.9rem;
+.filters .buttons .button{
+  padding: var(--y-space-12) var(--y-space-36);
+  border-radius: var(--y-space-38);
+  border: 2px solid var(--y-color-primary);
+  background-color: var(--y-color-fg);
   color: var(--y-color-text);
+  cursor: pointer;
+  font-size: var(--y-space-24);
+  transition: all 0.2s ease-in-out;
+}
+.filters .buttons .button:hover{
+  background-color: var(--y-color-primary);
+  color: var(--y-color-fg);
+}
+.filters .buttons .button.active{
+  background-color: var(--y-color-primary);
+  color: var(--y-color-fg) !important;
+}
+.store-section .container {
+  border-bottom: 3px solid var(--y-color-secondary-light);
 }
 
-.filter-toggle.active i,
-.section-toggle.active i {
-  transform: rotate(180deg);
+.store-section .header.header-store h2{
+    font-size: var(--y-space-40);
+    font-weight: 300;
+    background-color: var(--y-color-primary);
+    color: var(--y-color-fg);
+    border-bottom-left-radius: var(--y-space-40);
+    border-top-left-radius: var(--y-space-40);
+    margin-top: var(--y-space-32);
+    padding-inline: var(--y-space-56);
+    text-align: center;
+    line-height: 1;
+    padding-block: var(--y-space-14);
+    padding-bottom: var(--y-space-22);
 }
+
 
 @media (max-width: 768px) {
   .filter-content:not(.active) {

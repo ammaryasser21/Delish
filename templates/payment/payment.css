@@ -60,9 +60,9 @@
 }
 
 .radio-group:has(input[type="radio"]:checked) {
-  background-color: var(--y-color-i);
+  background-color: var(--y-color-primary);
   border-radius: var(--y-space-48);
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
 }
 
 input[type="radio" i]:checked {
@@ -93,17 +93,16 @@ input[type="radio" i]:checked {
   background-color: var(--y-color-secondary);
 }
 
-.payment-section .products {
-  border: 2px solid var(--y-color-primary);
-  border-radius: var(--y-space-12);
-  padding: var(--y-space-24);
-}
 
 .payment-section .product-grid {
+  background-color: var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-24);
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--y-space-16);
   margin-bottom: var(--y-space-16);
+  color: var(--y-color-bg);
 }
 
 .payment-section .product-item {
@@ -121,12 +120,12 @@ input[type="radio" i]:checked {
   border: 1px solid var(--y-color-primary);
   border-radius: var(--y-space-12);
   padding: var(--y-space-12);
-  background-color: var(--y-color-primary-light);
+  background-color: var(--y-color-bg);
 }
 
 .payment-section .product-item p {
   margin: 0;
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
   display: flex;
   align-items: center;
   gap: var(--y-space-8);
@@ -137,7 +136,6 @@ input[type="radio" i]:checked {
   display: flex;
   flex-direction: column;
   gap: var(--y-space-8);
-  align-items: center;
 }
 
 .payment-section .product-item p img {
@@ -163,7 +161,8 @@ input[type="radio" i]:checked {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
+  background-color: var(--y-color-primary);
 }
 .payment-section .total img {
   width: 24px;

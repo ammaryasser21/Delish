@@ -209,6 +209,18 @@ width: 429px;
   height: 60%;
   background-color: var(--y-color-primary);
 }
+.products-section.store-section:last-child{
+  overflow: visible;
+}
+.products-section.store-section:last-child::after {
+
+  bottom: 71px;
+  height: 50%;
+  
+}
+.products-section.store-section::after {
+  transform:skew(360deg, 355deg);
+}
 
 .grid .card a {
   display: flex
@@ -272,6 +284,10 @@ width: 429px;
       background-color: var(--y-color-primary);
       padding: var(--y-space-12);
       border-radius: var(--y-space-30);
+      transition: all 0.2s ease-in-out;
+}
+.grid .card a .content .left button:hover {
+  background-color: var(--y-color-secondary);
 }
 
 .opinion-section .container {
@@ -291,6 +307,7 @@ width: 429px;
   ;
       justify-content: center;
       position: relative;
+      gap: var(--y-space-24);
 }
 .opinion-section .container .grid::before{
   content: url("../../assets/arrow-right.svg");
@@ -321,33 +338,24 @@ width: 429px;
 }
 
 .opinion-section .container .grid .card {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  position: relative;
+  display: flex
+  ;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 44%;
+      border-radius: var(--y-space-48);
+      gap: var(--y-space-20);
+      padding: var(--y-space-24);
+      background-color: var(--y-color-primary);
+      color: var(--y-color-bg);
 }
 .opinion-section .container .grid .card p{
   font-size: var(--y-space-24);
   font-weight: 600;
   color: var(--y-color-bg);
 }
-.opinion-section .container .grid .card .img {
-  width: fit-content;
-  border-radius: var(--y-space-24);
-  display: flex
-;
-  justify-content: center;
-  align-items: center;
-  position: absolute;
-  top: -85px;
-}
-.opinion-section .container .grid .card .img img {
-  width: 150px;
-  height: 150px;
-  border-radius: var(--y-space-104);
-  object-fit: cover;
-}
+
 
 .opinion-section .container .grid .card .content {
   display: flex
@@ -355,18 +363,14 @@ width: 429px;
   flex-direction: column;
   justify-content: center;
   text-align: center;
-  gap: var(--y-space-38);
-  border-radius: var(--y-space-10);
-  height: 349px;
-  width: 811px;
-  place-items: center;
-  padding-bottom: var(--y-space-26);
-  padding-inline: var(--y-space-24);
-  padding-top: var(--y-space-64);
-  background-color: var(--y-color-primary);
-  color: var(--y-color-bg);
-      clip-path: path("M 27 0 L 288 0 C 300 0 307.5 0 316.5 29.64 C 345 101.4 465 101.4 492 29.64 C 502.5 0 510 0 522 0 L 783 0 C 810 0 810 0 810 42.12 L 810 308.88 C 810 351 810 351 783 351 L 27 351 C 0 351 0 351 0 308.88 L 0 42.12 C 0 0 0 0 27 0Z");
+  align-items: center;
+  gap: var(--y-space-20);
+
     
+    }
+    .opinion-section .container .grid .card .content p{
+      font-weight: 300;
+      padding-inline: var(--y-space-20);
     }
 .opinion-section .container .grid .card .content .stars i {
   color: var(--y-color-secondary);
@@ -381,9 +385,9 @@ width: 429px;
 }
 .pagination .dot {
   width: 15px;
-  height: 15px;
-  border-radius: 50%;
-  background-color: var(--y-color-primary-light);
+  height: 8px;
+  border-radius: var(--y-space-8);
+  background-color: var(--y-color-secondary);
 }
 .pagination .dot.active {
   background-color: var(--y-color-primary);

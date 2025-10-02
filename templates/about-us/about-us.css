@@ -26,6 +26,9 @@
     font-size: var(--y-space-20);
     line-height: var(--y-space-38);
   }
+  .about-us-section .container {
+    grid-template-columns: 1fr;
+  }
   .about-us-section .container h2 {
     font-size: var(--y-space-24);
   }

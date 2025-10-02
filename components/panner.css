@@ -20,13 +20,14 @@
   content: "";
   font-family: var(--y-font-vlax);
   color: var(--y-color-primary-light);
-  font-size: 228px;
+  font-size: 19vw;
   font-weight: 300;
   position: absolute;
   z-index: 0;
   top: 35%;
   line-height: 0;
   right: 0;
+  text-wrap: nowrap;
 }
 .panner.about-us::before {
   content: "من نحن";
@@ -47,7 +48,7 @@
   content: "الدفع";
 }
 .panner.store::before {
-  content: "المتجر";
+  content: "المنيو";
 }
 .panner.cart::before {
   content: "السلة";
@@ -132,8 +133,9 @@ font-family: var(--y-font-sans);
   }
   .panner {
     height: auto;
-    padding-block: var(--y-space-50) !important;
-    margin-top: var(--y-space-120);
+    padding-block: var(--y-space-24) !important;
+    margin-top: var(--y-space-180);
+    width: 90%;
   }
   .panner.auth {
     height: 100px;

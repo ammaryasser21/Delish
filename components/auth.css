@@ -51,6 +51,7 @@
   object-fit: cover;
   border-radius: var(--y-space-30);
 }
+
 .auth-section form {
   display: flex;
   flex-direction: column;
@@ -82,11 +83,11 @@
   border: 2px solid var(--y-color-primary);
   border-radius: var(--y-space-8);
   background-color: var(--y-color-bg);
+  transition: all 0.2s ease-in-out;
+  outline: none;
 }
 .auth-section form .form-group input:focus {
-  border-color: var(--y-color-primary);
-  box-shadow: 0 0 0 3px
-    color-mix(in oklab, var(--y-color-primary) 20%, transparent);
+  border-color: var(--y-color-border);
   outline: none;
 }
 .auth-section form .form-group input:disabled {

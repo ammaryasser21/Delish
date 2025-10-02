@@ -123,7 +123,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--y-space-20);
-  border: 2px solid var(--y-color-primary);
+  background-color: var(--y-color-primary);
   border-radius: var(--y-space-22);
   padding: var(--y-space-38);
   width: 460px;
@@ -132,6 +132,7 @@
   font-size: var(--y-space-20);
   text-align: center;
   font-weight: bold;
+  color: var(--y-color-bg);
 }
 .cart-section .bottom .total {
   display: flex;
@@ -140,7 +141,7 @@
 }
 .cart-section .bottom .total p {
   font-size: var(--y-space-16);
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
   font-weight: 700;
   display: flex;
   flex-direction: row;
@@ -149,15 +150,16 @@
 }
 .cart-section .bottom .total p span {
   font-size: var(--y-space-16);
-  color: var(--y-color-text);
+  color: var(--y-color-bg);
   font-weight: 300;
 }
 .cart-section .bottom a {
   padding: var(--y-space-12) var(--y-space-24);
   border-radius: var(--y-space-8);
-  background-color: var(--y-color-primary);
-  color: var(--y-color-bg);
+  background-color: var(--y-color-fg);
+  color: var(--y-color-primary);
   cursor: pointer;
+  font-weight: 600;
   transition: all 0.5s ease;
   text-decoration: none;
   width: 100%;
