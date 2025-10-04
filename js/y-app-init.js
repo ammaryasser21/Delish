@@ -96,86 +96,6 @@
       });
     }
 
-    const initRangeInput = () => {
-      const rangeInput = document.getElementById("price-range");
-      const rangeValueDisplay = document.getElementById("range-value");
-
-      if (rangeInput && rangeValueDisplay) {
-        const updateRangeGradient = (value) => {
-          const percentage = (value / rangeInput.max) * 100;
-          const primaryColor =
-            getComputedStyle(document.documentElement)
-              .getPropertyValue("--y-color-primary")
-              .trim() || "#007bff";
-
-          const gradient = `linear-gradient(
-            to left,
-            ${primaryColor} 0%,
-            ${primaryColor} ${percentage}%,
-            #ddd ${percentage}%,
-            #ddd 100%
-          )`;
-
-          rangeInput.style.background = gradient;
-
-          rangeValueDisplay.textContent = value;
-        };
-
-        updateRangeGradient(rangeInput.value);
-
-        rangeInput.addEventListener("input", (e) => {
-          updateRangeGradient(e.target.value);
-        });
-
-        rangeInput.addEventListener("change", (e) => {
-          updateRangeGradient(e.target.value);
-        });
-
-        rangeInput.addEventListener("mouseenter", () => {
-          rangeInput.style.transition = "background 0.3s ease";
-        });
-
-        rangeInput.addEventListener("mouseleave", () => {
-          rangeInput.style.transition = "background 0.1s ease";
-        });
-      }
-    };
-
-    initRangeInput();
-
-    const initFilterToggles = () => {
-      const filterToggle = document.querySelector(".filter-toggle");
-      const filterContent = document.querySelector(".filter-content");
-
-      if (filterToggle && filterContent) {
-        filterToggle.addEventListener("click", () => {
-          filterContent.classList.toggle("active");
-          const icon = filterToggle.querySelector("i");
-          if (icon) {
-            icon.classList.toggle("fa-chevron-up");
-            icon.classList.toggle("fa-chevron-down");
-          }
-        });
-      }
-
-      const sectionToggles = document.querySelectorAll(".section-toggle");
-
-      sectionToggles.forEach((toggle) => {
-        toggle.addEventListener("click", () => {
-          const section = toggle.closest(".filter-section");
-          const options = section.querySelector(".filter-options");
-          const icon = toggle.querySelector("i");
-
-          if (options && icon) {
-            options.classList.toggle("active");
-            icon.classList.toggle("fa-chevron-up");
-            icon.classList.toggle("fa-chevron-down");
-          }
-        });
-      });
-    };
-
-    initFilterToggles();
 
     const initTestimonialsSlider = () => {
       const sliderWrapper = document.querySelector('.slider-wrapper');
@@ -184,7 +104,7 @@
       const dots = document.querySelectorAll('.pagination .dot');
       
       if (!sliderWrapper || !prevBtn || !nextBtn) {
-        return; // Exit if elements don't exist
+        return;
       }
 
       const cards = sliderWrapper.querySelectorAll('.card');
