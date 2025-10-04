@@ -1,6 +1,6 @@
 :root {
   --y-color-primary: #420A0B;
-  --y-color-primary-light: #F1E3D01A;/*#F3F1F1;*/
+  --y-color-primary-light: #F1E3D01A;
   --y-color-secondary: #E2C092;
   --y-color-secondary-light:#420A0B1A;
   --y-color-bg: #ffffff;
@@ -117,15 +117,3 @@
   --y-transition-slow: 320ms ease;
 }
 
-/* body.dark-theme {
-  --y-color-secondary: #a67b8a;
-  --y-color-bg: #1a1416;
-  --y-color-s-bg: #241d20;
-  --y-color-fg: rgba(193, 149, 160, 0.08);
-  --y-color-text: rgba(255, 255, 255, 0.95);
-  --y-color-muted: rgba(255, 255, 255, 0.7);
-  --y-color-i: #6ca4a1;
-  --y-color-surface: #2a1f23;
-  --y-color-border: #3a2d32;
-  --y-color-primary-contrast: #f5f0f2;
-} */

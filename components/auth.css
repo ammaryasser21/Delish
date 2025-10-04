@@ -106,8 +106,7 @@
   color: var(--y-color-primary);
   cursor: pointer;
   font-weight: 700;
-  transition: all 0.5s 
-ease;
+  transition: all 0.5s ease;
 }
 .auth-section .secondary form button {
   background-color: var(--y-color-primary);

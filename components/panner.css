@@ -3,8 +3,7 @@
   border-bottom-left-radius: var(--y-space-440);
   border-top-left-radius: var(--y-space-488);
   height: var(--y-space-216);
-  display: flex
-;
+  display: flex;
   overflow: hidden;
   justify-content: center;
   align-items: center;
@@ -57,28 +56,28 @@
 .main-panner::before {
   content: "ديليش";
   font-size: 25vw;
-    top: 35%;
+  top: 35%;
 }
 
-.main-panner{
+.main-panner {
   border-radius: 0;
   height: auto;
 }
 
 .main-panner .div {
-  display: flex
-;
-font-family: var(--y-font-sans);
+  display: flex;
+  font-family: var(--y-font-sans);
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
   gap: var(--y-space-16);
 }
 .main-panner2 .div {
-    flex-direction: column;
-    align-items: center;
-    gap: var(--y-space-14);
-    padding-block: var(--y-space-32);
+  flex-direction: column;
+  align-items: center;
+  gap: var(--y-space-14);
+  padding-block: var(--y-space-32);
+  z-index: 2;
 }
 .main-panner2::before {
   content: "ديليش";
@@ -110,12 +109,16 @@ font-family: var(--y-font-sans);
   border-radius: var(--y-space-8);
   width: fit-content;
   padding-inline: var(--y-space-48);
+  transition: all 0.3s ease;
 }
-.main-panner .div img{
+.main-panner2 .div a:hover {
+  background-color: var(--y-color-fg);
+}
+.main-panner .div img {
   width: 416px;
   object-fit: cover;
 }
-.main-panner .div p{
+.main-panner .div p {
   font-size: var(--y-space-40);
   font-weight: 600;
   color: var(--y-color-bg);
@@ -134,9 +137,14 @@ font-family: var(--y-font-sans);
   .panner {
     height: auto;
     padding-block: var(--y-space-24) !important;
-    margin-top: var(--y-space-180);
-    width: 90%;
-  }
+    margin-top: var(--y-space-104);
+    margin-inline: var(--y-space-16);
+    width: auto;
+}
+.main-panner{
+  width: 100%;
+  margin-inline: var(--y-space-0);
+}
   .panner.auth {
     height: 100px;
     padding-block: var(--y-space-50) !important;
@@ -157,15 +165,23 @@ font-family: var(--y-font-sans);
   }
   .panner-image2 .div img {
     height: 140px;
-  }  .panner-image2 {
+  }
+  .panner-image2 {
     height: 450px;
   }
   .panner-image2 .div {
-
     width: 90%;
   }
   .panner-image2 .div p {
     font-size: var(--y-space-32);
   }
-
+  .main-panner .div img {
+    width: 150px;
+  }
+  .panner .div p {
+    font-size: var(--y-space-16);
+}
+.main-panner2 .div p{
+  font-size: var(--y-space-16) !important;
+}
 }

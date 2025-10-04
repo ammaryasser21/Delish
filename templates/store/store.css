@@ -1,9 +1,10 @@
-.filters .container .buttons{
+.filters .container .buttons {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: var(--y-space-16);
 }
-.filters .buttons .button{
+.filters .buttons .button {
   padding: var(--y-space-12) var(--y-space-36);
   border-radius: var(--y-space-38);
   border: 2px solid var(--y-color-primary);
@@ -13,11 +14,11 @@
   font-size: var(--y-space-24);
   transition: all 0.2s ease-in-out;
 }
-.filters .buttons .button:hover{
+.filters .buttons .button:hover {
   background-color: var(--y-color-primary);
   color: var(--y-color-fg);
 }
-.filters .buttons .button.active{
+.filters .buttons .button.active {
   background-color: var(--y-color-primary);
   color: var(--y-color-fg) !important;
 }
@@ -25,21 +26,20 @@
   border-bottom: 3px solid var(--y-color-secondary-light);
 }
 
-.store-section .header.header-store h2{
-    font-size: var(--y-space-40);
-    font-weight: 300;
-    background-color: var(--y-color-primary);
-    color: var(--y-color-fg);
-    border-bottom-left-radius: var(--y-space-40);
-    border-top-left-radius: var(--y-space-40);
-    margin-top: var(--y-space-32);
-    padding-inline: var(--y-space-56);
-    text-align: center;
-    line-height: 1;
-    padding-block: var(--y-space-14);
-    padding-bottom: var(--y-space-22);
+.store-section .header.header-store h2 {
+  font-size: var(--y-space-40);
+  font-weight: 300;
+  background-color: var(--y-color-primary);
+  color: var(--y-color-fg);
+  border-bottom-left-radius: var(--y-space-40);
+  border-top-left-radius: var(--y-space-40);
+  margin-top: var(--y-space-32);
+  padding-inline: var(--y-space-56);
+  text-align: center;
+  line-height: 1;
+  padding-block: var(--y-space-14);
+  padding-bottom: var(--y-space-22);
 }
-
 
 @media (max-width: 768px) {
   .filter-content:not(.active) {
@@ -73,5 +73,12 @@
 @media (max-width: 500px) {
   .store-section .grid {
     grid-template-columns: repeat(1, 1fr);
+  }
+  .filters .buttons .button {
+    padding: var(--y-space-12) var(--y-space-16);
+    font-size: var(--y-space-22);
+  }
+  .store-section .header.header-store h2 {
+    font-size: var(--y-space-24);
   }
 }

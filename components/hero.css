@@ -1,214 +1,114 @@
-/* Hero Slider Container */
-.hero-slider-container {
+
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  gap: var(--y-space-16);
+  overflow: visible;
   position: relative;
-  width: 100%;
-  overflow: hidden;
+    z-index: 1;
 }
 
-.hero-slider {
-  position: relative;
-  width: 100%;
-  height: 555px;
+.hero-section h2 {
+  font-family: var(--y-font-vlax);
+  font-size: var(--y-space-96);
+  font-weight: 300;
+  color: var(--y-color-primary);
+  text-transform: uppercase;
+  padding-right: var(--y-space-120);
+}
+.hero-section .bottom {
   display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-slide {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  transform: translateX(100%);
-  transition: all var(--y-transition-slow);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-slide.active {
-  opacity: 1;
-  transform: translateX(0);
-}
-
-.hero-slide img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  background-color: var(--y-color-surface);
-}
-
-/* Slider Controls */
-.hero-slider-controls {
-  position: absolute;
-  top: 50%;
-  left: 0;
-  right: 0;
-  transform: translateY(-50%);
-  display: flex;
+  flex-direction: row;
   justify-content: space-between;
-  padding: 0 var(--y-space-20);
-  pointer-events: none;
-  z-index: 10;
-}
-
-.hero-slider-btn {
-  background: rgba(255, 255, 255, 0.9);
-  border: none;
-  border-radius: var(--y-radius-full);
-  width: 48px;
-  height: 48px;
-  display: flex;
   align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all var(--y-transition);
-  pointer-events: all;
-  box-shadow: var(--y-shadow-md);
-  color: var(--y-color-text);
+  gap: var(--y-space-16);
+  overflow: visible;
+  background-color: var(--y-color-primary);
+  border-radius: var(--y-space-264);
+  color: var(--y-color-bg);
+  padding: var(--y-space-16);
+  padding-block: var(--y-space-50);
 }
-
-.hero-slider-btn:hover {
-  background: rgba(255, 255, 255, 1);
-  transform: scale(1.1);
-  box-shadow: var(--y-shadow-lg);
+.hero-section .bottom .left {
+  position: relative;
+  width: 50%;
 }
-
-.hero-slider-btn:active {
-  transform: scale(0.95);
-}
-
-.hero-slider-btn i {
-  font-size: 16px;
-  color: var(--y-color-text);
-}
-
-/* Slider Indicators */
-.hero-slider-indicators {
+.hero-section .bottom .left img {
+  width: 50%;
+  object-fit: cover;
   position: absolute;
-  bottom: var(--y-space-20);
-  left: 50%;
-  transform: translateX(-50%);
+  transition: all 0.3s ease;
+}
+.hero-section .bottom .left img:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(6px 12px 8px var(--y-color-primary-contrast));
+}
+.hero-section .bottom .left img:nth-child(1) {
+  bottom: 0;
+  left: -10%;
+}
+.hero-section .bottom .left img:nth-child(2) {
+  bottom: 0;
+  left: 40%;
+}
+.hero-section .bottom .left img:nth-child(3) {
+  
+  left: -10%;
+}
+.hero-section .bottom .left img:nth-child(4) {
+  
+  left: 40%;
+}
+.hero-section .right {
+  width: 50%;
+  padding-right: var(--y-space-96);
   display: flex;
-  gap: var(--y-space-8);
-  z-index: 10;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: var(--y-space-16);
 }
-
-.hero-indicator {
-  width: 12px;
-  height: 12px;
-  border-radius: var(--y-radius-full);
-  border: 2px solid rgba(255, 255, 255, 0.5);
-  background: rgba(255, 255, 255, 0.9);
-  cursor: pointer;
-  transition: all var(--y-transition);
-  padding: 0;
+.hero-section .right p {
+  font-size: var(--y-space-40);
+  font-weight: 600;
+  color: var(--y-color-bg);
+  text-transform: uppercase;
 }
-
-.hero-indicator:hover {
-  border-color: rgba(255, 255, 255, 0.8);
-  transform: scale(1.2);
-}
-
-.hero-indicator.active {
-  background: rgba(255, 255, 255, 0.9);
-  border-color: rgba(255, 255, 255, 0.9);
-  width: 30px;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-  .hero-slider {
-    height: 300px;
-  }
-
-  .hero-slider-controls {
-    padding: 0 var(--y-space-12);
-  }
-
-  .hero-slider-btn {
-    width: 40px;
-    height: 40px;
-  }
-
-  .hero-slider-btn i {
-    font-size: 14px;
-  }
-
-  .hero-slider-indicators {
-    bottom: var(--y-space-12);
-  }
-
-  .hero-indicator {
-    width: 10px;
-    height: 10px;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-slider {
-    height: 250px;
-  }
-
-  .hero-slider-controls {
-    padding: 0 var(--y-space-8);
-  }
-
-  .hero-slider-btn {
-    width: 36px;
-    height: 36px;
-  }
-
-  .hero-slider-btn i {
-    font-size: 12px;
-  }
-}
-
-/* Dark theme adjustments */
-body.dark-theme .hero-slider-btn {
-  background: rgba(42, 31, 35, 0.9);
+.hero-section .bottom .right a {
+  background-color: var(--y-color-secondary);
+  padding-block: var(--y-space-8);
+  padding-inline: var(--y-space-20);
+  border-radius: var(--y-space-20);
+  width: fit-content;
   color: var(--y-color-text);
-  border: 1px solid var(--y-color-border);
+  transition: all 0.3s ease;
+  font-weight: 600;
 }
-
-body.dark-theme .hero-slider-btn:hover {
-  background: rgba(42, 31, 35, 1);
+.hero-section .bottom .right a:hover {
+  filter: brightness(1.2);
+  transform: scale(1.2);
+  box-shadow: 0px 4px 15px 4px var(--y-color-primary-contrast);
 }
-
-body.dark-theme .hero-indicator {
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-body.dark-theme .hero-indicator:hover {
-  border-color: rgba(255, 255, 255, 0.6);
-}
-
-body.dark-theme .hero-indicator.active {
-  background: var(--y-color-primary);
-  border-color: var(--y-color-primary);
-}
-
-/* Animation for smooth transitions */
-@keyframes slideIn {
-  from {
-    opacity: 0;
-    transform: translateX(100%);
+@media (max-width: 900px) {
+  .hero-section .right {
+    width: 60%;
+    padding-right: var(--y-space-22);
+    text-align: start;
+    align-items: start;
+    gap: var(--y-space-12);
   }
-  to {
-    opacity: 1;
-    transform: translateX(0);
+  .hero-section .right p {
+    font-size: initial;
   }
+  .hero-section h2 {
+    padding-right: 10%;
+    font-size: var(--y-space-64);
 }
-
-@keyframes slideOut {
-  from {
-    opacity: 1;
-    transform: translateX(0);
-  }
-  to {
-    opacity: 0;
-    transform: translateX(-100%);
-  }
+.hero-section .bottom {
+  gap: var(--y-space-0); 
+  border-radius: var(--y-space-96);
+  padding: var(--y-space-16);
+}
 }

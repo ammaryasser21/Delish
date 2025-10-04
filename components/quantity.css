@@ -1,0 +1,25 @@
+.quantity {
+  display: flex;
+  flex-direction: row;
+  gap: var(--y-space-10);
+}
+.quantity input {
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-40);
+  text-align: center;
+  width: 68px;
+  background-color: var(--y-color-fg);
+  padding-right: var(--y-space-16);
+}
+.quantity button {
+  width: var(--y-space-32);
+  height: var(--y-space-32);
+  border-radius: var(--y-space-32);
+  background-color: var(--y-color-primary);
+  color: var(--y-color-bg);
+  transition: all 0.3s ease;
+}
+
+.quantity button:hover {
+  background-color: var(--y-color-secondary);
+}

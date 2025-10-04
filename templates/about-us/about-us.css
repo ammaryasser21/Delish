@@ -5,12 +5,11 @@
   padding: var(--y-space-40) 0;
 }
 .about-us-section .container {
-  display: grid
-  ;
-      grid-template-columns: 1fr 1fr;
-      justify-content: center;
-      align-items: center;
-      gap: var(--y-space-38);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  align-items: center;
+  gap: var(--y-space-38);
 }
 .about-us-section .container p {
   font-size: var(--y-space-32);

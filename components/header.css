@@ -14,19 +14,18 @@ header .logo {
   gap: 32px;
 }
 header .logo img {
-  width:70px;
+  width: 70px;
   cursor: pointer;
   object-fit: contain;
 }
 
-header a{
-  transition:all 0.3s ease;
+header a {
+  transition: all 0.3s ease;
 }
-header .logo > a{
-
+header .logo > a {
   border-radius: 50%;
-    background-color: var(--y-color-bg);
-    padding: var(--y-space-6);
+  background-color: var(--y-color-bg);
+  padding: var(--y-space-6);
 }
 
 header .logo ul.desktop-menu {
@@ -37,8 +36,7 @@ header .logo ul.desktop-menu {
 header .logo ul li a {
   color: var(--y-color-muted);
   font-size: var(--y-space-24);
-  transition: color 0.3s 
-ease;
+  transition: color 0.3s ease;
 }
 header .logo ul li a:hover {
   color: var(--y-color-primary);
@@ -146,7 +144,7 @@ header .user-nav i {
 .mobile-menu ul li a {
   text-decoration: none;
   color: var(--y-color-muted);
-  font-size: 18px;
+  font-size: var(--y-space-40);
   font-weight: 600;
   padding: 12px 0;
   display: block;
@@ -181,11 +179,11 @@ header .user-nav i {
   }
 
   header .logo {
-    gap: 20px;
+    gap: var(--y-space-20);
   }
 
   header .logo img {
-    width: 100px;
+    width: var(--y-space-56);
   }
 
   header .logo ul.desktop-menu {

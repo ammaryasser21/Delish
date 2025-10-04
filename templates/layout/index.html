@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
   <link rel="stylesheet" href="../../components/toggle.css" />
+  <link rel="stylesheet" href="../../components/hero.css">
 
   <link rel="stylesheet" href="../../components/products.css" />
   <link rel="stylesheet" href="../../components/buttons.css" />
@@ -71,7 +72,6 @@
           <li><a href="../about-us/about-us.html">من نحن</a></li>
           <li><a href="../contact/contact.html">تواصل معنا</a></li>
           <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
-
             <a href="../404/404.html">
               <img src="../../assets/search.svg" alt="" />
             </a>
@@ -110,17 +110,6 @@
       </div>
 
     </section>
-    <!-- <section class="category-section">
-      <div class="container y-u-max-w-1200">
-        <ul>
-          <li>
-            <img src="../../assets/cat1.jpg" alt="">
-            <p>أورجانيك 100%</p>
-          </li>
-        </ul>
-      </div>
-
-    </section> -->
 
     <section class="about-us-section">
       <div class="container y-u-max-w-1200 y-u-flex y-u-flex-col">
@@ -311,48 +300,59 @@
       </div>
     </section>
 
-    
+
     <section class="opinion-section">
       <div class="container y-u-max-w-1200">
         <h2>اراء العملاء</h2>
         <div class="grid">
-          <div class="card">
-            <p>محمد عبد الله</p>
-            <div class="content">
-<p>
+          <div class="slider-container">
+            <div class="slider-wrapper">
+              <div class="card">
+                <p>محد عبد الله</p>
+                <div class="content">
+                  <p>
 
-  "المكان رائع بالفعل! الأطعمة لذيذة للغاية، والمشروبات مُحضَّرة بعناية وإتقان. الأجواء مريحة و مميزة تختلف عن أي مكان آخر قمت بزيارته. بالتأكيد لن تكون هذه آخر زيارة لي .”
-</p>                <div class="stars y-u-flex y-u-items-center y-u-gap-8">
-                  <i class="fa-solid fa-star checked"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
+                    "المكان رائع بالفعل! الأطعمة لذيذة للغاية، والمشروبات مُحضَّرة بعناية وإتقان. الأجواء مريحة و مميزة
+                    تختلف عن أي مكان آخر قمت بزيارته. بالتأكيد لن تكون هذه آخر زيارة لي ."
+                  </p>
+                  <div class="stars y-u-flex y-u-items-center y-u-gap-8">
+                    <i class="fa-solid fa-star checked"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
                 </div>
-            </div>
-          </div>
-          <div class="card">
-            <p>محمد عبد الله</p>
-            <div class="content">
-<p>
-  "تجربتي في هذا المكان كانت أكثر من رائعة، الأطباق لذيذة والمشروبات منعشة ومتنوعة. الخدمة سريعة وطاقم العمل ودود للغاية. أنصح الجميع بزيارته لقضاء وقت ممتع مع الأصدقاء ."
-</p>                <div class="stars y-u-flex y-u-items-center y-u-gap-8">
-                  <i class="fa-solid fa-star checked"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
-                  <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="card">
+                <p>محمد عبد الله</p>
+                <div class="content">
+                  <p>
+                    "تجربتي في هذا المكان كانت أكثر من رائعة، الأطباق لذيذة والمشروبات منعشة ومتنوعة. الخدمة سريعة وطاقم
+                    العمل ودود للغاية. أنصح الجميع بزيارته لقضاء وقت ممتع مع الأصدقاء ."
+                  </p>
+                  <div class="stars y-u-flex y-u-items-center y-u-gap-8">
+                    <i class="fa-solid fa-star checked"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                  </div>
                 </div>
+              </div>
             </div>
+            <button class="slider-btn prev-btn" aria-label="Previous testimonial">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" aria-label="Next testimonial">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
           </div>
-
-
         </div>
-        <!-- <div class="pagination">
+        <div class="pagination">
           <div class="dot active"></div>
           <div class="dot"></div>
-          <div class="dot"></div>
-        </div> -->
+        </div>
       </div>
     </section>
 
