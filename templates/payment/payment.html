@@ -102,15 +102,49 @@
         <input type="text" placeholder="الرمز البريدي">
         <input type="text" placeholder="رقم الجوال">
         <h2>طريقة الدفع</h2>
-        <div class="radio-group"> <input type="radio" name="payment" id="card">
-          <label for="card"> الدفع عند الاستلام</label>
+        <div class="radio-group">
+          <input type="radio" name="payment" id="cash" checked>
+          <label for="cash"> الدفع عند الاستلام</label>
         </div>
-        <div class="radio-group"> <input type="radio" name="payment" id="card">
-          <label for="card"> visa</label>
+        <div class="radio-group">
+          <input type="radio" name="payment" id="visa">
+          <label for="visa">visa</label>
+        </div>
+
+        <div class="card" aria-live="polite">
+          <div class="card-field">
+            <label for="card-number">رقم البطاقة</label>
+            <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19"
+              inputmode="numeric">
+          </div>
+          <div class="card-field">
+            <label for="cardholder-name">اسم حامل البطاقة</label>
+            <input type="text" id="cardholder-name" name="cardholder-name" placeholder="الاسم على البطاقة">
+          </div>
+          <div class="card-row">
+            <div class="card-field expiry-field">
+              <label for="expiry-month">تاريخ الإنتهاء</label>
+              <div class="expiry-inputs">
+                <input type="text" id="expiry-month" name="expiry-month" placeholder="الشهر" maxlength="2"
+                  inputmode="numeric">
+                <input type="text" id="expiry-year" name="expiry-year" placeholder="السنة" maxlength="2"
+                  inputmode="numeric">
+              </div>
+            </div>
+            <div class="card-field cvv-field">
+              <div class="cvv-header">
+                <button type="button" class="cvv-info" aria-label="معلومات CVV">
+                  <i class="fa-solid fa-question"></i>
+                </button>
+                <label for="cvv">CVV</label>
+              </div>
+              <input type="text" id="cvv" name="cvv" placeholder="XXX" maxlength="3" inputmode="numeric">
+            </div>
+          </div>
         </div>
 
 
-        <button>اكمل الطلب</button>
+        <button type="submit">اكمل الطلب</button>
 
 
       </form>

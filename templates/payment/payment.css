@@ -44,29 +44,164 @@
   outline: none;
 }
 
+input[type="radio" i] {
+  accent-color: var(--y-color-primary);
+  border: 1px solid var(--y-color-border);
+  outline: 1px solid transparent;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background-color: var(--y-color-bg);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.2s linear;
+}
+
+input[type="radio" i]:checked {
+  background-color: var(--y-color-primary);
+  box-shadow: 0 0 0 4px var(--y-color-bg);
+}
+
 .radio-group {
   display: flex;
   align-items: center;
   gap: var(--y-space-10);
-  width: max-content;
-  padding-inline: var(--y-space-42);
-  background-color: var(--y-color-primary-light);
+  width: 100%;
   padding: var(--y-space-10);
-  border: 2px solid var(--y-color-primary);
+  padding-inline: var(--y-space-6);
+  padding-inline-start: var(--y-space-32);
+  background-color: var(--y-color-bg);
+  border: 1px solid var(--y-color-border);
   border-radius: var(--y-space-48);
   color: var(--y-color-text);
-  padding-inline: var(--y-space-6);
-  padding-left: var(--y-space-32);
+  transition: all 0.3s ease-in-out;
 }
 
 .radio-group:has(input[type="radio"]:checked) {
   background-color: var(--y-color-primary);
-  border-radius: var(--y-space-48);
+  border-color: var(--y-color-primary);
   color: var(--y-color-bg);
 }
 
-input[type="radio" i]:checked {
-  outline: 5px solid var(--y-color-bg);
+.card {
+  width: 100%;
+  padding: 0 var(--y-space-4);
+  background: var(--y-color-bg);
+  border: 1px solid var(--y-color-border);
+  border-radius: var(--y-space-12);
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-20);
+  margin-top: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateY(-20px);
+  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.1s,
+    transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.1s, padding 0.3s ease,
+    margin 0.3s ease;
+  pointer-events: none;
+}
+
+form:has(#visa:checked) .card {
+  max-height: 600px;
+  opacity: 1;
+  transform: translateY(0);
+  margin-top: var(--y-space-16);
+  padding: var(--y-space-16);
+  pointer-events: auto;
+  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s,
+    transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s, padding 0.3s ease,
+    margin 0.3s ease;
+}
+
+.card-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-8);
+  justify-content: space-between;
+}
+
+.card-field label {
+  color: var(--y-color-text);
+  font-size: var(--y-space-16);
+  font-weight: var(--y-text-normal);
+}
+
+.card input {
+  background: var(--y-color-bg);
+  color: var(--y-color-text);
+  border: 1px solid var(--y-color-border);
+  border-radius: var(--y-space-8);
+  padding: var(--y-space-14) var(--y-space-16);
+  font-size: var(--y-space-16);
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.card input::placeholder {
+  color: #9b9b9b;
+}
+
+.card input:focus {
+  box-shadow: 0 0 0 3px
+    color-mix(in oklab, var(--y-color-primary) 30%, transparent);
+  outline: none;
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--y-space-16);
+}
+
+.cvv-field {
+  position: relative;
+}
+
+.cvv-header {
+  display: flex;
+  align-items: center;
+  gap: var(--y-space-8);
+  justify-content: space-between;
+}
+
+.cvv-info {
+  width: 24px !important;
+  height: 24px;
+  border-radius: var(--y-space-8);
+  border: 1px solid var(--y-color-text);
+  background: transparent;
+  color: var(--y-color-text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0;
+  font-size: var(--y-space-12);
+}
+
+.cvv-info:hover {
+  background-color: var(--y-color-primary-light);
+}
+
+.cvv-header label {
+  color: var(--y-color-text);
+  font-size: var(--y-space-16);
+  font-weight: var(--y-text-normal);
+}
+
+.expiry-field label {
+  margin-bottom: var(--y-space-8);
+}
+
+.expiry-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--y-space-12);
 }
 
 .payment-section button {
@@ -218,6 +353,15 @@ input[placeholder*="رقم الجوال"] {
   }
   .radio-group {
     width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  .card-row {
+    grid-template-columns: 1fr;
+  }
+
+  .expiry-inputs {
+    grid-template-columns: 1fr 1fr;
   }
 }
 @media (max-width: 300px) {
