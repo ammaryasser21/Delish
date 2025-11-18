@@ -52,7 +52,9 @@
 .panner.cart::before {
   content: "السلة";
 }
-
+.panner.profile::before {
+  content: "حسابي";
+}
 .main-panner::before {
   content: "ديليش";
   font-size: 25vw;
