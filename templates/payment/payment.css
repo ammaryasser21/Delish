@@ -31,7 +31,7 @@
   padding: var(--y-space-12) var(--y-space-12);
   border: 1px solid var(--y-color-primary);
   border-radius: var(--y-space-14);
-  background: var(--y-color-bg);
+  background: white;
   color: var(--y-color-text);
   transition: border-color var(--y-transition), box-shadow var(--y-transition);
 }
@@ -47,19 +47,26 @@
 input[type="radio" i] {
   accent-color: var(--y-color-primary);
   border: 1px solid var(--y-color-border);
-  outline: 1px solid transparent;
+  outline: 2px solid transparent;
   appearance: none;
-  width: 16px;
-  height: 16px;
-  background-color: var(--y-color-bg);
+  width: var(--y-space-16);
+  height: var(--y-space-16);
+  background-color: white;
   border-radius: 50%;
   cursor: pointer;
   transition: all 0.2s linear;
 }
 
+input[type="radio" i]:focus-visible {
+  box-shadow: 0 0 0 4px
+    color-mix(in oklab, var(--y-color-primary) 25%, transparent);
+}
+
 input[type="radio" i]:checked {
   background-color: var(--y-color-primary);
-  box-shadow: 0 0 0 4px var(--y-color-bg);
+  border-color: var(--y-color-primary);
+  outline: 4px solid
+    color-mix(in oklab, var(--y-color-primary) 15%, transparent);
 }
 
 .radio-group {
@@ -69,30 +76,32 @@ input[type="radio" i]:checked {
   width: 100%;
   padding: var(--y-space-10);
   padding-inline: var(--y-space-6);
-  padding-inline-start: var(--y-space-32);
-  background-color: var(--y-color-bg);
+  padding-left: var(--y-space-32);
+  background-color: white;
   border: 1px solid var(--y-color-border);
   border-radius: var(--y-space-48);
   color: var(--y-color-text);
   transition: all 0.3s ease-in-out;
 }
 
+.radio-group img {
+  height: 20px;
+  object-fit: contain;
+}
+
 .radio-group:has(input[type="radio"]:checked) {
-  background-color: var(--y-color-primary);
-  border-color: var(--y-color-primary);
-  color: var(--y-color-bg);
+  background-color: #086e381a;
+  border: 1px solid #086e3880;
 }
 
 .card {
   width: 100%;
-  padding: 0 var(--y-space-4);
-  background: var(--y-color-bg);
-  border: 1px solid var(--y-color-border);
+  padding: var(--y-space-4);
   border-radius: var(--y-space-12);
   display: flex;
   flex-direction: column;
   gap: var(--y-space-20);
-  margin-top: 0;
+  margin-top: var(--y-space-16);
   max-height: 0;
   opacity: 0;
   overflow: hidden;
@@ -109,7 +118,6 @@ form:has(#visa:checked) .card {
   opacity: 1;
   transform: translateY(0);
   margin-top: var(--y-space-16);
-  padding: var(--y-space-16);
   pointer-events: auto;
   transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1),
     opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s,
@@ -131,10 +139,10 @@ form:has(#visa:checked) .card {
 }
 
 .card input {
-  background: var(--y-color-bg);
+  background: white;
   color: var(--y-color-text);
   border: 1px solid var(--y-color-border);
-  border-radius: var(--y-space-8);
+  border-radius: var(--y-space-10);
   padding: var(--y-space-14) var(--y-space-16);
   font-size: var(--y-space-16);
   width: 100%;
@@ -149,6 +157,7 @@ form:has(#visa:checked) .card {
   box-shadow: 0 0 0 3px
     color-mix(in oklab, var(--y-color-primary) 30%, transparent);
   outline: none;
+  border-color: var(--y-color-primary);
 }
 
 .card-row {
@@ -171,7 +180,7 @@ form:has(#visa:checked) .card {
 .cvv-info {
   width: 24px !important;
   height: 24px;
-  border-radius: var(--y-space-8);
+  border-radius: var(--y-space-6);
   border: 1px solid var(--y-color-text);
   background: transparent;
   color: var(--y-color-text);
@@ -204,7 +213,8 @@ form:has(#visa:checked) .card {
   gap: var(--y-space-12);
 }
 
-.payment-section button {
+.payment-section button,
+.payment-section .payment-submit-btn {
   width: 100%;
   align-self: flex-start;
   display: inline-flex;
@@ -215,56 +225,83 @@ form:has(#visa:checked) .card {
   padding: var(--y-space-12) var(--y-space-24);
   border-radius: var(--y-space-12);
   background-color: var(--y-color-primary);
-  color: var(--y-color-bg);
+  color: white;
   border: none;
   cursor: pointer;
   transition: all 0.5s ease;
+  font-size: inherit;
+  font-family: inherit;
 }
 
-.payment-section button:hover {
+.payment-section button:hover,
+.payment-section .payment-submit-btn:hover {
   filter: brightness(var(--y-opacity-95));
   transform: translateY(-2px);
-  color: var(--y-color-bg);
+  color: white;
   background-color: var(--y-color-secondary);
 }
 
 .payment-section .product-grid {
-  background-color: var(--y-color-primary);
-  border-radius: var(--y-space-12);
-  padding: var(--y-space-24);
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--y-space-16);
   margin-bottom: var(--y-space-16);
-  color: var(--y-color-bg);
+  border: 2px solid var(--y-color-primary);
+  border-radius: var(--y-space-12);
+  padding: var(--y-space-16) var(--y-space-24);
+  background-color: var(--y-color-primary);
 }
 
 .payment-section .product-item {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 3fr;
   align-items: center;
   gap: var(--y-space-12);
 }
 
-.payment-section .product-item > img {
+.payment-section .product-item .img {
   width: 100%;
-  height: 207px;
+  aspect-ratio: 1;
   border-radius: var(--y-space-12);
-  object-fit: cover;
+  object-fit: contain;
   border: 1px solid var(--y-color-primary);
   border-radius: var(--y-space-12);
   padding: var(--y-space-12);
   background-color: var(--y-color-bg);
+  position: relative;
+}
+
+.payment-section .product-item .img p {
+  position: absolute;
+  top: -10px;
+  left: -5px;
+  background-color: var(--y-color-fg);
+  color: var(--y-color-primary);
+  padding: 0;
+  border-radius: var(--y-space-192);
+  width: 23px;
+  display: grid;
+  aspect-ratio: 1;
+  font-size: var(--y-space-12);
+  place-items: center;
+}
+.payment-section .product-item .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .payment-section .product-item p {
   margin: 0;
-  color: var(--y-color-bg);
+  color: var(--y-color-text);
   display: flex;
   align-items: center;
   gap: var(--y-space-8);
   font-size: var(--y-space-20);
   font-weight: 600;
+}
+.payment-section .product-item .content p{
+  color: var(--y-color-bg);
 }
 .payment-section .product-item .content {
   display: flex;
@@ -275,42 +312,44 @@ form:has(#visa:checked) .card {
 .payment-section .product-item p img {
   width: 24px;
   height: 24px;
+  filter: invert(1) brightness(5);
 }
 
-.payment-section .coupon {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: var(--y-space-12);
-}
-
-.payment-section .coupon input {
-  margin: 0;
-}
-
-.payment-section .total {
+.payment-section .totals {
   margin-top: var(--y-space-16);
-  border: 1px solid var(--y-color-primary);
+  border: 2px solid var(--y-color-primary);
   border-radius: var(--y-space-12);
   padding: var(--y-space-16) var(--y-space-24);
+background-color: var(--y-color-primary);
+  color: var(--y-color-bg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--y-space-16);
+}
+.payment-section .totals .total {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  color: var(--y-color-bg);
-  background-color: var(--y-color-primary);
+}
+.payment-section .totals .total.final {
+  border-top: 1px solid var(--y-color-bg);
+  padding-top: var(--y-space-16);
 }
 .payment-section .total img {
   width: 24px;
   height: 24px;
+  filter: invert(1) brightness(5);
 }
 .payment-section .total p {
   display: flex;
   align-items: center;
   gap: var(--y-space-8);
   font-size: var(--y-space-20);
-  font-weight: 600;
+  color: var(--y-color-bg);
+  font-weight: 500;
 }
 
-input[placeholder*="الاسم الاول"] {
+input[placeholder*="الاسم الأول"] {
   width: 48.5%;
 }
 input[placeholder*="الاسم الثاني"] {
@@ -359,7 +398,6 @@ input[placeholder*="رقم الجوال"] {
   .card-row {
     grid-template-columns: 1fr;
   }
-
   .expiry-inputs {
     grid-template-columns: 1fr 1fr;
   }

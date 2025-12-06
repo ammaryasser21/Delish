@@ -13,12 +13,11 @@
   <link rel="stylesheet" href="../../base/typography.css" />
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
-  <link rel="stylesheet" href="../../components/products.css">
-
   <link rel="stylesheet" href="../../components/buttons.css" />
-  <link rel="stylesheet" href="../../components/price-value.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
-
+  <link rel="stylesheet" href="../../components/status-popup.css" />
+  <link rel="stylesheet" href="../../components/breadcrumbs.css" />
+  <link rel="stylesheet" href="../../components/products.css" />
   <link rel="stylesheet" href="profile.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,230 +28,626 @@
 </head>
 
 <body>
-  <header class="y-u-flex y-u-justify-center y-u-items-center y-u-fixed header y-u-top-left">
-    <div class="container y-u-flex y-u-justify-between y-u-items-center y-u-w-full y-u-max-w-1200">
-      <div class="logo y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../layout/index.html" class="y-u-text-3xl y-u-font-bold y-u-color-primary">
-          <img src="../../assets/navbar-icon.png" alt="navbar-icon">
-        </a>
-        <ul class="desktop-menu y-u-flex y-u-justify-end y-u-items-center">
-          <li><a href="../layout/index.html" class="active">الرئيسيه</a></li>
-          <li><a href="../store/store.html">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-        </ul>
-      </div>
 
-      <button class="mobile-menu-btn y-u-flex-col y-u-justify-between" aria-label="Toggle mobile menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="user-nav y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../search/search.html">
-          <img src="../../assets/search.svg" alt="" />
-        </a>
-        <a href="../cart/cart.html">
-          <img src="../../assets/cart.svg" alt="" />
-        </a>
-        <a href="../signup/signup.html">
-          <img src="../../assets/person.svg" alt="" />
-        </a>
-      </div>
-    </div>
+  <y-navbar></y-navbar>
 
-    <div class="mobile-menu-overlay">
-      <nav class="mobile-menu">
-        <ul class="y-u-flex y-u-flex-col y-u-gap-16">
-          <li><a href="../layout/index.html" class="active">الرئيسية</a></li>
-          <li><a href="../store/store.html">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
-
-            <a href="../search/search.html">
-              <img src="../../assets/search.svg" alt="" />
-            </a>
-            <a href="../cart/cart.html">
-              <img src="../../assets/cart.svg" alt="" />
-            </a>
-            <a href="../signup/signup.html">
-              <img src="../../assets/person.svg" alt="" />
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
   <main>
     <section class="panner profile y-u-m-b-0 container y-u-max-w-1200">
-      <h1 class="y-u-text-center">الحساب الشخصي</h1>
+      <h1 class="y-u-text-center">حسابي</h1>
     </section>
+    <div class="breadcrumbs container y-u-max-w-1200">
+      <a href="../layout/index.html">الرئيسية</a>
+      <p> حسابي</p>
+    </div>
     <section class="profile-section">
-      <input type="radio" name="profile-tab" id="tab-profile" checked>
-      <input type="radio" name="profile-tab" id="tab-orders">
-      <input type="radio" name="profile-tab" id="tab-favorites">
+      <div class="container y-u-max-w-1200">
 
-      <div class="sidbar">
-        <div class="top">
-          <img src="../../assets/profile-img.jpg" alt="">
-          <div class="content">
-            <span>اهلا,</span>
-            <p>محمد حسين الهاشمي</p>
+        <input type="radio" name="profile-tab" id="tab-profile" checked>
+        <input type="radio" name="profile-tab" id="tab-addresses">
+        <input type="radio" name="profile-tab" id="tab-favorites">
+        <input type="radio" name="profile-tab" id="tab-orders">
+        <input type="radio" name="profile-tab" id="tab-notifications">
+
+        <div class="sidbar">
+          <div class="top">
+            <div class="content">
+              <span>اهلا,</span>
+              <p>محمد حسين الهاشمي</p>
+            </div>
+          </div>
+          <div class="links">
+            <label for="tab-profile">البيانات الشخصية</label>
+            <label for="tab-addresses">عنواني</label>
+            <label for="tab-favorites">المفضلة</label>
+            <label for="tab-orders">الطلبات</label>
+            <label for="tab-notifications">الإشعارات</label>
+            <a class="logout-link" href="../signup/signup.html">تسجيل الخروج</a>
           </div>
         </div>
-        <div class="links">
-          <label for="tab-profile"> البيانات الشخصية</label>
-          <label for="tab-orders"> الطلبات</label>
-          <a href="../signup/signup.html">تسجيل الخروج</a>
-        </div>
-      </div>
-      <div class="content">
-        <div class="profile tab-content">
-          <form action="">
-            <label for="name">الاسم بالكامل</label>
-            <input type="text" id="name" name="name" value="محمد حسين الهاشمي">
-            <label for="email">البريد الإلكتروني</label>
-            <input type="email" id="email" name="email" value="mohamed@gmail.com">
-            <label for="phone">الهاتف</label>
-            <input type="tel" id="phone" name="phone" value="+966599999999">
-            <label for="address">العنوان</label>
-            <input type="text" id="address" name="address" value="الرياض, المملكة العربية السعودية">
-            <label for="">تغيير كلمة المرور</label>
-            <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية">
-            <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة">
-            <input type="password" id="confirm-password" name="confirm-password"
-              placeholder="تأكيد كلمة المرور الجديدة">
-            <button type="submit" class="btn main-button">حفظ التعديلات</button>
-          </form>
-        </div>
-        <div class="orders tab-content">
-          <div class="header">
-            <p>الطلبات</p>
-            <p>التاريخ</p>
-            <p>الحالة</p>
+        <div class="content">
+          <div class="profile tab-content">
+            <form action="">
+              <label for="name">الاسم بالكامل</label>
+              <input type="text" id="name" name="name" value="محمد حسين الهاشمي">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" value="mohamed@gmail.com">
+              <label for="phone">الهاتف</label>
+              <input type="tel" id="phone" name="phone" value="+966599999999">
+              <label for="address">العنوان</label>
+              <input type="text" id="address" name="address" value="الرياض, المملكة العربية السعودية">
+              <label for="">تغيير كلمة المرور</label>
+              <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية">
+              <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة">
+              <input type="password" id="confirm-password" name="confirm-password"
+                placeholder="تأكيد كلمة المرور الجديدة">
+              <button type="submit" class="btn main-button">حفظ التعديلات</button>
+            </form>
+          </div>
+          <div class="addresses tab-content">
+            <input type="radio" name="address-mode" id="mode-view" checked hidden>
+            <input type="radio" name="address-mode" id="mode-edit" hidden>
+            <input type="radio" name="address-mode" id="mode-new" hidden>
+
+            <div class="address-view-mode">
+              <div class="billing-address-container">
+                <div class="billing-header">
+                  <h3>عنوان الفواتير</h3>
+                  <label for="mode-edit" class="edit-address-link" style="cursor: pointer;">تعديل</label>
+                </div>
+                <div class="billing-details">
+                  <div class="detail-row">
+                    <span class="label">الاسم:</span>
+                    <span class="value">محمد حسين الهاشمي</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">الشارع:</span>
+                    <span class="value">الأمير محمد بن عبدالعزيز (التحلية)</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">الحي:</span>
+                    <span class="value">العليا</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">المدينة:</span>
+                    <span class="value">الرياض</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">المنطقة:</span>
+                    <span class="value">الرياض</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">الرمز البريدي:</span>
+                    <span class="value">12241</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">رقم المبنى:</span>
+                    <span class="value">3472</span>
+                  </div>
+                  <div class="detail-row">
+                    <span class="label">رقم الوحدة:</span>
+                    <span class="value">12</span>
+                  </div>
+                </div>
+                <div class="billing-actions">
+                  <label for="mode-new" class="btn main-button fw" style="cursor: pointer;">إضافة عنوان جديد</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="address-edit-mode">
+              <div class="billing-address-form">
+                <h3>عنوان الفاتورة</h3>
+                <form>
+                  <div class="form-row two-cols">
+                    <div class="form-group">
+                      <label>الاسم الأول<span class="required">*</span></label>
+                      <input type="text" value="محمد">
+                    </div>
+                    <div class="form-group">
+                      <label>الاسم الأخير<span class="required">*</span></label>
+                      <input type="text" value="حسين الهاشمي">
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>الدولة<span class="required">*</span></label>
+                      <div class="static-value">المملكة العربية السعودية</div>
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>الشارع<span class="required">*</span></label>
+                      <input type="text" value="الأمير محمد بن عبدالعزيز (التحلية)">
+                    </div>
+                  </div>
+
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label>الحي<span class="required">*</span></label>
+                      <input type="text" value="العليا">
+                    </div>
+                    <div class="form-group">
+                      <label>المدينة<span class="required">*</span></label>
+                      <input type="text" value="الرياض">
+                    </div>
+                    <div class="form-group">
+                      <label>المنطقة<span class="required">*</span></label>
+                      <input type="text" value="الرياض">
+                    </div>
+                  </div>
+
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label>الرمز البريدي<span class="required">*</span></label>
+                      <input type="text" value="12241">
+                    </div>
+                    <div class="form-group">
+                      <label>رقم المبنى<span class="required">*</span></label>
+                      <input type="text" value="3472">
+                    </div>
+                    <div class="form-group">
+                      <label>رقم الوحدة<span class="required">*</span></label>
+                      <input type="text" value="12">
+                    </div>
+                  </div>
+
+                  <div class="form-actions">
+                    <label for="address-saved-popup" class="btn main-button" style="cursor: pointer;">حفظ
+                      العنوان</label>
+                  </div>
+                </form>
+              </div>
+            </div>
+
+            <div class="address-new-mode">
+              <div class="billing-address-form">
+                <h3>عنوان الفاتورة</h3>
+                <form>
+                  <div class="form-row two-cols">
+                    <div class="form-group">
+                      <label>الاسم الأول<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                    <div class="form-group">
+                      <label>الاسم الأخير<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>الدولة<span class="required">*</span></label>
+                      <div class="static-value">المملكة العربية السعودية</div>
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>الشارع<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                  </div>
+
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label>الحي<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                    <div class="form-group">
+                      <label>المدينة<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                    <div class="form-group">
+                      <label>المنطقة<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                  </div>
+
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label>الرمز البريدي<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                    <div class="form-group">
+                      <label>رقم المبنى<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                    <div class="form-group">
+                      <label>رقم الوحدة<span class="required">*</span></label>
+                      <input type="text" placeholder="">
+                    </div>
+                  </div>
+
+                  <div class="form-actions">
+                    <label for="address-saved-popup" class="btn main-button" style="cursor: pointer;">حفظ
+                      العنوان</label>
+                  </div>
+                </form>
+              </div>
+            </div>
 
           </div>
-          <ul class="orders-list">
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
-            <li class="item">
-              <p>طلب رقم 234xxc45vb</p>
-              <p>2025-11-16</p>
-              <p>قيد التحضير</p>
-            </li>
+          <section class="favorites tab-content products-section">
+            <ul class="grid">
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+              <li class="card">
+                <a href="../product-details/product-details.html">
+                  <div class="img">
+                    <label class="favorite-toggle">
+                      <input type="checkbox" class="favorite-toggle__checkbox">
+                      <span class="favorite-toggle__icon">
+                       
+                        <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                      </span>
+                    </label>
+                    <img src="../../assets/product-1.png" alt="">
+                  </div>
+                  <div class="content">
+                    <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
+                      <p>بيتزا تشيكن رانش</p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
+                          alt=""></p>
+                    </div>
+                    <div class="left">
+                      <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+                    </div>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </section>
+          <div class="orders tab-content" id="ordersList">
+            <ul class="orders-list">
+              <li class="item" data-order-id="ORD-003">
+                <div class="order-card">
+                  <div class="order-status status-cancelled">
+                    <span>ملغى</span>
+                  </div>
+                  <div class="order-content">
+                    <div class="order-main-info">
+                      <p class="order-number">ORD - 003</p>
+                      <p class="order-date">21 - 11 - 2025</p>
+                      <p class="order-products">عدد المنتجات: 2</p>
+                      <p class="order-total">الإجمالي: 1000 ر.س</p>
+                    </div>
+                    <button class="view-order-btn" data-order="ORD-003">
+                      عرض التفاصيل
+                    </button>
+                  </div>
+                </div>
+              </li>
+              <li class="item" data-order-id="ORD-001">
+                <div class="order-card">
+                  <div class="order-status status-delivered">
+                    <span>تم التوصيل</span>
+                  </div>
+                  <div class="order-content">
+                    <div class="order-main-info">
+                      <p class="order-number">ORD - 001</p>
+                      <p class="order-date">14 - 03 - 2025</p>
+                      <p class="order-products">عدد المنتجات: 2</p>
+                      <p class="order-total">الإجمالي: 720 ر.س</p>
+                    </div>
+                    <button class="view-order-btn" data-order="ORD-001">
+                      عرض التفاصيل
+                    </button>
+                  </div>
+                </div>
+              </li>
+              <li class="item" data-order-id="ORD-002">
+                <div class="order-card">
+                  <div class="order-status status-pending">
+                    <span>لم يصل بعد</span>
+                  </div>
+                  <div class="order-content">
+                    <div class="order-main-info">
+                      <p class="order-number">ORD - 002</p>
+                      <p class="order-date">14 - 09 - 2025</p>
+                      <p class="order-products">عدد المنتجات: 1</p>
+                      <p class="order-total">الإجمالي: 500 ر.س</p>
+                    </div>
+                    <button class="view-order-btn" data-order="ORD-002">
+                      عرض التفاصيل
+                    </button>
+                  </div>
+                </div>
+              </li>
+            </ul>
 
-          </ul>
+
+          </div>
+
+          <div class="order-details-page tab-content" id="orderDetailsPage">
+            <div class="order-details-content">
+              <div class="order-details-header">
+                <div class="order-status-badge status-delivered">
+                  تم التوصيل
+                </div>
+                <div class="order-header-main">
+                  <a href="#" class="back-to-orders" id="backToOrders">
+                    <i class="fa-solid fa-angle-right"></i>
+                    الرجوع إلى الطلبات
+                  </a>
+                  <div class="order-info">
+                    <p class="order-details-title">
+                      طلب رقم: <span id="orderNumber">ORD - 001</span>
+                    </p>
+                    <p class="order-details-date">
+                      تاريخ الطلب: <span id="orderDate">14 - 03 - 2025</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <h3 class="order-products-title">المنتجات</h3>
+
+              <div class="order-products-table">
+                <table>
+                  <tbody id="orderProductsList">
+                    <tr class="order-product-row">
+                      <td>
+                        <div class="order-product-card">
+                          <div class="order-product-image">
+                            <img src="../../assets/product-1.png" />
+                          </div>
+                          <div class="order-product-info">
+                            <p class="order-product-name"> لوز اورجانيك</p>
+                            <p class="order-product-price">السعر: 50 <img src="../../assets/ryal.svg" alt="ريال"
+                                class="currency-icon"></p>
+                            <p class="order-product-quantity">الكمية: 1</p>
+                            <p class="order-product-total">الإجمالي: 50 <img src="../../assets/ryal.svg"
+                                alt="ريال" class="currency-icon"></p>
+                          </div>
+
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="order-summary">
+                <div class="summary-column shipping-column">
+                  <h4>عنوان الشحن</h4>
+                  <p>المملكة العربية السعودية</p>
+                  <p>الرياض</p>
+                  <p>منطقة الرياض - حي العليا</p>
+                  <p>شارع الأمير محمد بن عبدالعزيز (التحلية) - مبنى 3472 - وحدة 12</p>
+                </div>
+                <div class="summary-column payment-column">
+                  <h4>وسيلة الدفع</h4>
+                  <p>الدفع عند الإستلام (COD)</p>
+                </div>
+                <div class="summary-column totals-column">
+                  <h4>الإجمالي</h4>
+                  <div class="cost-breakdown">
+                    <div class="cost-row">
+                      <span class="cost-description">المجموع</span>
+                      <span class="cost-amount"> 30<img src="../../assets/ryal.svg" alt="ريال"
+                          class="currency-icon"></span>
+                    </div>
+                    <div class="cost-row">
+                      <span class="cost-description">ضريبة القيمة المضافة</span>
+                      <span class="cost-amount"> 20<img src="../../assets/ryal.svg" alt="ريال"
+                          class="currency-icon"></span>
+                    </div>
+                    <div class="cost-row">
+                      <span class="cost-description">رسوم التوصيل</span>
+                      <span class="cost-amount"> 50<img src="../../assets/ryal.svg" alt="ريال"
+                          class="currency-icon"></span>
+                    </div>
+                    <div class="cost-row total-row">
+                      <span class="cost-description">إجمالي السعر
+                        <br>
+                        (شامل ضريبة القيمة المضافة 15%)</span>
+                      <span class="cost-amount"> 100<img src="../../assets/ryal.svg" alt="ريال"
+                          class="currency-icon"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="notifications tab-content">
+            <div class="notifications-container">
+              <div class="notification-card">
+                <div class="notification-badge">
+                  <i class="fa-solid fa-certificate"></i>
+                  <span>جديد</span>
+                </div>
+                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
+                <button class="notification-close" aria-label="إغلاق">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <div class="notification-card">
+                <div class="notification-badge">
+                  <i class="fa-solid fa-certificate"></i>
+                  <span>جديد</span>
+                </div>
+                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
+                <button class="notification-close" aria-label="إغلاق">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <div class="notification-card">
+                <div class="notification-badge">
+                  <i class="fa-solid fa-certificate"></i>
+                  <span>جديد</span>
+                </div>
+                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
+                <button class="notification-close" aria-label="إغلاق">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+              <div class="notification-card">
+                <div class="notification-badge">
+                  <i class="fa-solid fa-certificate"></i>
+                  <span>جديد</span>
+                </div>
+                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
+                <button class="notification-close" aria-label="إغلاق">
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+            </div>
+            <div class="notification-toggle-section">
+              <label class="notification-toggle-label">
+                <input type="checkbox" class="notification-toggle-input" id="notificationToggle">
+                <span class="notification-toggle-slider"></span>
+                <span class="notification-toggle-text">يمكنك إيقاف الإشعارات</span>
+              </label>
+            </div>
+          </div>
         </div>
+
+
+
+
+
       </div>
-
-
-
-
-
     </section>
 
 
   </main>
 
+  <y-footer></y-footer>
 
-
-  <footer class="footer">
-    <div class="container y-u-max-w-1200">
-      <div class="logo">
-        <a href="../layout/index.html">
-          <img src="../../assets/footer-icon.png" alt="footer-icon">
-        </a>
+  <!-- Address Saved Popup -->
+  <input type="checkbox" id="address-saved-popup" class="status-popup-toggle">
+  <div class="status-popup-overlay">
+    <label for="address-saved-popup" class="status-popup-overlay-close"></label>
+    <div class="status-popup-card">
+      <div class="status-popup-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M20 6L9 17l-5-5" />
+        </svg>
       </div>
-      <div class="bottom">
-        <div class="main y-u-flex y-u-flex-col ">
-
-          <p>مرحبًا بكم فلا ديليش ، المكان الذي يجمع بين المذاق الرائع والأجواء المريحة. نقدم مجموعة متنوعة من الأطباق
-            الطازجة، والحلويات الشهية، والقهوة المختصة المحضّرة بعناية. سواء كنت تبحث عن وجبة سريعة، أو عشاء عائلي، أو
-            وقت ممتع مع الأصدقاء، ستجد عندنا أجواء دافئة وخدمة مميزة تجعل تجربتك فريدة في كل مرة.</p>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>الصفحات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html">الرئيسيه</a></li>
-            <li><a href="../404/404.html">خدماتنا</a></li>
-            <li><a href="../404/404.html">سابقة اعمالنا</a></li>
-            <li><a href="../about-us/about-us.html">من نحن</a></li>
-            <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>السياسات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../404/404.html">السياسات</a></li>
-            <li><a href="../404/404.html">سياسة الخصوصية</a></li>
-            <li><a href="../404/404.html">سياسة الاسترجاع</a></li>
-            <li><a href="../404/404.html">سياسة الشحن</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>تواصل معنا</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html"><img src="../../assets/map.svg" alt=""> الرياض , المملكة العربية
-                السعودية</a></li>
-            <li><a href="#"><img src="../../assets/email.svg" alt=""> Anaqa.store@gmail.com </a></li>
-            <li><a href="#"> <img src="../../assets/phone.svg" alt="">+966 12 345 6789</a></li>
-          </ul>
-        </div>
-      </div>
-
-
+      <p class="status-popup-text">تم حفظ العنوان</p>
     </div>
-  </footer>
+  </div>
 
   <script src="../../js/y-app-init.js"></script>
 </body>

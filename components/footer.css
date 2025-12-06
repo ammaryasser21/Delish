@@ -299,3 +299,8 @@ footer li {
     margin-top: var(--y-space-16);
   }
 }
+
+
+footer .container > p{
+  margin-top: var(--y-space-32);
+}

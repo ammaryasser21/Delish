@@ -29,60 +29,7 @@
 </head>
 
 <body>
-  <header class="y-u-flex y-u-justify-center y-u-items-center y-u-fixed header y-u-top-left">
-    <div class="container y-u-flex y-u-justify-between y-u-items-center y-u-w-full y-u-max-w-1200">
-      <div class="logo y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../layout/index.html" class="y-u-text-3xl y-u-font-bold y-u-color-primary">
-          <img src="../../assets/navbar-icon.png" alt="navbar-icon">
-        </a>
-        <ul class="desktop-menu y-u-flex y-u-justify-end y-u-items-center">
-          <li><a href="../layout/index.html">الرئيسيه</a></li>
-          <li><a href="../store/store.html" class="active">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-        </ul>
-      </div>
-
-      <button class="mobile-menu-btn y-u-flex-col y-u-justify-between" aria-label="Toggle mobile menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="user-nav y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../404/404.html">
-          <img src="../../assets/search.svg" alt="" />
-        </a>
-        <a href="../cart/cart.html">
-          <img src="../../assets/cart.svg" alt="" />
-        </a>
-        <a href="../signup/signup.html">
-          <img src="../../assets/person.svg" alt="" />
-        </a>
-      </div>
-    </div>
-
-    <div class="mobile-menu-overlay">
-      <nav class="mobile-menu">
-        <ul class="y-u-flex y-u-flex-col y-u-gap-16">
-          <li><a href="../layout/index.html">الرئيسية</a></li>
-          <li><a href="../store/store.html" class="active">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
-            <a href="../404/404.html">
-              <img src="../../assets/search.svg" alt="" />
-            </a>
-            <a href="../cart/cart.html">
-              <img src="../../assets/cart.svg" alt="" />
-            </a>
-            <a href="../signup/signup.html">
-              <img src="../../assets/person.svg" alt="" />
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <y-navbar></y-navbar>
 
   <main>
     <section class="panner store container y-u-max-w-1200">
@@ -111,6 +58,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -128,6 +82,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -145,6 +106,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -162,6 +130,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -179,6 +154,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -196,6 +178,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-2.png" alt="">
               </div>
               <div class="content">
@@ -230,6 +219,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -247,6 +243,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -264,6 +267,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -281,6 +291,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -298,6 +315,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -315,6 +339,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-1.png" alt="">
               </div>
               <div class="content">
@@ -350,6 +381,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-3.png" alt="">
               </div>
               <div class="content">
@@ -367,6 +405,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-3.png" alt="">
               </div>
               <div class="content">
@@ -384,6 +429,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-3.png" alt="">
               </div>
               <div class="content">
@@ -401,6 +453,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-6.png" alt="">
               </div>
               <div class="content">
@@ -418,6 +477,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-7.png" alt="">
               </div>
               <div class="content">
@@ -435,6 +501,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-7.png" alt="">
               </div>
               <div class="content">
@@ -469,6 +542,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-5.png" alt="">
               </div>
               <div class="content">
@@ -486,6 +566,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-5.png" alt="">
               </div>
               <div class="content">
@@ -503,6 +590,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-5.png" alt="">
               </div>
               <div class="content">
@@ -520,6 +614,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-4.png" alt="">
               </div>
               <div class="content">
@@ -537,6 +638,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-4.png" alt="">
               </div>
               <div class="content">
@@ -554,6 +662,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-4.png" alt="">
               </div>
               <div class="content">
@@ -588,6 +703,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-8.png" alt="">
               </div>
               <div class="content">
@@ -605,6 +727,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-8.png" alt="">
               </div>
               <div class="content">
@@ -622,6 +751,13 @@
           <li class="card">
             <a href="../product-details/product-details.html">
               <div class="img">
+                <label class="favorite-toggle">
+                  <input type="checkbox" class="favorite-toggle__checkbox">
+                  <span class="favorite-toggle__icon">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                  </span>
+                </label>
                 <img src="../../assets/product-8.png" alt="">
               </div>
               <div class="content">
@@ -649,53 +785,7 @@
 
 
 
-  <footer class="footer">
-    <div class="container y-u-max-w-1200">
-      <div class="logo">
-        <a href="../layout/index.html">
-          <img src="../../assets/footer-icon.png" alt="footer-icon">
-        </a>
-      </div>
-      <div class="bottom">
-        <div class="main y-u-flex y-u-flex-col ">
-
-          <p>مرحبًا بكم فلا ديليش ، المكان الذي يجمع بين المذاق الرائع والأجواء المريحة. نقدم مجموعة متنوعة من الأطباق
-            الطازجة، والحلويات الشهية، والقهوة المختصة المحضّرة بعناية. سواء كنت تبحث عن وجبة سريعة، أو عشاء عائلي، أو
-            وقت ممتع مع الأصدقاء، ستجد عندنا أجواء دافئة وخدمة مميزة تجعل تجربتك فريدة في كل مرة.</p>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>الصفحات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html">الرئيسيه</a></li>
-            <li><a href="../404/404.html">خدماتنا</a></li>
-            <li><a href="../404/404.html">سابقة اعمالنا</a></li>
-            <li><a href="../about-us/about-us.html">من نحن</a></li>
-            <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>السياسات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../404/404.html">السياسات</a></li>
-            <li><a href="../404/404.html">سياسة الخصوصية</a></li>
-            <li><a href="../404/404.html">سياسة الاسترجاع</a></li>
-            <li><a href="../404/404.html">سياسة الشحن</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>تواصل معنا</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html"><img src="../../assets/map.svg" alt=""> الرياض , المملكة العربية
-                السعودية</a></li>
-            <li><a href="#"><img src="../../assets/email.svg" alt=""> Anaqa.store@gmail.com </a></li>
-            <li><a href="#"> <img src="../../assets/phone.svg" alt="">+966 12 345 6789</a></li>
-          </ul>
-        </div>
-      </div>
-
-
-    </div>
-  </footer>
+  <y-footer></y-footer>
 
   <script src="../../js/y-app-init.js"></script>
 </body>

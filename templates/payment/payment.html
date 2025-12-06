@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Delish</title>
   <link rel="manifest" href="../manifest.json" />
-
+  <link rel="icon" href="../../assets/icon.png" />
   <link rel="stylesheet" href="../../base/reset.css" />
   <link rel="stylesheet" href="../../base/tokens.css" />
 
@@ -14,10 +14,10 @@
   <link rel="stylesheet" href="../../base/typography.css" />
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
-  <link rel="stylesheet" href="../../components/toggle.css" />
   <link rel="stylesheet" href="../../components/buttons.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
-  <link rel="stylesheet" href="../../components/call-center.css" />
+  <link rel="stylesheet" href="../../components/breadcrumbs.css" />
+  <link rel="stylesheet" href="../../components/status-popup.css" />
   <link rel="stylesheet" href="payment.css" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,72 +28,22 @@
 </head>
 
 <body>
-  <header class="y-u-flex y-u-justify-center y-u-items-center y-u-fixed header y-u-top-left">
-    <div class="container y-u-flex y-u-justify-between y-u-items-center y-u-w-full y-u-max-w-1200">
-      <div class="logo y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../layout/index.html" class="y-u-text-3xl y-u-font-bold y-u-color-primary">
-          <img src="../../assets/navbar-icon.png" alt="navbar-icon">
-        </a>
-        <ul class="desktop-menu y-u-flex y-u-justify-end y-u-items-center">
-          <li><a href="../layout/index.html" class="active">الرئيسيه</a></li>
-          <li><a href="../store/store.html">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-        </ul>
-      </div>
-
-      <button class="mobile-menu-btn y-u-flex-col y-u-justify-between" aria-label="Toggle mobile menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <div class="user-nav y-u-flex y-u-justify-end y-u-items-center">
-        <a href="../search/search.html">
-          <img src="../../assets/search.svg" alt="" />
-        </a>
-        <a href="../cart/cart.html">
-          <img src="../../assets/cart.svg" alt="" />
-        </a>
-        <a href="../signup/signup.html">
-          <img src="../../assets/person.svg" alt="" />
-        </a>
-      </div>
-    </div>
-
-    <div class="mobile-menu-overlay">
-      <nav class="mobile-menu">
-        <ul class="y-u-flex y-u-flex-col y-u-gap-16">
-          <li><a href="../layout/index.html" class="active">الرئيسية</a></li>
-          <li><a href="../store/store.html">تسوق</a></li>
-          <li><a href="../about-us/about-us.html">من نحن</a></li>
-          <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          <li class="mobile-user-links y-u-flex y-u-justify-between y-u-items-center">
-            <a href="../search/search.html">
-              <img src="../../assets/search.svg" alt="" />
-            </a>
-            <a href="../cart/cart.html">
-              <img src="../../assets/cart.svg" alt="" />
-            </a>
-            <a href="../signup/signup.html">
-              <img src="../../assets/person.svg" alt="" />
-            </a>
-          </li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <y-navbar></y-navbar>
 
   <main>
-    <section class="panner payment container y-u-max-w-1200">
+    <section class="panner payment y-u-m-b-0 container y-u-max-w-1200">
       <h1 class="y-u-text-center"> الدفع </h1>
     </section>
+    <div class="breadcrumbs container y-u-max-w-1200">
+      <a href="../layout/index.html">الرئيسية</a>
+      <p>الدفع</p>
+    </div>
     <section class="container y-u-max-w-1200 payment-section">
       <form action="">
         <h2>معلومات الاتصال</h2>
         <input type="text" placeholder="البريد الإلكتروني">
         <h2>معلومات الدفع</h2>
-        <input type="text" placeholder=" الاسم الاول
-                ">
+        <input type="text" placeholder=" الاسم الأول">
         <input type="text" placeholder=" الاسم الثاني">
         <input type="text" placeholder="رقم الهاتف">
         <input type="text" placeholder="العنوان">
@@ -106,31 +56,30 @@
           <input type="radio" name="payment" id="cash" checked>
           <label for="cash"> الدفع عند الاستلام</label>
         </div>
-        <div class="radio-group">
-          <input type="radio" name="payment" id="visa">
-          <label for="visa">visa</label>
+        <div class="radio-group"> <input type="radio" name="payment" id="visa">
+          <label for="visa"> <img src="../../assets/payment-methods.png" alt=""></label>
         </div>
 
-        <div class="card" aria-live="polite">
+        <div class="card">
           <div class="card-field">
             <label for="card-number">رقم البطاقة</label>
-            <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19"
-              inputmode="numeric">
+            <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19">
           </div>
+
           <div class="card-field">
             <label for="cardholder-name">اسم حامل البطاقة</label>
             <input type="text" id="cardholder-name" name="cardholder-name" placeholder="الاسم على البطاقة">
           </div>
+
           <div class="card-row">
             <div class="card-field expiry-field">
-              <label for="expiry-month">تاريخ الإنتهاء</label>
+              <label for="expiry-month">تاريخ الانتهاء</label>
               <div class="expiry-inputs">
-                <input type="text" id="expiry-month" name="expiry-month" placeholder="الشهر" maxlength="2"
-                  inputmode="numeric">
-                <input type="text" id="expiry-year" name="expiry-year" placeholder="السنة" maxlength="2"
-                  inputmode="numeric">
+                <input type="text" id="expiry-month" name="expiry-month" placeholder="الشهر" maxlength="2">
+                <input type="text" id="expiry-year" name="expiry-year" placeholder="السنة" maxlength="2">
               </div>
             </div>
+
             <div class="card-field cvv-field">
               <div class="cvv-header">
                 <button type="button" class="cvv-info" aria-label="معلومات CVV">
@@ -138,38 +87,70 @@
                 </button>
                 <label for="cvv">CVV</label>
               </div>
-              <input type="text" id="cvv" name="cvv" placeholder="XXX" maxlength="3" inputmode="numeric">
+              <input type="text" id="cvv" name="cvv" placeholder="XXX" maxlength="3">
             </div>
           </div>
         </div>
 
+        <div class="radio-group"> <input type="radio" name="payment" id="apple-pay">
+          <label for="apple-pay"> <img src="../../assets/apple-pay.png" alt=""></label>
+        </div>
+        <div class="radio-group"> <input type="radio" name="payment" id="stc-pay">
+          <label for="stc-pay"> <img src="../../assets/stc-pay.png" alt=""></label>
+        </div>
+        <div class="radio-group"> <input type="radio" name="payment" id="taby-pay">
+          <label for="taby-pay"> <img src="../../assets/taby-pay.png" alt=""></label>
+        </div>
+        <div class="radio-group"> <input type="radio" name="payment" id="tmara-pay">
+          <label for="tmara-pay"> <img src="../../assets/tmara-pay.png" alt=""></label>
+        </div>
 
-        <button type="submit">اكمل الطلب</button>
-
-
+        <label for="payment-success-popup" class="payment-submit-btn">اكمل الطلب</label>
       </form>
       <div class="products">
         <div class="product-grid">
           <div class="product-item">
-            <img src="../../assets/product-1.png" alt="">
+            <div class="img">
+              <img src="../../assets/product-1.png" alt="">
+              <p>1</p>
+            </div>
+
             <div class="content">
               <p>لوز اورجانيك</p>
-              <p>2000 <img src="../../assets/ryal-white.svg" alt=""></p>
+              <p>2000 <img src="../../assets/ryal.svg" alt=""></p>
             </div>
           </div>
           <div class="product-item">
-            <img src="../../assets/product-1.png" alt="">
+            <div class="img">
+              <img src="../../assets/product-1.png" alt="">
+              <p>2</p>
+            </div>
             <div class="content">
               <p>لوز اورجانيك</p>
-              <p>2000 <img src="../../assets/ryal-white.svg" alt=""></p>
+              <p>2000 <img src="../../assets/ryal.svg" alt=""></p>
             </div>
           </div>
 
 
         </div>
-        <div class="total">
-          <p>المجموع</p>
-          <p>4000 <img src="../../assets/ryal-white.svg" alt=""></p>
+        <div class="totals">
+          <div class="total">
+            <p>المجموع</p>
+            <p>4000 <img src="../../assets/ryal.svg" alt=""></p>
+          </div>
+          <div class="total">
+            <p>ضريبة القيمة المضافة</p>
+            <p>4000 <img src="../../assets/ryal.svg" alt=""></p>
+          </div>
+          <div class="total">
+            <p>رسوم التوصيل</p>
+            <p>4000 <img src="../../assets/ryal.svg" alt=""></p>
+          </div>
+          <div class="total final">
+            <p>إجمالي السعر</p>
+            <p>4000 <img src="../../assets/ryal.svg" alt=""></p>
+          </div>
+
         </div>
 
       </div>
@@ -179,53 +160,21 @@
   </main>
 
 
-  <footer class="footer">
-    <div class="container y-u-max-w-1200">
-      <div class="logo">
-        <a href="../layout/index.html">
-          <img src="../../assets/footer-icon.png" alt="footer-icon">
-        </a>
+  <y-footer></y-footer>
+
+  <!-- Payment Success Popup -->
+  <input type="checkbox" id="payment-success-popup" class="status-popup-toggle">
+  <div class="status-popup-overlay">
+    <label for="payment-success-popup" class="status-popup-overlay-close"></label>
+    <div class="status-popup-card">
+      <div class="status-popup-icon">
+        <svg viewBox="0 0 24 24">
+          <path d="M20 6L9 17l-5-5" />
+        </svg>
       </div>
-      <div class="bottom">
-        <div class="main y-u-flex y-u-flex-col ">
-
-          <p>مرحبًا بكم فلا ديليش ، المكان الذي يجمع بين المذاق الرائع والأجواء المريحة. نقدم مجموعة متنوعة من الأطباق
-            الطازجة، والحلويات الشهية، والقهوة المختصة المحضّرة بعناية. سواء كنت تبحث عن وجبة سريعة، أو عشاء عائلي، أو
-            وقت ممتع مع الأصدقاء، ستجد عندنا أجواء دافئة وخدمة مميزة تجعل تجربتك فريدة في كل مرة.</p>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>الصفحات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html">الرئيسيه</a></li>
-            <li><a href="../404/404.html">خدماتنا</a></li>
-            <li><a href="../404/404.html">سابقة اعمالنا</a></li>
-            <li><a href="../about-us/about-us.html">من نحن</a></li>
-            <li><a href="../contact/contact.html">تواصل معنا</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>السياسات</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../404/404.html">السياسات</a></li>
-            <li><a href="../404/404.html">سياسة الخصوصية</a></li>
-            <li><a href="../404/404.html">سياسة الاسترجاع</a></li>
-            <li><a href="../404/404.html">سياسة الشحن</a></li>
-          </ul>
-        </div>
-        <div class="links y-u-flex y-u-flex-col ">
-          <h2>تواصل معنا</h2>
-          <ul class="y-u-flex y-u-justify-between y-u-flex-col ">
-            <li><a href="../layout/index.html"><img src="../../assets/map.svg" alt=""> الرياض , المملكة العربية
-                السعودية</a></li>
-            <li><a href="#"><img src="../../assets/email.svg" alt=""> Anaqa.store@gmail.com </a></li>
-            <li><a href="#"> <img src="../../assets/phone.svg" alt="">+966 12 345 6789</a></li>
-          </ul>
-        </div>
-      </div>
-
-
+      <p class="status-popup-text">تم تسجيل طلبك بنجاح</p>
     </div>
-  </footer>
+  </div>
 
   <script src="../../js/y-app-init.js"></script>
 </body>
