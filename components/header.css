@@ -268,14 +268,15 @@ header .user-nav .y-header-search {
 header .user-nav .y-header-search__wrap {
   display: flex;
   align-items: center;
-  gap: var(--y-space-8);
   background: var(--y-color-bg-profile-content);
   border-radius: var(--y-space-8);
   padding: var(--y-space-8);
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s ease;
+  transition: all 0.3s 
+ease;
   width: auto;
   min-width: auto;
+  padding-inline: var(--y-space-12);
 }
 
 header .user-nav .y-header-search__icon-btn {

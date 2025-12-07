@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../../components/buttons.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
   <link rel="stylesheet" href="../../components/quantity.css" />
+  <link rel="stylesheet" href="../../components/breadcrumbs.css" />
   <link rel="stylesheet" href="cart.css" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,9 +31,13 @@
   <y-navbar></y-navbar>
 
   <main>
-    <section class="panner cart container y-u-max-w-1200">
+    <section class="panner cart y-u-m-b-0 container y-u-max-w-1200">
       <h1 class="y-u-text-center"> السلة </h1>
     </section>
+    <div class="breadcrumbs container y-u-max-w-1200">
+      <a href="../layout/index.html">الرئيسية</a>
+      <p>السلة</p>
+    </div>
     <section class="container y-u-max-w-1200 cart-section">
       <div class="top">
         <div class="header y-u-flex y-u-justify-between y-u-items-center">
@@ -124,7 +129,8 @@
           <p> الاجمالي <span class="y-u-text-primary y-u-flex y-u-items-center y-u-gap-8">1100 <img
                 src="../../assets/ryal-white.svg" alt=""></span></p>
         </div>
-        <a href="../payment/payment.html" class="y-c-btn--primary"> اذهب الى الدفع</a>
+        <a href="../payment/payment.html" class="btn secondary-button fw"> اذهب الى الدفع</a>
+        <a href="../store/store.html" class="btn outline-secondary fw"> مواصلة التسوق</a>
       </div>
 
     </section>

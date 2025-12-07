@@ -126,18 +126,7 @@
   color: var(--y-color-bg);
   font-weight: 300;
 }
-.cart-section .bottom a {
-  padding: var(--y-space-12) var(--y-space-24);
-  border-radius: var(--y-space-8);
-  background-color: var(--y-color-fg);
-  color: var(--y-color-primary);
-  cursor: pointer;
-  font-weight: 600;
-  transition: all 0.5s ease;
-  text-decoration: none;
-  width: 100%;
-  text-align: center;
-}
+
 .cart-section .top .item .mobile-text {
   display: none;
 }

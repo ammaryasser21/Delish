@@ -111,17 +111,25 @@
 }
 
 .main-button:hover {
-  background-color: color-mix(in srgb, var(--y-color-primary) 70%, white);
+  background-color: var(--y-color-secondary);
 }
 
-.succend-button {
-  background: var(--y-color-bg);
-  color: var(--y-color-txt);
-  border: 1px solid var(--y-color-primary);
+.secondary-button {
+  background: var(--y-color-secondary);
+  color: var(--y-color-primary);
+  border: 1px solid var(--y-color-secondary);
 }
 
-.succend-button:hover {
-  filter: brightness(0.8);
+
+.outline-secondary {
+  background: transparent;
+  color: var(--y-color-secondary);
+  border: 1px solid var(--y-color-secondary);
+}
+
+.outline-secondary:hover {
+  background-color: var(--y-color-secondary);
+  color: var(--y-color-primary);
 }
 
 .fw{

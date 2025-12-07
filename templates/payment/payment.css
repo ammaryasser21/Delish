@@ -90,8 +90,8 @@ input[type="radio" i]:checked {
 }
 
 .radio-group:has(input[type="radio"]:checked) {
-  background-color: #086e381a;
-  border: 1px solid #086e3880;
+  background-color: var(--y-color-bg-profile-content);
+  border: 1px solid var(--y-color-border-profile-content);
 }
 
 .card {
