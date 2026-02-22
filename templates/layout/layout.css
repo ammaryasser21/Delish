@@ -7,6 +7,7 @@ main {
   position: relative;
   background-color: var(--y-color-fg);
   overflow: visible;
+  margin-block: var(--y-space-180);
 }
 .about-us-section::after {
   content: "من نحن";
@@ -122,6 +123,16 @@ main {
   .pagination {
     display: flex !important;
   }
+
+  .about-us-section {
+    margin-block: var(--y-space-0);
+}
+
+.opinion-section .container .grid .card p {
+  font-size: var(--y-space-16) !important;
+}
+
+  
 }
 
 .slider-btn {
@@ -143,6 +154,7 @@ main {
   color: var(--y-color-bg);
   font-size: 18px;
 }
+
 
 .slider-btn:hover {
   background-color: var(--y-color-secondary);
@@ -296,10 +308,14 @@ main {
     width: 66%;
     align-self: end;
     position: relative;
+    left: 0;
   }
   .about-us-section .container .right {
     width: 100%;
   }
+  .hero-section .right p {
+    font-weight: 300;
+}
   .about-us-section .container {
     flex-direction: column;
   }
@@ -309,6 +325,9 @@ main {
   }
   .opinion-section .container h2 {
     font-size: var(--y-space-32);
+  }
+  .hero-section .bottom .right a {
+    display: none;
   }
 }
 @media (max-width: 400px) {

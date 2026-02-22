@@ -132,12 +132,25 @@
   color: var(--y-color-primary);
 }
 
+.center {
+  margin-inline: auto;
+}
 .fw{
 width: 100% !important;
+}
+.rounded-full {
+  border-radius: var(--y-space-96);
+}
+
+.btn.mobile {
+  display: none;
 }
 
 @media (max-width: 768px) {
   .btn {
     font-size: var(--y-space-16) !important;
+  }
+  .btn.mobile {
+    display: block;
   }
 }

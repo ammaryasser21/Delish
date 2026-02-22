@@ -139,7 +139,7 @@
   .panner {
     height: auto;
     padding-block: var(--y-space-24) !important;
-    margin-top: var(--y-space-104);
+    margin-top: var(--y-space-0);
     margin-inline: var(--y-space-16);
     width: auto;
 }

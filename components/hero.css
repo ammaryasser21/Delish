@@ -100,7 +100,7 @@
     gap: var(--y-space-12);
   }
   .hero-section .right p {
-    font-size: initial;
+    font-size: 26px;
   }
   .hero-section h2 {
     padding-right: 10%;
@@ -111,4 +111,16 @@
   border-radius: var(--y-space-96);
   padding: var(--y-space-16);
 }
+}
+
+@media (max-width: 768px) {
+  .hero-section .right p {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section .right p {
+    font-size: 16px;
+  }
 }

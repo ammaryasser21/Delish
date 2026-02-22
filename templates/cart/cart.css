@@ -150,9 +150,6 @@
     grid-template-columns: 1fr;
     gap: var(--y-space-32);
   }
-  .cart-section .top .item {
-    flex-wrap: wrap;
-  }
   .cart-section .top .item .quantity {
     align-items: center;
   }
@@ -168,7 +165,6 @@
   .cart-section .top .item {
     display: flex;
     flex-direction: row;
-    flex-wrap: wrap;
     gap: var(--y-space-20);
     align-items: center;
   }

@@ -154,6 +154,8 @@ footer li {
   }
   .footer {
     padding-inline: var(--y-space-18);
+    border-top-right-radius: var(--y-space-16);
+    border-top-left-radius: var(--y-space-16);
   }
   .footer .container {
     flex-direction: column;
@@ -191,6 +193,9 @@ footer li {
     justify-content: center;
     align-items: center;
     text-align: center;
+  }
+  .footer .logo img {
+    width: 80px;
   }
 }
 

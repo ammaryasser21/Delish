@@ -16,7 +16,7 @@
   pointer-events: none;
 }
 
-.profile-section .content button {
+.profile-section .content  button:not(.cancel-order-btn) {
   background-color: var(--y-color-primary);
   border: none;
   border-radius: var(--y-space-16);
@@ -268,12 +268,13 @@
 }
 
 .order-main-info .order-number {
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 700;
 }
 
 .order-main-info .order-total {
   font-weight: 700;
+  text-wrap: nowrap;
 }
 
 .profile-section .content .orders .orders-list .item .view-order-btn {
@@ -1550,7 +1551,7 @@
 }
 
 .profile-section .content .orders .orders-list .item .view-order-btn,
-.profile-section .content .orders .orders-list .item .cancel-order-btn {
+.profile-section .content .cancel-order-btn {
   justify-self: center;
   width: 100%;
   max-width: 140px;
@@ -1558,6 +1559,16 @@
   padding: var(--y-space-8);
   font-size: var(--y-space-14);
 }
+.profile-section .content .cancel-order-btn {
+  border: 1px solid var(--y-color-primary);
+  border-radius: var(--y-space-488);
+}
+.profile-section .content .cancel-order-btn:hover {
+  background-color: var(--y-color-primary);
+  color: var(--y-color-bg);
+}
+
+
 .profile-section .content .orders .orders-list .item .cancel-order-btn.disabled {
   opacity: 0.5;
   cursor: not-allowed;
@@ -1566,7 +1577,7 @@
 .profile-section .content .orders .orders-list .item .view-order-btn {
   background-color: var(--y-color-primary);
   border: none;
-  border-radius: 16px;
+  border-radius: var(--y-space-488);
   color: #fff;
   font-weight: 600;
   cursor: pointer;

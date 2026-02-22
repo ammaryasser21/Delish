@@ -42,16 +42,15 @@
     <section class="filters y-u-m-b-0">
       <div class="container y-u-max-w-1200">
         <div class="buttons y-u-flex y-u-items-center y-u-gap-8">
-          <button class="button active">الكل</button>
-          <button class="button">باستا</button>
-          <button class="button">بيتزا</button>
-          <button class="button">سندويشات</button>
-          <button class="button">المشروبات</button>
-          <button class="button">شيشة</button>
+          <button class="button active" data-scroll-target="section-pasta">باستا</button>
+          <button class="button" data-scroll-target="section-pizza">بيتزا</button>
+          <button class="button" data-scroll-target="section-sandwiches">سندويشات</button>
+          <button class="button" data-scroll-target="section-drinks">المشروبات</button>
+          <button class="button" data-scroll-target="section-shisha">شيشة</button>
         </div>
       </div>
     </section>
-    <section class="products-section store-section">
+    <section id="section-pasta" class="products-section store-section">
 
       <div class="container y-u-max-w-1200">
         <div class="header header-store">
@@ -212,7 +211,7 @@
 
 
     </section>
-    <section class="products-section store-section">
+    <section id="section-pizza" class="products-section store-section">
 
       <div class="container y-u-max-w-1200">
         <div class="header header-store">
@@ -374,7 +373,7 @@
 
     </section>
 
-    <section class="products-section store-section">
+    <section id="section-sandwiches" class="products-section store-section">
 
       <div class="container y-u-max-w-1200">
         <div class="header header-store">
@@ -535,7 +534,7 @@
 
 
     </section>
-    <section class="products-section store-section">
+    <section id="section-drinks" class="products-section store-section">
 
       <div class="container y-u-max-w-1200">
         <div class="header header-store">
@@ -696,7 +695,7 @@
 
 
     </section>
-    <section class="products-section store-section">
+    <section id="section-shisha" class="products-section store-section">
 
       <div class="container y-u-max-w-1200">
         <div class="header header-store">
@@ -792,6 +791,20 @@
   <y-footer></y-footer>
 
   <script src="../../js/y-app-init.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('.filters [data-scroll-target]');
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-scroll-target');
+          const target = document.getElementById(targetId);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+    });
+  </script>
 </body>
 
 </html>
