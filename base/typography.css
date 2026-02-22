@@ -5,14 +5,14 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
 @font-face {
   font-family: 'VLAX';
-  src:url('../../assets/fonts/VLAX.otf') format('otf');
-  font-weight: normal;
-  font-style: normal;
+  src: url('../../assets/fonts/VLAX.woff2') format('woff2'),
+       url('../../assets/fonts/VLAX.woff') format('woff'),
+       url('../../assets/fonts/VLAX.otf') format('truetype');
   font-display: swap;
 }
-
 p,
 .y-t-body {
   font-size: var(--y-text-md);
