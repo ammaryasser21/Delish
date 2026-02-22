@@ -99,7 +99,7 @@
   --y-font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --y-font-mono: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
     Consolas, "Liberation Mono", "Courier New", monospace;
-    --y-font-vlax: "VLAX", ui-sans-serif, system-ui, -apple-system, Segoe UI;
+    --y-font-vlax: "VLAX", "Cairo", "Segoe UI", sans-serif;
 
   --y-text-xs: 12px;
   --y-text-sm: 14px;

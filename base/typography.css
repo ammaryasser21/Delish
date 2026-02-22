@@ -1,3 +1,11 @@
+@font-face {
+  font-family: 'VLAX';
+  src: url('../../assets/fonts/VLAX.woff2') format('woff2'),
+       url('../../assets/fonts/VLAX.woff') format('woff'),
+       url('../../assets/fonts/VLAX.otf') format('opentype');
+  font-display: swap;
+}
+
 body {
   font-family: var(--y-font-sans);
   font-size: var(--y-text-md);
@@ -6,13 +14,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-@font-face {
-  font-family: 'VLAX';
-  src: url('../../assets/fonts/VLAX.woff2') format('woff2'),
-       url('../../assets/fonts/VLAX.woff') format('woff'),
-       url('../../assets/fonts/VLAX.otf') format('truetype');
-  font-display: swap;
-}
+
 p,
 .y-t-body {
   font-size: var(--y-text-md);

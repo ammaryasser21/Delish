@@ -67,20 +67,29 @@
         </div>
         <div class="content">
           <div class="profile tab-content">
-            <form action="">
-              <label for="name">الاسم بالكامل</label>
-              <input type="text" id="name" name="name" value="محمد حسين الهاشمي">
-              <label for="email">البريد الإلكتروني</label>
-              <input type="email" id="email" name="email" value="mohamed@gmail.com">
-              <label for="phone">الهاتف</label>
-              <input type="tel" id="phone" name="phone" value="+966599999999">
-              <label for="address">العنوان</label>
-              <input type="text" id="address" name="address" value="الرياض, المملكة العربية السعودية">
-              <label for="">تغيير كلمة المرور</label>
-              <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية">
-              <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة">
-              <input type="password" id="confirm-password" name="confirm-password"
-                placeholder="تأكيد كلمة المرور الجديدة">
+            <form action="" id="profile-form" novalidate>
+              <div class="form-group">
+                <label for="name">الاسم بالكامل</label>
+                <input type="text" id="name" name="name" value="محمد حسين الهاشمي" required minlength="2" maxlength="100" autocomplete="name">
+              </div>
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email" value="mohamed@gmail.com" required maxlength="254" autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="phone">الهاتف</label>
+                <input type="tel" id="phone" name="phone" value="0559999999" required minlength="10" maxlength="10" autocomplete="tel" placeholder="05XXXXXXXX" inputmode="numeric">
+              </div>
+              <div class="form-group">
+                <label for="password">تغيير كلمة المرور</label>
+                <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية" autocomplete="current-password" minlength="8">
+              </div>
+              <div class="form-group">
+                <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة" autocomplete="new-password" minlength="8">
+              </div>
+              <div class="form-group">
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="تأكيد كلمة المرور الجديدة" autocomplete="new-password" minlength="8">
+              </div>
               <button type="submit" class="btn main-button">حفظ التعديلات</button>
             </form>
           </div>
@@ -138,15 +147,15 @@
             <div class="address-edit-mode">
               <div class="billing-address-form">
                 <h3>عنوان الفاتورة</h3>
-                <form>
+                <form id="address-edit-form" novalidate>
                   <div class="form-row two-cols">
                     <div class="form-group">
-                      <label>الاسم الأول<span class="required">*</span></label>
-                      <input type="text" value="محمد">
+                      <label for="edit-first-name">الاسم الأول<span class="required">*</span></label>
+                      <input type="text" id="edit-first-name" name="first_name" value="محمد" required minlength="2" maxlength="50" autocomplete="given-name">
                     </div>
                     <div class="form-group">
-                      <label>الاسم الأخير<span class="required">*</span></label>
-                      <input type="text" value="حسين الهاشمي">
+                      <label for="edit-last-name">الاسم الأخير<span class="required">*</span></label>
+                      <input type="text" id="edit-last-name" name="last_name" value="حسين الهاشمي" required minlength="2" maxlength="50" autocomplete="family-name">
                     </div>
                   </div>
 
@@ -159,44 +168,44 @@
 
                   <div class="form-row">
                     <div class="form-group">
-                      <label>الشارع<span class="required">*</span></label>
-                      <input type="text" value="الأمير محمد بن عبدالعزيز (التحلية)">
+                      <label for="edit-street">الشارع<span class="required">*</span></label>
+                      <input type="text" id="edit-street" name="street" value="الأمير محمد بن عبدالعزيز (التحلية)" required minlength="3" maxlength="200" autocomplete="street-address">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
-                      <label>الحي<span class="required">*</span></label>
-                      <input type="text" value="العليا">
+                      <label for="edit-district">الحي<span class="required">*</span></label>
+                      <input type="text" id="edit-district" name="district" value="العليا" required minlength="2" maxlength="100" autocomplete="address-level3">
                     </div>
                     <div class="form-group">
-                      <label>المدينة<span class="required">*</span></label>
-                      <input type="text" value="الرياض">
+                      <label for="edit-city">المدينة<span class="required">*</span></label>
+                      <input type="text" id="edit-city" name="city" value="الرياض" required minlength="2" maxlength="100" autocomplete="address-level2">
                     </div>
                     <div class="form-group">
-                      <label>المنطقة<span class="required">*</span></label>
-                      <input type="text" value="الرياض">
+                      <label for="edit-region">المنطقة<span class="required">*</span></label>
+                      <input type="text" id="edit-region" name="region" value="الرياض" required minlength="2" maxlength="100" autocomplete="address-level1">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
-                      <label>الرمز البريدي<span class="required">*</span></label>
-                      <input type="text" value="12241">
+                      <label for="edit-postal-code">الرمز البريدي<span class="required">*</span></label>
+                      <input type="text" id="edit-postal-code" name="postal_code" value="12241" required maxlength="5" minlength="5" inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code" title="5 أرقام فقط">
                     </div>
                     <div class="form-group">
-                      <label>رقم المبنى<span class="required">*</span></label>
-                      <input type="text" value="3472">
+                      <label for="edit-building-no">رقم المبنى<span class="required">*</span></label>
+                      <input type="text" id="edit-building-no" name="building_no" value="3472" required maxlength="20" inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
                     </div>
                     <div class="form-group">
-                      <label>رقم الوحدة<span class="required">*</span></label>
-                      <input type="text" value="12">
+                      <label for="edit-unit-no">رقم الوحدة<span class="required">*</span></label>
+                      <input type="text" id="edit-unit-no" name="unit_no" value="12" required maxlength="20" inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
                     </div>
                   </div>
 
                   <div class="form-actions">
-                    <label for="address-saved-popup" class="btn main-button" style="cursor: pointer;">حفظ
-                      العنوان</label>
+                    <button type="submit" class="btn main-button">حفظ العنوان</button>
+
                   </div>
                 </form>
               </div>
@@ -205,15 +214,15 @@
             <div class="address-new-mode">
               <div class="billing-address-form">
                 <h3>عنوان الفاتورة</h3>
-                <form>
+                <form id="address-new-form" novalidate>
                   <div class="form-row two-cols">
                     <div class="form-group">
-                      <label>الاسم الأول<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-first-name">الاسم الأول<span class="required">*</span></label>
+                      <input type="text" id="new-first-name" name="first_name" placeholder="الاسم الأول" autocomplete="given-name">
                     </div>
                     <div class="form-group">
-                      <label>الاسم الأخير<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-last-name">الاسم الأخير<span class="required">*</span></label>
+                      <input type="text" id="new-last-name" name="last_name" placeholder="الاسم الأخير" autocomplete="family-name">
                     </div>
                   </div>
 
@@ -226,44 +235,42 @@
 
                   <div class="form-row">
                     <div class="form-group">
-                      <label>الشارع<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-street">الشارع<span class="required">*</span></label>
+                      <input type="text" id="new-street" name="street" placeholder="اسم الشارع" autocomplete="street-address">
+                    </div>
+                  </div>
+                  <div class="form-row three-cols">
+                    <div class="form-group">
+                      <label for="new-district">الحي<span class="required">*</span></label>
+                      <input type="text" id="new-district" name="district" placeholder="الحي" autocomplete="address-level3">
+                    </div>
+                    <div class="form-group">
+                      <label for="new-city">المدينة<span class="required">*</span></label>
+                      <input type="text" id="new-city" name="city" placeholder="المدينة" autocomplete="address-level2">
+                    </div>
+                    <div class="form-group">
+                      <label for="new-region">المنطقة<span class="required">*</span></label>
+                      <input type="text" id="new-region" name="region" placeholder="المنطقة" autocomplete="address-level1">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
-                      <label>الحي<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-postal-code">الرمز البريدي<span class="required">*</span></label>
+                      <input type="text" id="new-postal-code" name="postal_code" placeholder="12345" inputmode="numeric" autocomplete="postal-code">
                     </div>
                     <div class="form-group">
-                      <label>المدينة<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-building-no">رقم المبنى<span class="required">*</span></label>
+                      <input type="text" id="new-building-no" name="building_no" placeholder="رقم المبنى" inputmode="numeric" autocomplete="off">
                     </div>
                     <div class="form-group">
-                      <label>المنطقة<span class="required">*</span></label>
-                      <input type="text" placeholder="">
-                    </div>
-                  </div>
-
-                  <div class="form-row three-cols">
-                    <div class="form-group">
-                      <label>الرمز البريدي<span class="required">*</span></label>
-                      <input type="text" placeholder="">
-                    </div>
-                    <div class="form-group">
-                      <label>رقم المبنى<span class="required">*</span></label>
-                      <input type="text" placeholder="">
-                    </div>
-                    <div class="form-group">
-                      <label>رقم الوحدة<span class="required">*</span></label>
-                      <input type="text" placeholder="">
+                      <label for="new-unit-no">رقم الوحدة<span class="required">*</span></label>
+                      <input type="text" id="new-unit-no" name="unit_no" placeholder="رقم الوحدة" inputmode="numeric" autocomplete="off">
                     </div>
                   </div>
 
                   <div class="form-actions">
-                    <label for="address-saved-popup" class="btn main-button" style="cursor: pointer;">حفظ
-                      العنوان</label>
+                    <button type="submit" class="btn main-button">حفظ العنوان</button>
                   </div>
                 </form>
               </div>
@@ -432,9 +439,10 @@
                       <p class="order-products">عدد المنتجات: 2</p>
                       <p class="order-total">الإجمالي: 1000 ر.س</p>
                     </div>
-                    <button class="view-order-btn" data-order="ORD-003">
-                      عرض التفاصيل
-                    </button>
+                    <div class="order-card-actions">
+                      <button class="view-order-btn" data-order="ORD-003">عرض التفاصيل</button>
+                      <button type="button" class="cancel-order-btn disabled" data-order="ORD-003" disabled>إلغاء الطلب</button>
+                    </div>
                   </div>
                 </div>
               </li>
@@ -450,9 +458,10 @@
                       <p class="order-products">عدد المنتجات: 2</p>
                       <p class="order-total">الإجمالي: 720 ر.س</p>
                     </div>
-                    <button class="view-order-btn" data-order="ORD-001">
-                      عرض التفاصيل
-                    </button>
+                    <div class="order-card-actions">
+                      <button class="view-order-btn" data-order="ORD-001">عرض التفاصيل</button>
+                      <button type="button" class="cancel-order-btn" data-order="ORD-002">إلغاء الطلب</button>
+                    </div>
                   </div>
                 </div>
               </li>
@@ -468,9 +477,10 @@
                       <p class="order-products">عدد المنتجات: 1</p>
                       <p class="order-total">الإجمالي: 500 ر.س</p>
                     </div>
-                    <button class="view-order-btn" data-order="ORD-002">
-                      عرض التفاصيل
-                    </button>
+                    <div class="order-card-actions">
+                      <button class="view-order-btn" data-order="ORD-002">عرض التفاصيل</button>
+                      <button type="button" class="cancel-order-btn" data-order="ORD-002">إلغاء الطلب</button>
+                    </div>
                   </div>
                 </div>
               </li>
@@ -649,6 +659,8 @@
     </div>
   </div>
 
+  <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+  <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
 </body>
 

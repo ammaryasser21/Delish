@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Delish</title>
+  <link rel="preload" href="../../assets/fonts/VLAX.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="manifest" href="../manifest.json" />
   <link rel="stylesheet" href="../../base/reset.css" />
   <link rel="stylesheet" href="../../base/tokens.css" />
@@ -13,7 +14,6 @@
   <link rel="stylesheet" href="../../base/typography.css" />
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
-  <link rel="stylesheet" href="../../components/toggle.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
   <link rel="stylesheet" href="../../components/auth.css" />
 
@@ -35,7 +35,7 @@
     <section class="auth-section">
       <div class="container y-u-max-w-1200">
         <div class="right">
-          <form action="">
+          <form action="" id="login-form">
 
 
             <div class="form-group">
@@ -45,11 +45,23 @@
 
             <div class="form-group">
               <label for="password">كلمة المرور</label>
-              <input type="password" id="password" name="password">
+              <div class="password-input-wrapper">
+                <input type="password" id="password" name="password" placeholder="">
+                <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
             </div>
-            <a href="../forget-password/forget-password.html">هل نسيت كلمة المرور؟</a>
-
+            <div class="auth-actions">
+              <div class="auth-remember">
+                <label for="remember">تذكرني</label>
+                <input type="checkbox" id="remember" name="remember">
+              </div>
+              <a class="auth-forgot" href="../forget-password/forget-password.html">هل نسيت كلمة المرور؟</a>
+            </div>
             <button type="submit"> تسجيل الدخول</button>
+            <p class="auth-switch">ليس لديك حساب ؟ <a href="../signup/signup.html">إنشاء حساب جديد</a></p>
+
           </form>
 
         </div>
@@ -68,6 +80,8 @@
 
   <y-footer></y-footer>
 
+  <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+  <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
 </body>
 

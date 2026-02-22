@@ -1,3 +1,9 @@
+#payment-method-group {
+  display: flex;
+    flex-direction: column;
+    gap: var(--y-space-14);
+    width: 100%;
+}
 .payment-section {
   display: grid;
   grid-template-columns: 1.5fr 1fr;
@@ -5,8 +11,8 @@
 }
 
 .payment-section form {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: 1fr;
   flex-wrap: wrap;
   gap: var(--y-space-16);
   background: transparent;
@@ -24,10 +30,11 @@
   color: var(--y-color-text);
 }
 
-.payment-section input,
-.payment-section select,
-.payment-section textarea {
-  width: auto;
+.payment-section form .form-group input {
+  width: 100%;
+}
+.payment-section :is(input, select, textarea) {
+  width: 100%;
   padding: var(--y-space-12) var(--y-space-12);
   border: 1px solid var(--y-color-primary);
   border-radius: var(--y-space-14);

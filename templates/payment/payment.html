@@ -39,47 +39,69 @@
       <p>الدفع</p>
     </div>
     <section class="container y-u-max-w-1200 payment-section">
-      <form action="">
-        <h2>معلومات الاتصال</h2>
-        <input type="text" placeholder="البريد الإلكتروني">
-        <h2>معلومات الدفع</h2>
-        <input type="text" placeholder=" الاسم الأول">
-        <input type="text" placeholder=" الاسم الثاني">
-        <input type="text" placeholder="رقم الهاتف">
-        <input type="text" placeholder="العنوان">
-        <input type="text" placeholder="المحافظة">
-        <input type="text" placeholder="المدينة">
-        <input type="text" placeholder="الرمز البريدي">
-        <input type="text" placeholder="رقم الجوال">
-        <h2>طريقة الدفع</h2>
-        <div class="radio-group">
-          <input type="radio" name="payment" id="cash" checked>
-          <label for="cash"> الدفع عند الاستلام</label>
+      <form action="" id="payment-form" novalidate>
+        <h2>معلومات التوصيل</h2>
+        <div class="form-group full-width">
+            <input type="text" id="full-name" name="full-name" placeholder="الاسم الكامل">
         </div>
-        <div class="radio-group"> <input type="radio" name="payment" id="visa">
-          <label for="visa"> <img src="../../assets/payment-methods.png" alt=""></label>
+        <div class="form-group full-width">
+            <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" dir="">
+        </div>
+        <div class="form-group full-width">
+          <!--change-->
+            <input type="tel" id="phone" name="phone" placeholder="رقم الجوال" maxlength="10" minlength="10" dir="rtl">
+          <!--end of change-->
+        </div>
+        <div class="form-group full-width">
+            <input type="text" id="address" name="address" placeholder="العنوان بالتفصيل">
         </div>
 
+        <a href="../signup/signup.html" style="text-decoration: underline; color: var(--y-color-secondary); font-size: var(--y-space-16); font-weight: 700;">هل تود إنشاء حساب جديد ؟</a>
+        <div class="form-group full-width">
+          <input type="password" id="password" name="password" placeholder="كلمة المرور">
+      </div>
+
+        <h2>طريقة الدفع</h2>
+        <div id="payment-method-group">
+          <div class="radio-group"> 
+            <input type="radio" name="payment" id="cod" value="cod">
+            <label for="cod">الدفع عند الاستلام (COD)</label>
+          </div>
+          <div class="radio-group"> 
+            <input type="radio" name="payment" id="bank-transfer" value="bank">
+            <label for="bank-transfer">تحويل بنكي</label>
+          </div>
+          <div class="radio-group"> 
+            <input type="radio" name="payment" id="visa" value="card">
+            <label for="visa"> 
+                <img src="../../assets/payment-methods.png" alt="Mada" style="height: 20px; margin-right: 10px;"> 
+            </label>
+          </div>
+        </div>
+        <div id="bank-transfer-details" style="display: none; margin-top: 10px; padding: 10px; background-color: #f9f9f9; border: 1px solid #ddd; border-radius: 5px;">
+          <p>قم بتحويل المبلغ مباشرة إلى حسابنا البنكي. يرجى استخدام رقم الطلب كمرجع. لن يتم شحن الطلب حتى يتم تأكيد وصول المبلغ.</p>
+        </div>
         <div class="card">
           <div class="card-field">
             <label for="card-number">رقم البطاقة</label>
-            <input type="text" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19">
+            <input type="text" inputmode="numeric" id="card-number" name="card-number" placeholder="XXXX XXXX XXXX XXXX" maxlength="19" style="direction: ltr;">
           </div>
-
           <div class="card-field">
             <label for="cardholder-name">اسم حامل البطاقة</label>
-            <input type="text" id="cardholder-name" name="cardholder-name" placeholder="الاسم على البطاقة">
+            <input type="text" id="cardholder-name" name="cardholder-name" placeholder="Name on card" dir="ltr">
           </div>
-
           <div class="card-row">
             <div class="card-field expiry-field">
-              <label for="expiry-month">تاريخ الانتهاء</label>
+              <label for="expiry-month">تاريخ الإنتهاء</label>
               <div class="expiry-inputs">
-                <input type="text" id="expiry-month" name="expiry-month" placeholder="الشهر" maxlength="2">
-                <input type="text" id="expiry-year" name="expiry-year" placeholder="السنة" maxlength="2">
+                <div class="expiry-col">
+                  <input type="text" inputmode="numeric" id="expiry-month" name="expiry-month" placeholder="الشهر" minlength="2" maxlength="2">
+                </div>
+                <div class="expiry-col">
+                  <input type="text" inputmode="numeric" id="expiry-year" name="expiry-year" placeholder="السنة" minlength="2" maxlength="2">
+                </div>
               </div>
             </div>
-
             <div class="card-field cvv-field">
               <div class="cvv-header">
                 <button type="button" class="cvv-info" aria-label="معلومات CVV">
@@ -87,25 +109,15 @@
                 </button>
                 <label for="cvv">CVV</label>
               </div>
-              <input type="text" id="cvv" name="cvv" placeholder="XXX" maxlength="3">
+              <!--change-->
+              <input type="text" inputmode="numeric" id="cvv" name="cvv" placeholder="XXX" maxlength="5">
+              <!--end of change-->
             </div>
           </div>
         </div>
 
-        <div class="radio-group"> <input type="radio" name="payment" id="apple-pay">
-          <label for="apple-pay"> <img src="../../assets/apple-pay.png" alt=""></label>
-        </div>
-        <div class="radio-group"> <input type="radio" name="payment" id="stc-pay">
-          <label for="stc-pay"> <img src="../../assets/stc-pay.png" alt=""></label>
-        </div>
-        <div class="radio-group"> <input type="radio" name="payment" id="taby-pay">
-          <label for="taby-pay"> <img src="../../assets/taby-pay.png" alt=""></label>
-        </div>
-        <div class="radio-group"> <input type="radio" name="payment" id="tmara-pay">
-          <label for="tmara-pay"> <img src="../../assets/tmara-pay.png" alt=""></label>
-        </div>
 
-        <label for="payment-success-popup" class="payment-submit-btn">اكمل الطلب</label>
+        <button type="submit" class="btn main-button fw payment-submit-btn" id="complete-order-btn">اكمل الطلب</button>
       </form>
       <div class="products">
         <div class="product-grid">
@@ -176,6 +188,8 @@
     </div>
   </div>
 
+  <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+  <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
 </body>
 

@@ -1540,3 +1540,35 @@
     font-size: var(--y-space-12);
   }
 }
+
+
+.order-card-actions {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--y-space-8);
+}
+
+.profile-section .content .orders .orders-list .item .view-order-btn,
+.profile-section .content .orders .orders-list .item .cancel-order-btn {
+  justify-self: center;
+  width: 100%;
+  max-width: 140px;
+  min-width: auto;
+  padding: var(--y-space-8);
+  font-size: var(--y-space-14);
+}
+.profile-section .content .orders .orders-list .item .cancel-order-btn.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.profile-section .content .orders .orders-list .item .view-order-btn {
+  background-color: var(--y-color-primary);
+  border: none;
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}

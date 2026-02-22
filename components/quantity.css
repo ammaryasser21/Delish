@@ -9,7 +9,6 @@
   text-align: center;
   width: 68px;
   background-color: var(--y-color-fg);
-  padding-right: var(--y-space-16);
 }
 .quantity button {
   width: var(--y-space-32);

@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="../../base/typography.css" />
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
-  <link rel="stylesheet" href="../../components/toggle.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
   <link rel="stylesheet" href="../../components/auth.css" />
 
@@ -35,13 +34,51 @@
     <section class="auth-section">
       <div class="container y-u-max-w-1200">
         <div class="right">
-          <form action="">
+          <form action="" class="signup-form" id="signup-form">
 
             <div class="form-group">
-              <label for="email">البريد الإلكتروني</label>
-              <input type="email" id="email" name="email">
+              <label for="email">
+                البريد الإلكتروني
+                <span class="required">*</span>
+              </label>
+              <input type="email" id="email" name="email" placeholder=""  pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">
             </div>
-            <button type="submit">إنشاء حساب</button>
+            
+            <div class="form-group">
+              <label for="phone">
+                رقم الجوال
+                <span class="required">*</span>
+              </label>
+              <input type="tel" id="phone" name="phone" placeholder="05 xxxx xxxx" dir="ltr" pattern="^05\d{8}$">
+            </div>
+
+            <div class="form-group">
+              <label for="password">
+                كلمة المرور
+                <span class="required">*</span>
+              </label>
+              <div class="password-input-wrapper">
+                <input type="password" id="password" name="password" placeholder="">
+                <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="confirm-password">
+                إعادة كلمة المرور
+                <span class="required">*</span>
+              </label>
+              <div class="password-input-wrapper">
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="">
+                <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+            <button type="submit" class="signup-button">إنشاء حساب جديد</button>
+            <p class="auth-switch">لديك حساب بالفعل؟ <a href="../login/login.html">تسجيل الدخول</a></p>
           </form>
 
         </div>
@@ -58,6 +95,8 @@
 
   <y-footer></y-footer>
 
+  <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+  <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
 </body>
 

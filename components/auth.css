@@ -77,7 +77,8 @@
   text-decoration: underline;
   text-underline-offset: 2px;
 }
-.auth-section form .form-group input {
+.auth-section form .form-group input,
+.auth-section form .form-group textarea {
   width: 100%;
   padding: var(--y-space-12) var(--y-space-12);
   border: 2px solid var(--y-color-primary);
@@ -85,8 +86,10 @@
   background-color: var(--y-color-bg);
   transition: all 0.2s ease-in-out;
   outline: none;
+  color: var(--y-color-text);
 }
-.auth-section form .form-group input:focus {
+.auth-section form .form-group input:focus,
+.auth-section form .form-group textarea:focus {
   border-color: var(--y-color-border);
   outline: none;
 }
@@ -98,7 +101,7 @@
   background-color: var(--y-color-border);
   cursor: not-allowed;
 }
-.auth-section form button {
+.auth-section form > button {
   width: 100%;
   padding: var(--y-space-12) var(--y-space-20);
   border-radius: var(--y-space-8);
@@ -108,17 +111,95 @@
   font-weight: 700;
   transition: all 0.5s ease;
 }
-.auth-section .secondary form button {
+.auth-section .secondary form > button {
   background-color: var(--y-color-primary);
   color: var(--y-color-bg);
 }
-.auth-section form button:hover {
+.auth-section form > button:hover {
   transform: scale(1.05);
   filter: brightness(1.2);
 }
-.auth-section .secondary form button:hover {
+.auth-section .secondary form > button:hover {
   transform: scale(1.05);
   filter: brightness(0.8);
+}
+
+.auth-section form .auth-switch {
+  width: 100%;
+  font-weight: 700;
+  color: var(--y-color-bg);
+  font-size: var(--y-space-16) !important;
+  text-align: center !important;
+}
+.auth-section form .auth-switch a {
+  color: var(--y-color-secondary);
+  text-decoration: none;
+  font-weight: 500;
+}
+.auth-section form .auth-switch a:hover {
+  text-decoration: underline;
+}
+
+.auth-section form .auth-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--y-space-12);
+  width: 100%;
+}
+.auth-section form .auth-remember {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: var(--y-space-8);
+  font-weight: 500;
+}
+.auth-section form .auth-remember input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--y-color-secondary);
+  border-radius: 2px;
+  background-color: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-section form .auth-remember input[type="checkbox"]:checked {
+  background-color: var(--y-color-secondary);
+}
+
+.auth-section form .auth-remember input[type="checkbox"]::after {
+  content: "";
+  display: none;
+  width: 4px;
+  height: 8px;
+  border: solid var(--y-color-primary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+.auth-section form .auth-remember input[type="checkbox"]:checked::after {
+  display: block;
+}
+.auth-section form .auth-note {
+  font-size: var(--y-space-16) !important;
+  line-height: var(--y-line-normal);
+  font-weight: 500 !important;
+  color: #000;
+}
+.auth-section form .auth-actions .auth-forgot {
+  font-weight: 500;
+  color: var(--y-color-secondary);
+  text-decoration: none;
+}
+.auth-section form .auth-actions .auth-forgot:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 768px) {
@@ -148,4 +229,49 @@
     padding-right: 0;
     padding-bottom: var(--y-space-24);
   }
+}
+
+
+
+.password-group {
+  position: relative;
+}
+
+.password-input-wrapper {
+  position: relative;
+  align-items: center;
+}
+
+.password-input-wrapper input {
+  padding-right: var(--y-space-48);
+}
+
+.password-toggle {
+  position: absolute;
+  right: var(--y-space-16);
+  top: 27px;
+  right: auto;
+  left: 0;
+  transform: translateY(-50%);
+  width: fit-content;
+  height: fit-content;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  padding: var(--y-space-8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--y-space-18);
+  transition: color 0.3s ease;
+}
+
+.password-toggle:hover {
+  color: var(--y-color-primary);
+}
+
+
+.just-validate-error-label {
+  color: rgb(255 111 111) !important;
 }

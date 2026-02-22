@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="../../base/typography.css" />
   <link rel="stylesheet" href="../../components/header.css" />
   <link rel="stylesheet" href="../../components/footer.css" />
-  <link rel="stylesheet" href="../../components/toggle.css" />
   <link rel="stylesheet" href="../../components/buttons.css" />
   <link rel="stylesheet" href="../../components/panner.css" />
   <link rel="stylesheet" href="../../components/quantity.css" />
@@ -55,9 +54,9 @@
 
             <div class="content">
               <div class="quantity">
-                <button>-</button>
-                <input type="number" value="1">
-                <button>+</button>
+                <button onclick="document.getElementById('quantity-1').stepDown()">-</button>
+                <input type="number" id="quantity-1" value="1" min="1" max="100" step="1">
+                <button onclick="document.getElementById('quantity-1').stepUp()">+</button>
               </div>
 
 
@@ -67,9 +66,9 @@
               <p> 100 <img src="../../assets/ryal.svg" alt=""></p>
               <div class="mobile-content">
                 <div class="quantity">
-                  <button>-</button>
-                  <input type="number" value="1">
-                  <button>+</button>
+                  <button onclick="document.getElementById('quantity-2').stepDown()"  >-</button>
+                  <input type="number" id="quantity-2" value="1" min="1" max="100" step="1">
+                  <button onclick="document.getElementById('quantity-2').stepUp()">+</button>
                 </div>
 
 
@@ -89,9 +88,9 @@
 
             <div class="content">
               <div class="quantity">
-                <button>-</button>
-                <input type="number" value="1">
-                <button>+</button>
+                <button onclick="document.getElementById('quantity-3').stepDown()">-</button>
+                <input type="number" id="quantity-3" value="1" min="1" max="100" step="1">
+                <button onclick="document.getElementById('quantity-3').stepUp()">+</button>
               </div>
 
 
@@ -101,9 +100,9 @@
               <p> 100 <img src="../../assets/ryal.svg" alt=""></p>
               <div class="mobile-content">
                 <div class="quantity">
-                  <button>-</button>
-                  <input type="number" value="1">
-                  <button>+</button>
+                  <button onclick="document.getElementById('quantity-4').stepDown()">-</button>
+                  <input type="number" id="quantity-4" value="1" min="1" max="100" step="1">
+                  <button onclick="document.getElementById('quantity-4').stepUp()">+</button>
                 </div>
 
 
