@@ -1,0 +1,37 @@
+.policy-content {
+    padding: 4rem 0;
+  }
+  .policy-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-top: 5rem;
+    margin-bottom: 1rem;
+    color: var(--y-color-text);
+  }
+  .policy-section {
+    margin-bottom: 2rem;
+
+  }
+  .policy-section h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--y-color-text-dark);
+  }
+  .policy-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--y-color-text-gray);
+    margin-bottom: 1rem;
+  }
+  .policy-section ul {
+    list-style-type: disc;
+    padding-right: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .policy-section ul li {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--y-color-text-gray);
+    margin-bottom: 0.5rem;
+  }

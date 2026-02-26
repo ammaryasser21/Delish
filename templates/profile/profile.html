@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../../components/status-popup.css" />
   <link rel="stylesheet" href="../../components/breadcrumbs.css" />
   <link rel="stylesheet" href="../../components/products.css" />
+  <link rel="stylesheet" href="../../components/auth.css" />
   <link rel="stylesheet" href="profile.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -47,7 +48,7 @@
         <input type="radio" name="profile-tab" id="tab-addresses">
         <input type="radio" name="profile-tab" id="tab-favorites">
         <input type="radio" name="profile-tab" id="tab-orders">
-        <input type="radio" name="profile-tab" id="tab-notifications">
+
 
         <div class="sidbar">
           <div class="top">
@@ -61,7 +62,7 @@
             <label for="tab-addresses">عنواني</label>
             <label for="tab-favorites">المفضلة</label>
             <label for="tab-orders">الطلبات</label>
-            <label for="tab-notifications">الإشعارات</label>
+
             <a class="logout-link" href="../login/login.html">تسجيل الخروج</a>
           </div>
         </div>
@@ -70,27 +71,42 @@
             <form action="" id="profile-form" novalidate>
               <div class="form-group">
                 <label for="name">الاسم بالكامل</label>
-                <input type="text" id="name" name="name" value="محمد حسين الهاشمي" required minlength="2" maxlength="100" autocomplete="name">
+                <input type="text" id="name" name="name" value="محمد حسين الهاشمي" required minlength="2" maxlength="100" autocomplete="name" disabled>
               </div>
               <div class="form-group">
                 <label for="email">البريد الإلكتروني</label>
-                <input type="email" id="email" name="email" value="mohamed@gmail.com" required maxlength="254" autocomplete="email">
+                <input type="email" id="email" name="email" value="mohamed@gmail.com" required maxlength="254" autocomplete="email" disabled>
               </div>
               <div class="form-group">
                 <label for="phone">الهاتف</label>
-                <input type="tel" id="phone" name="phone" value="0559999999" required minlength="10" maxlength="10" autocomplete="tel" placeholder="05XXXXXXXX" inputmode="numeric">
+                <input type="tel" id="phone" name="phone" value="0559999999" required minlength="10" maxlength="10" autocomplete="tel" placeholder="05XXXXXXXX" inputmode="numeric" disabled>
               </div>
               <div class="form-group">
                 <label for="password">تغيير كلمة المرور</label>
-                <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية" autocomplete="current-password" minlength="8">
+                <div class="password-input-wrapper">
+                  <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية" autocomplete="current-password" minlength="8" disabled>
+                  <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                    <i class="fa-regular fa-eye"></i>
+                  </button>
+                </div>
               </div>
               <div class="form-group">
-                <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة" autocomplete="new-password" minlength="8">
+                <div class="password-input-wrapper">
+                  <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة" autocomplete="new-password" minlength="8" disabled>
+                  <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                    <i class="fa-regular fa-eye"></i>
+                  </button>
+                </div>
               </div>
               <div class="form-group">
-                <input type="password" id="confirm-password" name="confirm-password" placeholder="تأكيد كلمة المرور الجديدة" autocomplete="new-password" minlength="8">
+                <div class="password-input-wrapper">
+                  <input type="password" id="confirm-password" name="confirm-password" placeholder="تأكيد كلمة المرور الجديدة" autocomplete="new-password" minlength="8" disabled>
+                  <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
+                    <i class="fa-regular fa-eye"></i>
+                  </button>
+                </div>
               </div>
-              <button type="submit" class="btn main-button">حفظ التعديلات</button>
+              <button type="submit" class="btn main-button" id="profile-form-submit">تعديل</button>
             </form>
           </div>
           <div class="addresses tab-content">
@@ -580,57 +596,6 @@
               </div>
             </div>
           </div>
-          <div class="notifications tab-content">
-            <div class="notifications-container">
-              <div class="notification-card">
-                <div class="notification-badge">
-                  <i class="fa-solid fa-certificate"></i>
-                  <span>جديد</span>
-                </div>
-                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
-                <button class="notification-close" aria-label="إغلاق">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-              <div class="notification-card">
-                <div class="notification-badge">
-                  <i class="fa-solid fa-certificate"></i>
-                  <span>جديد</span>
-                </div>
-                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
-                <button class="notification-close" aria-label="إغلاق">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-              <div class="notification-card">
-                <div class="notification-badge">
-                  <i class="fa-solid fa-certificate"></i>
-                  <span>جديد</span>
-                </div>
-                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
-                <button class="notification-close" aria-label="إغلاق">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-              <div class="notification-card">
-                <div class="notification-badge">
-                  <i class="fa-solid fa-certificate"></i>
-                  <span>جديد</span>
-                </div>
-                <div class="notification-text">وصلت منتجات جديدة مناسبة لذوقك !</div>
-                <button class="notification-close" aria-label="إغلاق">
-                  <i class="fas fa-times"></i>
-                </button>
-              </div>
-            </div>
-            <div class="notification-toggle-section">
-              <label class="notification-toggle-label">
-                <input type="checkbox" class="notification-toggle-input" id="notificationToggle">
-                <span class="notification-toggle-slider"></span>
-                <span class="notification-toggle-text">يمكنك إيقاف الإشعارات</span>
-              </label>
-            </div>
-          </div>
         </div>
 
 
@@ -662,6 +627,25 @@
   <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
   <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
+  <script src="../../js/profile-tabs.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById('profile-form');
+      var submitBtn = document.getElementById('profile-form-submit');
+      if (!form || !submitBtn) return;
+
+      form.addEventListener('submit', function (e) {
+        if (submitBtn.textContent.trim() === 'تعديل') {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          [].slice.call(form.querySelectorAll('input')).forEach(function (input) {
+            input.removeAttribute('disabled');
+          });
+          submitBtn.textContent = 'حفظ التعديلات';
+        }
+      }, true);
+    })();
+  </script>
 </body>
 
 </html>

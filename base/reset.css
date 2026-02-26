@@ -134,7 +134,7 @@ section h2 {
     margin-bottom: var(--y-space-0);
   }
   main > section:first-of-type:not(.hero-section) {
-    padding-top: var(--y-space-80);
+    padding-top: var(--y-space-104);
   }
   section {
     padding-bottom: var(--y-space-64);

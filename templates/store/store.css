@@ -18,14 +18,14 @@ html {
   font-size: var(--y-space-24);
   transition: all 0.2s ease-in-out;
 }
-.filters .buttons .button:hover {
+.filters .buttons .button:focus {
   background-color: var(--y-color-primary);
   color: var(--y-color-fg);
 }
-.filters .buttons .button.active {
+/* .filters .buttons .button.active {
   background-color: var(--y-color-primary);
   color: var(--y-color-fg) !important;
-}
+} */
 .store-section .container {
   border-bottom: 3px solid var(--y-color-secondary-light);
 }

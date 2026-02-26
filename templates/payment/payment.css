@@ -220,7 +220,7 @@ form:has(#visa:checked) .card {
   gap: var(--y-space-12);
 }
 
-.payment-section button,
+.payment-section button:not(.password-toggle),
 .payment-section .payment-submit-btn {
   width: 100%;
   align-self: flex-start;
@@ -240,7 +240,7 @@ form:has(#visa:checked) .card {
   font-family: inherit;
 }
 
-.payment-section button:hover,
+.payment-section button:not(.password-toggle):hover,
 .payment-section .payment-submit-btn:hover {
   filter: brightness(var(--y-opacity-95));
   transform: translateY(-2px);
@@ -390,7 +390,7 @@ input[placeholder*="رقم الجوال"] {
     flex-direction: column-reverse;
     gap: var(--y-space-24);
   }
-  .payment-section button {
+  .payment-section button:not(.password-toggle) {
     width: 100%;
     justify-content: center;
   }

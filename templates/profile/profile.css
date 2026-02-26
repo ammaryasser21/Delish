@@ -16,7 +16,7 @@
   pointer-events: none;
 }
 
-.profile-section .content  button:not(.cancel-order-btn) {
+.profile-section .content  button:not(.cancel-order-btn):not(.password-toggle) {
   background-color: var(--y-color-primary);
   border: none;
   border-radius: var(--y-space-16);
@@ -30,7 +30,7 @@
   transition: all 0.3s ease;
 }
 
-.profile-section .content button:hover {
+.profile-section .content button:not(.password-toggle):hover {
   background-color: color-mix(in srgb, var(--y-color-primary) 70%, white);
   color: var(--y-color-txt);
 }

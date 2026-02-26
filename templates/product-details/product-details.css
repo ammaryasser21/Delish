@@ -19,6 +19,9 @@
   justify-content: center;
   align-items: center;
 }
+
+
+
 .details-section .container .img img {
   height: 370px;
   object-fit: cover;
@@ -54,6 +57,7 @@
   padding: var(--y-space-14) var(--y-space-28);
   border-radius: var(--y-space-44);
   transition: all 0.3s ease;
+  text-wrap: nowrap;
 }
 .ask-now-button:hover {
   background-color: var(--y-color-secondary);
@@ -184,6 +188,9 @@
 .bottom .ask-now-button {
   display: none;
 }
+.mobile-visible{
+  display: none;
+}
 @media (max-width: 900px) {
   .details-section .container .div {
     width: 100%;
@@ -248,9 +255,6 @@
   .details-section .top .quantity {
     display: none;
   }
-  .details-section {
-    margin-top: var(--y-space-64) !important;
-  }
   .details-section .container .top {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -274,5 +278,14 @@
   }
   .details-section .container .content {
     width: 100%;
+  }
+  .mobile-hidden {
+    display: none !important;
+  }
+  .mobile-visible {
+    display: flex !important;
+    width: 100% !important;
+    border-radius: var(--y-space-16) !important;
+    justify-content: center !important;
   }
 }
