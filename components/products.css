@@ -171,16 +171,16 @@
   display: inline-block;
 }
 
-@media (max-width: 900px) {
+/* @media (max-width: 900px) {
   .products-section .grid{
     grid-template-columns: repeat(3, 1fr);
   }
-}
+} */
 
 @media (max-width: 700px) {
 
   .products-section .grid {
-    grid-template-columns: repeat(2, 1fr);
+    /* grid-template-columns: repeat(2, 1fr); */
     padding-inline: var(--y-space-24);
   }
   .products-section h2,.opinion-section .container h2 {

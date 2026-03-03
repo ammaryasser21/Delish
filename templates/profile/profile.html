@@ -44,8 +44,8 @@
     <section class="profile-section">
       <div class="container y-u-max-w-1200">
 
-        <input type="radio" name="profile-tab" id="tab-profile" checked>
-        <input type="radio" name="profile-tab" id="tab-addresses">
+        <input type="radio" name="profile-tab" id="tab-profile">
+        <input type="radio" name="profile-tab" id="tab-addresses" checked>
         <input type="radio" name="profile-tab" id="tab-favorites">
         <input type="radio" name="profile-tab" id="tab-orders">
 
@@ -71,20 +71,24 @@
             <form action="" id="profile-form" novalidate>
               <div class="form-group">
                 <label for="name">الاسم بالكامل</label>
-                <input type="text" id="name" name="name" value="محمد حسين الهاشمي" required minlength="2" maxlength="100" autocomplete="name" disabled>
+                <input type="text" id="name" name="name" value="محمد حسين الهاشمي" required minlength="2"
+                  maxlength="100" autocomplete="name" disabled>
               </div>
               <div class="form-group">
                 <label for="email">البريد الإلكتروني</label>
-                <input type="email" id="email" name="email" value="mohamed@gmail.com" required maxlength="254" autocomplete="email" disabled>
+                <input type="email" id="email" name="email" value="mohamed@gmail.com" required maxlength="254"
+                  autocomplete="email" disabled>
               </div>
               <div class="form-group">
                 <label for="phone">الهاتف</label>
-                <input type="tel" id="phone" name="phone" value="0559999999" required minlength="10" maxlength="10" autocomplete="tel" placeholder="05XXXXXXXX" inputmode="numeric" disabled>
+                <input type="tel" id="phone" name="phone" value="0559999999" required minlength="10" maxlength="10"
+                  autocomplete="tel" placeholder="05XXXXXXXX" inputmode="numeric" disabled>
               </div>
               <div class="form-group">
                 <label for="password">تغيير كلمة المرور</label>
                 <div class="password-input-wrapper">
-                  <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية" autocomplete="current-password" minlength="8" disabled>
+                  <input type="password" id="password" name="password" placeholder="كلمة المرور الحالية"
+                    autocomplete="current-password" minlength="8" disabled>
                   <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
                     <i class="fa-regular fa-eye"></i>
                   </button>
@@ -92,7 +96,8 @@
               </div>
               <div class="form-group">
                 <div class="password-input-wrapper">
-                  <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة" autocomplete="new-password" minlength="8" disabled>
+                  <input type="password" id="new-password" name="new-password" placeholder="كلمة المرور الجديدة"
+                    autocomplete="new-password" minlength="8" disabled>
                   <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
                     <i class="fa-regular fa-eye"></i>
                   </button>
@@ -100,7 +105,8 @@
               </div>
               <div class="form-group">
                 <div class="password-input-wrapper">
-                  <input type="password" id="confirm-password" name="confirm-password" placeholder="تأكيد كلمة المرور الجديدة" autocomplete="new-password" minlength="8" disabled>
+                  <input type="password" id="confirm-password" name="confirm-password"
+                    placeholder="تأكيد كلمة المرور الجديدة" autocomplete="new-password" minlength="8" disabled>
                   <button type="button" class="password-toggle" aria-label="إظهار/إخفاء كلمة المرور">
                     <i class="fa-regular fa-eye"></i>
                   </button>
@@ -167,11 +173,13 @@
                   <div class="form-row two-cols">
                     <div class="form-group">
                       <label for="edit-first-name">الاسم الأول<span class="required">*</span></label>
-                      <input type="text" id="edit-first-name" name="first_name" value="محمد" required minlength="2" maxlength="50" autocomplete="given-name">
+                      <input type="text" id="edit-first-name" name="first_name" value="محمد" required minlength="2"
+                        maxlength="50" autocomplete="given-name">
                     </div>
                     <div class="form-group">
                       <label for="edit-last-name">الاسم الأخير<span class="required">*</span></label>
-                      <input type="text" id="edit-last-name" name="last_name" value="حسين الهاشمي" required minlength="2" maxlength="50" autocomplete="family-name">
+                      <input type="text" id="edit-last-name" name="last_name" value="حسين الهاشمي" required
+                        minlength="2" maxlength="50" autocomplete="family-name">
                     </div>
                   </div>
 
@@ -185,37 +193,45 @@
                   <div class="form-row">
                     <div class="form-group">
                       <label for="edit-street">الشارع<span class="required">*</span></label>
-                      <input type="text" id="edit-street" name="street" value="الأمير محمد بن عبدالعزيز (التحلية)" required minlength="3" maxlength="200" autocomplete="street-address">
+                      <input type="text" id="edit-street" name="street" value="الأمير محمد بن عبدالعزيز (التحلية)"
+                        required minlength="3" maxlength="200" autocomplete="street-address">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
                       <label for="edit-district">الحي<span class="required">*</span></label>
-                      <input type="text" id="edit-district" name="district" value="العليا" required minlength="2" maxlength="100" autocomplete="address-level3">
+                      <input type="text" id="edit-district" name="district" value="العليا" required minlength="2"
+                        maxlength="100" autocomplete="address-level3">
                     </div>
                     <div class="form-group">
                       <label for="edit-city">المدينة<span class="required">*</span></label>
-                      <input type="text" id="edit-city" name="city" value="الرياض" required minlength="2" maxlength="100" autocomplete="address-level2">
+                      <input type="text" id="edit-city" name="city" value="الرياض" required minlength="2"
+                        maxlength="100" autocomplete="address-level2">
                     </div>
                     <div class="form-group">
                       <label for="edit-region">المنطقة<span class="required">*</span></label>
-                      <input type="text" id="edit-region" name="region" value="الرياض" required minlength="2" maxlength="100" autocomplete="address-level1">
+                      <input type="text" id="edit-region" name="region" value="الرياض" required minlength="2"
+                        maxlength="100" autocomplete="address-level1">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
                       <label for="edit-postal-code">الرمز البريدي<span class="required">*</span></label>
-                      <input type="text" id="edit-postal-code" name="postal_code" value="12241" required maxlength="5" minlength="5" inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code" title="5 أرقام فقط">
+                      <input type="text" id="edit-postal-code" name="postal_code" value="12241" required maxlength="5"
+                        minlength="5" inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code"
+                        title="5 أرقام فقط">
                     </div>
                     <div class="form-group">
                       <label for="edit-building-no">رقم المبنى<span class="required">*</span></label>
-                      <input type="text" id="edit-building-no" name="building_no" value="3472" required maxlength="20" inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
+                      <input type="text" id="edit-building-no" name="building_no" value="3472" required maxlength="20"
+                        inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
                     </div>
                     <div class="form-group">
                       <label for="edit-unit-no">رقم الوحدة<span class="required">*</span></label>
-                      <input type="text" id="edit-unit-no" name="unit_no" value="12" required maxlength="20" inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
+                      <input type="text" id="edit-unit-no" name="unit_no" value="12" required maxlength="20"
+                        inputmode="numeric" pattern="[0-9]+" autocomplete="off" title="أرقام فقط">
                     </div>
                   </div>
 
@@ -234,11 +250,13 @@
                   <div class="form-row two-cols">
                     <div class="form-group">
                       <label for="new-first-name">الاسم الأول<span class="required">*</span></label>
-                      <input type="text" id="new-first-name" name="first_name" placeholder="الاسم الأول" autocomplete="given-name">
+                      <input type="text" id="new-first-name" name="first_name" placeholder="الاسم الأول"
+                        autocomplete="given-name">
                     </div>
                     <div class="form-group">
                       <label for="new-last-name">الاسم الأخير<span class="required">*</span></label>
-                      <input type="text" id="new-last-name" name="last_name" placeholder="الاسم الأخير" autocomplete="family-name">
+                      <input type="text" id="new-last-name" name="last_name" placeholder="الاسم الأخير"
+                        autocomplete="family-name">
                     </div>
                   </div>
 
@@ -252,13 +270,15 @@
                   <div class="form-row">
                     <div class="form-group">
                       <label for="new-street">الشارع<span class="required">*</span></label>
-                      <input type="text" id="new-street" name="street" placeholder="اسم الشارع" autocomplete="street-address">
+                      <input type="text" id="new-street" name="street" placeholder="اسم الشارع"
+                        autocomplete="street-address">
                     </div>
                   </div>
                   <div class="form-row three-cols">
                     <div class="form-group">
                       <label for="new-district">الحي<span class="required">*</span></label>
-                      <input type="text" id="new-district" name="district" placeholder="الحي" autocomplete="address-level3">
+                      <input type="text" id="new-district" name="district" placeholder="الحي"
+                        autocomplete="address-level3">
                     </div>
                     <div class="form-group">
                       <label for="new-city">المدينة<span class="required">*</span></label>
@@ -266,22 +286,26 @@
                     </div>
                     <div class="form-group">
                       <label for="new-region">المنطقة<span class="required">*</span></label>
-                      <input type="text" id="new-region" name="region" placeholder="المنطقة" autocomplete="address-level1">
+                      <input type="text" id="new-region" name="region" placeholder="المنطقة"
+                        autocomplete="address-level1">
                     </div>
                   </div>
 
                   <div class="form-row three-cols">
                     <div class="form-group">
                       <label for="new-postal-code">الرمز البريدي<span class="required">*</span></label>
-                      <input type="text" id="new-postal-code" name="postal_code" placeholder="12345" inputmode="numeric" autocomplete="postal-code">
+                      <input type="text" id="new-postal-code" name="postal_code" placeholder="12345" inputmode="numeric"
+                        autocomplete="postal-code">
                     </div>
                     <div class="form-group">
                       <label for="new-building-no">رقم المبنى<span class="required">*</span></label>
-                      <input type="text" id="new-building-no" name="building_no" placeholder="رقم المبنى" inputmode="numeric" autocomplete="off">
+                      <input type="text" id="new-building-no" name="building_no" placeholder="رقم المبنى"
+                        inputmode="numeric" autocomplete="off">
                     </div>
                     <div class="form-group">
                       <label for="new-unit-no">رقم الوحدة<span class="required">*</span></label>
-                      <input type="text" id="new-unit-no" name="unit_no" placeholder="رقم الوحدة" inputmode="numeric" autocomplete="off">
+                      <input type="text" id="new-unit-no" name="unit_no" placeholder="رقم الوحدة" inputmode="numeric"
+                        autocomplete="off">
                     </div>
                   </div>
 
@@ -310,8 +334,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -334,8 +358,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -358,8 +382,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -382,8 +406,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -406,8 +430,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -430,8 +454,8 @@
                   <div class="content">
                     <div class="right y-u-flex y-u-justify-between y-u-flex-col  y-u-gap-8">
                       <p>بيتزا تشيكن رانش</p>
-                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img src="../../assets/ryal.svg"
-                          alt=""></p>
+                      <p class="y-u-flex y-u-items-center y-u-gap-8 y-u-text-primary">50 <img
+                          src="../../assets/ryal.svg" alt=""></p>
                     </div>
                     <div class="left">
                       <button class="button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
@@ -457,7 +481,8 @@
                     </div>
                     <div class="order-card-actions">
                       <button class="view-order-btn" data-order="ORD-003">عرض التفاصيل</button>
-                      <button type="button" class="cancel-order-btn disabled" data-order="ORD-003" disabled>إلغاء الطلب</button>
+                      <button type="button" class="cancel-order-btn disabled" data-order="ORD-003" disabled>إلغاء
+                        الطلب</button>
                     </div>
                   </div>
                 </div>
@@ -543,8 +568,8 @@
                             <p class="order-product-price">السعر: 50 <img src="../../assets/ryal.svg" alt="ريال"
                                 class="currency-icon"></p>
                             <p class="order-product-quantity">الكمية: 1</p>
-                            <p class="order-product-total">الإجمالي: 50 <img src="../../assets/ryal.svg"
-                                alt="ريال" class="currency-icon"></p>
+                            <p class="order-product-total">الإجمالي: 50 <img src="../../assets/ryal.svg" alt="ريال"
+                                class="currency-icon"></p>
                           </div>
 
                         </div>

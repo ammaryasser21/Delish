@@ -484,7 +484,13 @@ document.addEventListener("DOMContentLoaded", () => {
           const popup = document.getElementById("address-saved-popup");
           if (popup) {
             popup.checked = true;
-            setTimeout(() => { popup.checked = false; }, 3000);
+            setTimeout(() => { 
+                popup.checked = false; 
+                const modeView = document.getElementById("mode-view");
+                if (modeView) {
+                    modeView.checked = true;
+                }
+            }, 2000);
           }
         });
     }

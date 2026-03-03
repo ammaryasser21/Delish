@@ -1,9 +1,10 @@
 #payment-method-group {
   display: flex;
-    flex-direction: column;
-    gap: var(--y-space-14);
-    width: 100%;
+  flex-direction: column;
+  gap: var(--y-space-14);
+  width: 100%;
 }
+
 .payment-section {
   display: grid;
   grid-template-columns: 1.5fr 1fr;
@@ -33,6 +34,7 @@
 .payment-section form .form-group input {
   width: 100%;
 }
+
 .payment-section :is(input, select, textarea) {
   width: 100%;
   padding: var(--y-space-12) var(--y-space-12);
@@ -46,8 +48,7 @@
 .payment-section input:focus,
 .payment-section select:focus,
 .payment-section textarea:focus {
-  box-shadow: 0 0 0 3px
-    color-mix(in oklab, var(--y-color-primary) 20%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--y-color-primary) 20%, transparent);
   outline: none;
 }
 
@@ -65,15 +66,13 @@ input[type="radio" i] {
 }
 
 input[type="radio" i]:focus-visible {
-  box-shadow: 0 0 0 4px
-    color-mix(in oklab, var(--y-color-primary) 25%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in oklab, var(--y-color-primary) 25%, transparent);
 }
 
 input[type="radio" i]:checked {
   background-color: var(--y-color-primary);
   border-color: var(--y-color-primary);
-  outline: 4px solid
-    color-mix(in oklab, var(--y-color-primary) 15%, transparent);
+  outline: 4px solid color-mix(in oklab, var(--y-color-primary) 15%, transparent);
 }
 
 .radio-group {
@@ -136,7 +135,7 @@ form:has(#visa:checked) .card {
   display: flex;
   flex-direction: column;
   gap: var(--y-space-8);
-  justify-content: space-between;
+  justify-content: flex-start;
 }
 
 .card-field label {
@@ -161,8 +160,7 @@ form:has(#visa:checked) .card {
 }
 
 .card input:focus {
-  box-shadow: 0 0 0 3px
-    color-mix(in oklab, var(--y-color-primary) 30%, transparent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--y-color-primary) 30%, transparent);
   outline: none;
   border-color: var(--y-color-primary);
 }
@@ -208,10 +206,6 @@ form:has(#visa:checked) .card {
   color: var(--y-color-text);
   font-size: var(--y-space-16);
   font-weight: var(--y-text-normal);
-}
-
-.expiry-field label {
-  margin-bottom: var(--y-space-8);
 }
 
 .expiry-inputs {
@@ -292,6 +286,7 @@ form:has(#visa:checked) .card {
   font-size: var(--y-space-12);
   place-items: center;
 }
+
 .payment-section .product-item .img img {
   width: 100%;
   height: 100%;
@@ -307,9 +302,11 @@ form:has(#visa:checked) .card {
   font-size: var(--y-space-20);
   font-weight: 600;
 }
-.payment-section .product-item .content p{
+
+.payment-section .product-item .content p {
   color: var(--y-color-bg);
 }
+
 .payment-section .product-item .content {
   display: flex;
   flex-direction: column;
@@ -327,26 +324,30 @@ form:has(#visa:checked) .card {
   border: 2px solid var(--y-color-primary);
   border-radius: var(--y-space-12);
   padding: var(--y-space-16) var(--y-space-24);
-background-color: var(--y-color-primary);
+  background-color: var(--y-color-primary);
   color: var(--y-color-bg);
   display: flex;
   flex-direction: column;
   gap: var(--y-space-16);
 }
+
 .payment-section .totals .total {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
+
 .payment-section .totals .total.final {
   border-top: 1px solid var(--y-color-bg);
   padding-top: var(--y-space-16);
 }
+
 .payment-section .total img {
   width: 24px;
   height: 24px;
   filter: invert(1) brightness(5);
 }
+
 .payment-section .total p {
   display: flex;
   align-items: center;
@@ -359,27 +360,35 @@ background-color: var(--y-color-primary);
 input[placeholder*="الاسم الأول"] {
   width: 48.5%;
 }
+
 input[placeholder*="الاسم الثاني"] {
   width: 48.5%;
 }
+
 input[placeholder*="رقم الهاتف"] {
   width: 100%;
 }
+
 input[placeholder*="العنوان"] {
   width: 100%;
 }
+
 input[placeholder*="البريد الإلكتروني"] {
   width: 100%;
 }
+
 input[placeholder*="المدينة"] {
   width: 48.5%;
 }
+
 input[placeholder*="المحافظة"] {
   width: 48.5%;
 }
+
 input[placeholder*="الرمز البريدي"] {
   width: 48.5%;
 }
+
 input[placeholder*="رقم الجوال"] {
   width: 48.5%;
 }
@@ -390,25 +399,31 @@ input[placeholder*="رقم الجوال"] {
     flex-direction: column-reverse;
     gap: var(--y-space-24);
   }
+
   .payment-section button:not(.password-toggle) {
     width: 100%;
     justify-content: center;
   }
+
   input:not([type="radio"]) {
     width: 100% !important;
   }
+
   .radio-group {
     width: 100%;
   }
 }
+
 @media (max-width: 480px) {
   .card-row {
     grid-template-columns: 1fr;
   }
+
   .expiry-inputs {
     grid-template-columns: 1fr 1fr;
   }
 }
+
 @media (max-width: 300px) {
   .payment-section .product-item {
     grid-template-columns: 1fr;
