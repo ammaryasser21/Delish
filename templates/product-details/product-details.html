@@ -50,13 +50,7 @@
             <h1>كابتشينو</h1>
             <p>كابتشينو إيطالي – قهوة غنية بالكريمة مع رغوة ناعمة</p>
             <p>100 <img src="../../assets/ryal.svg" alt=""></p>
-            <div class="quantity">
-              <button onclick="document.getElementById('quantity').stepDown()">-</button>
-              <input type="number" id="quantity" value="1" min="1" max="100" step="1">
-              <button onclick="document.getElementById('quantity').stepUp()">+</button>
-            </div>
-            <button class="ask-now-button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
-            <div class="radios">
+                        <div class="radios">
               <p>الحجم</p>
               <div class="radio">
                 <input type="radio" name="size" id="size-s">
@@ -64,6 +58,13 @@
                 <input type="radio" name="size" id="size-l">
               </div>
             </div>
+            <div class="quantity">
+              <button onclick="document.getElementById('quantity').stepDown()">-</button>
+              <input type="number" id="quantity" value="1" min="1" max="100" step="1">
+              <button onclick="document.getElementById('quantity').stepUp()">+</button>
+            </div>
+            <button class="ask-now-button">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>
+
           </div>
         </div>
         <div class="bottom">
@@ -76,14 +77,6 @@
 
           <p>الوصف</p>
           <p>محضّر من حبوب قهوة مختارة بعناية، مع حليب مبخر ورغوة خفيفة ليمنحك تجربة قهوة متوازنة.</p>
-          <p>الحجم</p>
-          <div class="radios">
-            <div class="radio">
-              <input type="radio" name="size" id="size-s">
-              <input type="radio" name="size" id="size-m">
-              <input type="radio" name="size" id="size-l">
-            </div>
-          </div>
           <p> ملاحظات</p>
           <textarea name="additional" id="additional" placeholder="ملاحظات"></textarea>
           <button class="ask-now-button mobile-visible">اطلب الآن<img src="../../assets/add-to-cart-icon.svg" alt=""></button>

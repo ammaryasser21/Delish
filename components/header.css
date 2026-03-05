@@ -78,6 +78,42 @@ header .user-nav i {
   align-items: center;
 }
 
+.icon-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orange-circle {
+  position: absolute;
+  top: -7.5px;
+  right: -7.5px;
+  width: 14px;
+  height: 14px;
+  background-color: var(--y-color-secondary);
+  border-radius: 50%;
+  display: block;
+  border: 2px solid var(--y-color-bg);
+  z-index: 2;
+}
+
+
+header .user-nav img,
+header .user-nav svg {
+  width: 23px;
+}
+
+header .user-nav a img:nth-child(2) {
+  display: none;
+}
+header .user-nav a.active img:nth-child(1) {
+  display: none;
+}
+header .user-nav a.active img:nth-child(2) {
+  display: block;
+}
+
 .mobile-menu-btn {
   width: var(--y-space-32);
   height: 25px;

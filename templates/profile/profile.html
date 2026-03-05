@@ -653,24 +653,7 @@
   <script src="../../js/validation.js"></script>
   <script src="../../js/y-app-init.js"></script>
   <script src="../../js/profile-tabs.js"></script>
-  <script>
-    (function () {
-      var form = document.getElementById('profile-form');
-      var submitBtn = document.getElementById('profile-form-submit');
-      if (!form || !submitBtn) return;
-
-      form.addEventListener('submit', function (e) {
-        if (submitBtn.textContent.trim() === 'تعديل') {
-          e.preventDefault();
-          e.stopImmediatePropagation();
-          [].slice.call(form.querySelectorAll('input')).forEach(function (input) {
-            input.removeAttribute('disabled');
-          });
-          submitBtn.textContent = 'حفظ التعديلات';
-        }
-      }, true);
-    })();
-  </script>
+  <script src="../../js/profile.js"></script>
 </body>
 
 </html>
